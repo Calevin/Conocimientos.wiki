@@ -30,7 +30,12 @@ Sumador.usarSumador((Sumador) (x,  y)-> { return x+y;}, 5, 6);
 * Como retorno de un metodo
 
 ```Java
-//TODO
+
+private Sumador crearSumador() {
+    return (x,  y)-> { return x+y;};
+}
+
+Sumador.usarSumador(crearSumador(), 7 ,8);
 ```
 
 
