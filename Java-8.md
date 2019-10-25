@@ -1,11 +1,11 @@
-## Interfaces Funcionales
+### Interfaces Funcionales
 
-## Expresiones Lambda
+### Expresiones Lambda
 
-## Métodos Referenciados
+### Métodos Referenciados
 
-## Métodos por defecto en Interfaces
+### Métodos por defecto en Interfaces
 
-## Streams
+### Streams
 
-## Optional
+### Optional
