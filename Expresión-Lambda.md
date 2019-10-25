@@ -21,6 +21,18 @@ Sumador implementacionSumador = (a, b) -> { return a+b; };
 Sumador.usarSumador((x,  y)-> { return x+y;}, 5, 6);
 ```
 
+* Como casting en una invocación (por ejemplo para resolver una ambigüedad)
+
+```Java
+Sumador.usarSumador((Sumador) (x,  y)-> { return x+y;}, 5, 6);
+```
+
+* Como retorno de un metodo
+
+```Java
+//TODO
+```
+
 
 #### Equivalencia Implementación de Método/Expresión Lambda
 ```Java
