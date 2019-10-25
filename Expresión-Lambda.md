@@ -7,6 +7,20 @@
     //cuerpo de la expresión lambda
 }
 ```
+### Contexto en los que se puede usar una lambda
+
+* Como asignación de una referencia al tipo
+
+```Java
+Sumador implementacionSumador = (a, b) -> { return a+b; };
+```
+
+* Como argumento a un método
+
+```Java
+Sumador.usarSumador((x,  y)-> { return x+y;}, 5, 6);
+```
+
 
 #### Equivalencia Implementación de Método/Expresión Lambda
 ```Java
@@ -30,4 +44,12 @@ botont.addActionListener(
 botont.addActionListener(
  (event) -> System.out.println("Click en el boton");
 );
+```
+
+#### Inferencia de Tipos
+Siempre y cuando sea posible, por ejemplo para una interfaz funcional donde solo se implementa el único método abstracto, los tipos de los parámetros se pueden inferir y no es necesario especificarlos.
+```Java
+(int a, int b) -> return a+b;
+
+(a, b) -> return a+b;
 ```
