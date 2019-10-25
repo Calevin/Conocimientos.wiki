@@ -11,3 +11,37 @@
 
 ### Uso de interfaces Funcionales en Java 8
  Permite el paso de funciones como parámetros de métodos, en realidad vamos a estar pasando un Objeto de una clase que implemente dicha interfaz, pero con el uso de lambdas o métodos referenciados vamos a poder "imitar" una sintaxis de Programación Funcional, al enviar solo la función que se debe implementar en dicha interfaz funcional.
+ Podemos crear nuestras propias interfaces funcionales, pero mas alla de eso Java 8 incluye muchas implementaciones en el paquete:
+```Java
+ java.util.function
+```
+
+### Ejemplo
+```Java
+public interface Ejemplo {
+ public void metodoAbstracto();
+
+ default public void metodoDefault(){
+  //Cuerpo metodo default
+ }
+
+ static public void metodoStatic(){
+  //Cuerpo metodo static
+ }
+}
+
+//Podemos hacer
+Ejemplo e = new Ejemplo(){
+ @Override
+ public void metodoAbstracto(){
+ //Cuerpo de la implementacion
+ }
+
+}
+
+//Tambien podemos hacer
+Ejemplo e = () -> {
+//Cuerpo de la implementacion 
+};
+
+```
