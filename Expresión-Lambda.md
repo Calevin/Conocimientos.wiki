@@ -39,7 +39,7 @@ Sumador.usarSumador(crearSumador(), 7 ,8);
 ```
 
 
-#### Equivalencia Implementación de Método/Expresión Lambda
+### Equivalencia Implementación de Método/Expresión Lambda
 ```Java
 public interface ActionListener{
     public void ActionPerformed(ActionEvent event);
@@ -63,10 +63,18 @@ botont.addActionListener(
 );
 ```
 
-#### Inferencia de Tipos
+### Inferencia de Tipos
 Siempre y cuando sea posible, por ejemplo para una interfaz funcional donde solo se implementa el único método abstracto, los tipos de los parámetros se pueden inferir y no es necesario especificarlos.
 ```Java
 (int a, int b) -> return a+b;
 
 (a, b) -> return a+b;
 ```
+
+
+### Alcance de variables
+ Las expresiones Lambda pueden usar variables o parámetros definidos como constantes (final) o que sean **efectivamente constantes**.
+
+ **efectivamente constantes:** Variable o parámetro que solo es asignado una vez, incluso si no se ha definido usando la palabra final.
+
+_La Lambda usaría el valor pero no la variable_
