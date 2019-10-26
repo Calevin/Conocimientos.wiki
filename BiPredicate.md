@@ -9,9 +9,6 @@ Type Parameters:
 T - the type of the first argument to the predicate
 U - the type of the second argument the predicate
 
-Functional Interface:
-This is a functional interface and can therefore be used as the assignment
- target for a lambda expression or method reference.
 ```
 
 ### Método abstracto
