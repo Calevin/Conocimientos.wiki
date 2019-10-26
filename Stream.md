@@ -168,5 +168,8 @@ Stream<Integer> numerosStream = numeros.stream()
     .forEach(System.out::println);
 ```
 
+### Maneras de crear streams
+
+
 ### Fuentes:
 https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html
