@@ -45,3 +45,36 @@ Ejemplo e = () -> {
 };
 
 ```
+
+### Hay 4 Grandes Grupos
+* [**Predicate**](https://github.com/Calevin/Conocimientos/wiki/Predicate)
+```Java
+Predicate<T> {
+    boolean test(T t)
+}
+```
+**Uso**: Validación de criterios. Ejemplo: parámetro del filter en stream
+
+* [**Supplier**](https://github.com/Calevin/Conocimientos/wiki/Supplier) 
+```Java
+Supplier<T> {
+    T get()
+}
+```
+Uso: Creación de objetos
+
+* [**Consumer**](https://github.com/Calevin/Conocimientos/wiki/Consumer)
+```Java
+Consumer<T> }
+    void accept(T t)
+}
+```
+**Uso**: Consumir métodos del parámetro. Tiene efectos secundarios. Ejemplo: parámetro de forEach de stream
+
+* [**Function**](https://github.com/Calevin/Conocimientos/wiki/Function)
+```Java
+Function<T, R> {
+    R apply(T t)
+}
+```
+**Uso**: Convertir (mapear) de un valor a otro, recibe de un tipo devuelve otro (puede ser el mismo). Ejemplo: parámetro del map en stream
