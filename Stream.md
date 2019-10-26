@@ -14,19 +14,21 @@
 
 
 ## Características
+* Necesitan un origen de datos
+* No almacenan elementos, lo calculan a demanda
 * Interfaz de secuencia de elementos
 * Con foco en procesamiento (no en almacenaje)
 * Se procesan bajo de demanda (lazy)
 * Solo se recorren una vez
 * Pueden ser infinitos
-* Soportan paralelismo[1]
+* Soportan paralelismo[1] (aprovechan el multinucleo)
 
 [1] ¿Cuando usarlo? cuando los pasos sean sin estado (stateless) e independientes...
 
 ## Anatomía de un Stream
  Se divide en 3 partes
  
-1. Fuente (solo uno)
+**1. Fuente (solo uno)**
 
 * A partir de colecciones
 * Directamente de valores
@@ -34,7 +36,9 @@
 * Resources (por ejemplo archivos): Files.lines(Paths.get("readme.txt"));
 * Rangos de stream
 
-2. Operaciones Intermedias (es opcional) *siempre retornan otro Stream*, son encoladas hasta que una operación terminal sea invocada. Pueden ser sin estado o con otro estado.
+**2. Operaciones Intermedias (es opcional)**
+
+ *siempre retornan otro Stream*, son encoladas hasta que una operación terminal sea invocada. Pueden ser sin estado o con otro estado.
 
 * Filter
 ```Java
@@ -61,7 +65,9 @@
 ```Java
 Stream<T> peek(Consumer<? super T> action);
 ```
-3. Operación final (solo uno). Pueden retornar un objeto, una colección o nada (void)
+**3. Operación final (solo uno)**
+
+ Pueden retornar un objeto, una colección o nada/void (usando Optional)
 
 * toArray
 * forEach
