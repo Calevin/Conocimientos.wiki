@@ -1,5 +1,5 @@
 ## Definición
-* Es un método conveniente de iterar sobre colecciones de una manera declarativa (que necesito y no como lo necesito).
+* Es un método conveniente de iterar sobre colecciones de una manera declarativa (definir **que** necesito y no **como** lo necesito).
 * Es una secuencia de elementos de una fuente que soporta operaciones para el procesamiento de sus datos.
 
 ## Comparación entre Collections y Stream
