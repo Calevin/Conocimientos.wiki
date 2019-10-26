@@ -77,27 +77,59 @@ Stream<T> peek(Consumer<? super T> action);
 ```
 **3. Operación final (solo uno)**
 
- Pueden retornar un objeto, una colección o nada/void (usando Optional)
+ Esta operación inicia el procesamiento de las operaciones intermedias.
+ Siempre producen un resultado, pueden retornar un objeto, una colección o nada/void (usando Optional)
 
 * toArray
+
+ Crea un arreglo con los resultados del stream
+
 * forEach
-* Collectors.toList
-* Collectors.toSet
-* Collectors.toMap
+
+ Realiza un procesamiento sobre cada elemento 
+
+* collect 
+
+ Crea una colección de elementos que contienen los resultados de las operaciones anteriores del stream.
+ Ejemplos: Collectors.toList, Collectors.toSet, Collectors.toMap.
+
 * Reduce
+
+ Reduce los elementos del stream a **un solo** valor medianto una función de acumulación.
+
 ```Java
 //T,U -> R
 Optional<T> reduce(BinaryOperator<T> accumulator);
 ```
 * Min/Max
+Devuelven el valor menor/mayor de los elementos
+
 ```Java
 Optional<T> min(Comparator<? super T> comparator);
 Optional<T> max(Comparator<? super T> comparator);
 ```
 
+* Average
+
+ Calcula el promedio de los elementos
+
 * Count
 
+ Devuelve el numero de elementos
+
+
+* findFirst
+
+ Encuentra el primero que cumple la condición
+
+* findAny
+
+ Encuentra cualquier elemento que cumpla la condición
+
 * anyMatch/allMatch/noneMatch
+
+ Devuelve un boolean en caso de que cumplan alguno, todos o ninguno la condición
+
 ```Java
 boolean anyMatch(Predicate<? super T) predicate);
 boolean allMatch(Predicate<? super T) predicate);
