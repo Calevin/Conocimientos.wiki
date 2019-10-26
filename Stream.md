@@ -46,6 +46,7 @@
  Stream<T> filter(Predicate<? super T> predicate);
 ```
 * Map
+
  Produce un stream en el que cada elemento del  stream original está asociado a un nuevo valor.
 
 ```Java
@@ -56,15 +57,18 @@
 * Function
 
 * Sorted
+
  Produce un stream con los elementos ordenados.
 ```Java
  Stream<T> sorted(Comparator<? super T> comparator);
  Stream<T> sorted(); //Usa comparator por defecto
 ```
 * Distinct
+
  Produce un stream nuevo que contiene solo elementos únicos.
 
 * Limit
+
  Produce un stream con el numero especificado de elementos.
 
 * Peek
