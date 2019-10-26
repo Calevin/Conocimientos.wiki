@@ -29,5 +29,9 @@ Returns:
 the function result
 ```
 
+### Otros métodos
+* **andThen(Function<? super R,? extends V> after)**
+ Returns a composed function that first applies this function to its input, and then applies the after function to the result.
+
 ### Fuentes:
 https://docs.oracle.com/javase/8/docs/api/java/util/function/BiFunction.html
