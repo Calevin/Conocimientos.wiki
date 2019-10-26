@@ -2,7 +2,6 @@
  Una interfaz Funcional que acepta dos argumentos y produce un resultado. Es una especialización de [Function](https://github.com/Calevin/Conocimientos/wiki/Function)
 
 ```Java
-java.util.function
 Interface BiFunction<T,U,R>
 
 Type Parameters:
