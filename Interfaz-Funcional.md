@@ -1,5 +1,7 @@
 ### ¿Qué es?
- Para que una interfaz sea funcional debe cumplir con un solo requisito: Solo debe tener un método abstracto.
+Una interfaz funcional es una interfaz que solo tiene un método abstracto.
+
+**Nota:** Las interfaces pueden tener uno o muchos por defecto (con cuerpo).
 
 ### Novedades sobre interfaces en Java 8
 #### Métodos por defecto
@@ -8,6 +10,19 @@
  Las interfaces pueden tener métodos estáticos implementados (Java 8).
 #### Métodos abstractos
  Las interfaces pueden tener cualquier cantidad de métodos abstractos (sin cambios en Java 8), si solo tiene un método abstracto es una Interfaz Funcional.
+
+ Ejemplo:
+```Java
+@FunctionalInterface
+public interface Predicate<T> {
+
+    boolean test(T t);
+
+    default Predicate<T> negate() {
+        return (t) -> !test(t)
+    }
+}
+```
 
 ### Uso de interfaces Funcionales en Java 8
  Permite el paso de funciones como parámetros de métodos, en realidad vamos a estar pasando un Objeto de una clase que implemente dicha interfaz, pero con el uso de lambdas o métodos referenciados vamos a poder "imitar" una sintaxis de Programación Funcional, al enviar solo la función que se debe implementar en dicha interfaz funcional.
@@ -78,3 +93,31 @@ Function<T, R> {
 }
 ```
 **Uso**: Convertir (mapear) de un valor a otro, recibe de un tipo devuelve otro (puede ser el mismo). Ejemplo: parámetro del map en stream
+
+
+### Comparación Clase Anónima vs Lambda para crear una Interfaz Funcional
+
+Pensar en la firma del método abstracto de la interfaz funcional, sin nombre
+```
+boolean test(T t); //Predicate
+void run(); //Runnable
+T get(); //Supplier
+```
+pasa a ser
+```
+(T)-> boolean  //Predicate
+()-> void //Runnable
+()-> T //Supplier
+```
+
+```Java
+//Comparator usando clases anónimas
+Comparator<String> c = new Comparator<String>(){
+    public int compare(String a, String b) {
+        return a.length() - b.length();
+    }
+}
+
+//Comparator usando Lambdas
+Comparator<String> c = (a,b) -> a.length() - b.length();
+```
