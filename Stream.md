@@ -22,6 +22,7 @@
 * Solo se recorren una vez
 * Pueden ser infinitos
 * Soportan paralelismo[1] (aprovechan el multinucleo)
+* Heredan de *AutoCloseable* por lo tanto pueden usarse en un *Try with Resources*
 
 [1] ¿Cuando usarlo? cuando los pasos sean sin estado (stateless) e independientes...
 
@@ -125,3 +126,6 @@ Stream<Integer> numerosStream = numeros.stream()
     .map(numero -> numero * 2)
     .forEach(System.out::println);
 ```
+
+### Fuentes:
+https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html
