@@ -23,6 +23,7 @@ u - the second input argument
 
 ### Otros métodos
 * **andThen(BiConsumer<? super T,? super U> after)**
+
 Returns a composed BiConsumer that performs, in sequence, this operation followed by the after operation.
 
 ### Fuentes:
