@@ -27,3 +27,19 @@ u - the second input argument
 Returns:
 true if the input arguments match the predicate, otherwise false
 ```
+
+### Otros métodos
+* **and(BiPredicate<? super T,? super U> other)**
+
+Returns a composed predicate that represents a short-circuiting logical AND of this predicate and another.
+
+* **negate()**
+
+ Returns a predicate that represents the logical negation of this predicate.
+
+* **or(BiPredicate<? super T,? super U> other)**
+
+ Returns a composed predicate that represents a short-circuiting logical OR of this predicate and another.
+
+### Fuentes:
+https://docs.oracle.com/javase/8/docs/api/java/util/function/BiPredicate.html
