@@ -11,10 +11,6 @@ R - the type of the result of the function
 
 All Known Subinterfaces:
 BinaryOperator<T>
-
-Functional Interface:
-This is a functional interface and can therefore be used as the assignment
- target for a lambda expression or method reference.
 ```
 ### Método abstracto
 ```Java
