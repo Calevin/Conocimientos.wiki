@@ -25,6 +25,10 @@ true if the input argument matches the predicate, otherwise false
 ```
 
 ### Otros métodos
+* **and(Predicate<? super T> other)**
+
+Returns a composed predicate that represents a short-circuiting logical AND of this predicate and another.
+
 * **negate()**
 
  Returns a predicate that represents the logical negation of this predicate.
