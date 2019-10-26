@@ -29,8 +29,10 @@ the function result
 Tiene los métodos static:
 
 * **maxBy(Comparator<? super T> comparator)**
+ Usa la especificación de Comparator para devolver el mayor de ambos operadores
 
 * **minBy(Comparator<? super T> comparator)**
+ Usa la especificación de Comparator para devolver el menor de ambos operadores
  
 ### Fuentes:
 https://docs.oracle.com/javase/8/docs/api/java/util/function/BinaryOperator.html
