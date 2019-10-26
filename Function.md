@@ -12,5 +12,18 @@ All Known Subinterfaces:
 UnaryOperator<T>
 
 Functional Interface:
-This is a functional interface and can therefore be used as the assignment target for a lambda expression or method reference.
+This is a functional interface and can therefore be used as the assignment 
+target for a lambda expression or method reference.
+```
+
+### Método abstracto
+```Java
+R apply(T t)
+Applies this function to the given argument.
+
+Parameters:
+t - the function argument
+
+Returns:
+the function result
 ```
