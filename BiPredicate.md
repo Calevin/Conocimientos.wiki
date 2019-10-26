@@ -1,8 +1,7 @@
 ### ¿Qué es?
- Representa un predicado, una función de valor booleano, de dos argumentos.
+ Representa un predicado, una función de valor booleano, de dos argumentos. Es una especialización de [Predicate](https://github.com/Calevin/Conocimientos/wiki/Predicate)
 
 ```Java
-java.util.function
 Interface BiPredicate<T,U>
 
 Type Parameters:
