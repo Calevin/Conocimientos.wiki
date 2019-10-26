@@ -8,3 +8,29 @@ T - the type of the operands and result of the operator
 All Superinterfaces:
 BiFunction<T,T,T>
 ```
+
+### Método abstracto
+```Java
+//Method inherited from interface java.util.function.BiFunction
+R apply(T t,
+        U u)
+Applies this function to the given arguments.
+Parameters:
+t - the first function argument
+u - the second function argument
+Returns:
+the function result
+```
+
+### Otros métodos
+ Hereda el método
+* andThen
+
+Tiene los métodos static:
+
+* **maxBy(Comparator<? super T> comparator)**
+
+* **minBy(Comparator<? super T> comparator)**
+ 
+### Fuentes:
+https://docs.oracle.com/javase/8/docs/api/java/util/function/BinaryOperator.html
