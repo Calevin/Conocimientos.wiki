@@ -1,3 +1,16 @@
+### Uso
+ Permite usar un método con nombre como una lambda
+
+```Java
+//Lambda
+ (str, c) -> str.indexOf(c)
+```
+
+```Java
+//Referencia a metodo
+ String::indexOf
+```
+
 ### ¿Cuando se pueden usar?
  Cuando dicho método es lo único que se invoca en una expresión lambda
 
