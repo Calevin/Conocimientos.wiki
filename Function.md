@@ -1,7 +1,6 @@
 ### ¿Qué es?
  Una interfaz Funcional que acepta un argumento y produce un resultado.
 ```Java
-java.util.function
 Interface Function<T,R>
 
 Type Parameters:
