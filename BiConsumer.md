@@ -1,9 +1,8 @@
 ### ¿Qué es?
- Representa una operación que acepta dos argumentos y no retorna nada. La idea es usarlo para hacer _algo_ con esos inputs.
+ Representa una operación que acepta dos argumentos y no retorna nada. La idea es usarlo para hacer _algo_ con esos inputs. Es una especialización de [Consumer](https://github.com/Calevin/Conocimientos/wiki/Consumer)
 
 
 ```Java
-java.util.function
 Interface BiConsumer<T,U>
 
 Type Parameters:
