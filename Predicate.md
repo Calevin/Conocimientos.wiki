@@ -33,14 +33,17 @@ Returns a composed predicate that represents a short-circuiting logical AND of t
  Returns a composed predicate that represents a short-circuiting logical OR of this predicate and another.
 
 ### Especializaciónes:
+#### Integer:
+* **IntPredicate**
+ Representa un predicado de un argumento de tipo int.
+
 #### Double:
-* DoublePredicate
+* **DoublePredicate**
  Representa un predicado de un argumento de tipo double.
 
 #### Long:
-* LongPredicate
+* **LongPredicate**
  Representa un predicado de un argumento de tipo long.
-
 
 ### Fuentes:
 https://docs.oracle.com/javase/8/docs/api/java/util/function/Predicate.html
