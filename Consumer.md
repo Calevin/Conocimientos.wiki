@@ -2,7 +2,6 @@
  Representa una operación que acepta un solo argumento y no retorna nada. La idea es usarlo para hacer _algo_ con ese input.
 
 ```Java
-java.util.function
 Interface Consumer<T>
 
 Type Parameters:
