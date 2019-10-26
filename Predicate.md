@@ -1,7 +1,6 @@
 ### ¿Qué es?
  Representa un predicado: una función de valor booleano.
 ```Java
-java.util.function
 Interface Predicate<T>
 
 Type Parameters:
