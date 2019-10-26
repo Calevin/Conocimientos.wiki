@@ -28,5 +28,11 @@ Returns:
 the function result
 ```
 
+### Otros métodos
+* **compose(Function<? super V,? extends T> before)**
+
+Returns a composed function that first applies the before function to its input, and then applies this function to the result.
+
+
 ### Fuentes:
 https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html
