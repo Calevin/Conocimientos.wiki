@@ -169,7 +169,47 @@ Stream<Integer> numerosStream = numeros.stream()
 ```
 
 ### Maneras de crear streams
+* Método "of": **Stream.of(T t)** o **Stream.of(T... values)**
+```Java
+Stream<String> abecedario = Stream.of("a", "b", "c");
 
+Stream<Integer> numeros = Stream.of(1, 2, 3);
+```
+
+* Método "builder":
+```Java
+Stream<Empleado> streamEmpleados = Stream.<Empleados>builder()
+    .add(new Empleado("Seba"))
+    .add(new Empleado("Jose"))
+    .add(new Empleado("Mauro"))
+    .build();
+```
+
+* Método **rangeClosed(int startInclusive, int endInclusive)** o **range(int startInclusive, int endExclusive)**
+```Java
+IntStream primerosVeite = IntStream.rangeClosed(1, 20);
+primerosVeite.forEach(System.our::println);
+```
+
+* Método **iterate(T seed, UnaryOperator<T> f)**
+```Java
+IntStream primerosDiez = IntStream.iterate(1, n -> n + 1).limit(10);
+primerosDiez .forEach(System.our::println);
+
+IntStream primerosDiezDespuesDe100 = IntStream
+    .iterate(1, n -> n + 1)
+    .skip(100)
+    .limit(10);
+
+primerosDiez.forEach(System.our::println);
+```
+
+* Método **generate(Supplier<T> s)**
+```Java
+ Stream.generate(Math::random)
+    .limit(5)
+    .forEach(System.our::println);
+```
 
 ### Fuentes:
 https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html
