@@ -211,7 +211,7 @@ primerosDiez.forEach(System.our::println);
     .forEach(System.our::println);
 ```
 
-* Desde **Arrays** o **Collections**
+*  A partir de **Arrays** o **Collections**
 ```Java
 IntStream streamNumeros = Arrays.stream(new int[] {1,2,3,4,5});
 
@@ -228,6 +228,17 @@ empleado.add(new Empleado());
 
 empleado.forEach(System.our::println);
 ```
+
+* A partir de Strings
+```Java
+String nombres = "Sebastian, Jose, Mauro";
+Pattern.compile(", ")
+    .splitAsStream(nombres)
+    .forEach(System.our::println);
+```
+
+* A partir de Archivos
+
 
 ### Fuentes:
 https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html
