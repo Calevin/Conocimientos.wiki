@@ -211,5 +211,23 @@ primerosDiez.forEach(System.our::println);
     .forEach(System.our::println);
 ```
 
+* Desde **Arrays** o **Collections**
+```Java
+IntStream streamNumeros = Arrays.stream(new int[] {1,2,3,4,5});
+
+Stream<String> nombres = Arrays.stream(new String[] {"Seba", "Jose", "Mauro"});
+
+//Las implementaciones de Collections tienen el metodo .stream()
+Set<String> nombres = new HashSet<>();
+nombres.add("Seba");
+
+nombres.stream.forEach(System.our::println);
+
+List<Empleado> empleado = new ArrayList<>();
+empleado.add(new Empleado());
+
+empleado.forEach(System.our::println);
+```
+
 ### Fuentes:
 https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html
