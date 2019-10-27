@@ -226,7 +226,7 @@ nombres.stream.forEach(System.our::println);
 List<Empleado> empleado = new ArrayList<>();
 empleado.add(new Empleado());
 
-empleado.forEach(System.our::println);
+empleado.forEach(System.out::println);
 ```
 
 * A partir de Strings
@@ -234,11 +234,20 @@ empleado.forEach(System.our::println);
 String nombres = "Sebastian, Jose, Mauro";
 Pattern.compile(", ")
     .splitAsStream(nombres)
-    .forEach(System.our::println);
+    .forEach(System.out::println);
 ```
 
 * A partir de Archivos
+```Java
+Path pathArchivo = Paths.get("Archivo.txt");
 
+try(Stream<String> lineas = Files.lines(pathArchivo)){
+    lineas.forEach(System.out::println);
+} catch {
+    e.printStackTrace();
+}
+
+```
 
 ### Fuentes:
 https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html
