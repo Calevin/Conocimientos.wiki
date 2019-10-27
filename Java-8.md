@@ -1,11 +1,12 @@
-### Interfaces Funcionales
 
-### Expresiones Lambda
+* **[Interfaz-Funcional](https://github.com/Calevin/Conocimientos/wiki/Interfaz-Funcional)**
 
-### Métodos Referenciados
+* **[Expresión Lambda](https://github.com/Calevin/Conocimientos/wiki/Expresi%C3%B3n-Lambda)**
 
-### Métodos por defecto en Interfaces
+* **[Métodos Referenciados](https://github.com/Calevin/Conocimientos/wiki/M%C3%A9todos-Referenciados)**
 
-### Streams
+* **Métodos por defecto en Interfaces**
 
-### Optional
+* **[Streams](https://github.com/Calevin/Conocimientos/wiki/Streams)**
+
+* **Optional**
