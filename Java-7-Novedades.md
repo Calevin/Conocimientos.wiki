@@ -41,6 +41,7 @@ try(FileOutputStream fos = new FileOutputStream("movies.txt");
     //maneja la excepción
 }
 ```
+[java-try-with-resources](https://www.baeldung.com/java-try-with-resources)
 
 #### Barra baja para separar números literales
    Otra de las novedades introducidas en Java 7 es el uso de la barra baja para separar números literales y que sea más fácil leerlos. 
