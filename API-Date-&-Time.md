@@ -52,3 +52,5 @@ newTime = time.plus(p);
 https://javadocs.techempower.com/jdk18/api/java/time/package-summary.html
 
 https://dzone.com/articles/introducing-new-date-and-time
+
+https://www.baeldung.com/java-period-duration
