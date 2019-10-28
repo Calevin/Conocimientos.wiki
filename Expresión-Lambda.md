@@ -1,12 +1,14 @@
 ### ¿Qué es?
 
-  Es esencialmente una función sin nombre, representa el método abstracto de una interfaz funcional.
+  Es esencialmente una función sin nombre, representa el método abstracto de una interfaz funcional. Una característica única de las interfaces funcionales es que pueden ser instanciadas usando "lambdas"
 ```Java
 (argumentos) -> 
 {
     //cuerpo de la expresión lambda
 }
 ```
+
+
 ### Contexto en los que se puede usar una lambda
 
 * Como asignación de una referencia al tipo
@@ -71,10 +73,17 @@ Siempre y cuando sea posible, por ejemplo para una interfaz funcional donde solo
 (a, b) -> return a+b;
 ```
 
-
 ### Alcance de variables
  Las expresiones Lambda pueden usar variables o parámetros definidos como constantes (final) o que sean **efectivamente constantes**.
 
  **efectivamente constantes:** Variable o parámetro que solo es asignado una vez, incluso si no se ha definido usando la palabra final.
 
 _La Lambda usaría el valor pero no la variable_
+
+### Lambdas como Método Referenciado
+```Java
+String::valueOf             x -> String.valueOf(x)
+Object::toString            x -> x.toString()
+x::toString                 () -> x.toString()
+ArrayList::new              () -> new ArrayList<>()
+```
