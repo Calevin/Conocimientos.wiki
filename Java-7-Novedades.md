@@ -116,3 +116,9 @@ public class Main {
 
 #### Fuentes:
 https://docs.oracle.com/javase/8/docs/technotes/guides/language/catch-multiple.html
+
+http://javaparanulos.blogspot.com/2011/12/novedades-en-java-7.html
+
+http://www.carballude.es/blog/2010/07/15/java-7-hacia-donde-va-y-por-que-no-me-gusta/
+
+https://dosideas.com/noticias/java/706-lo-nuevo-en-el-compilador-del-jdk-7
