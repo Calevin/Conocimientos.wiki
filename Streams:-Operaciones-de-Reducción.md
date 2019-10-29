@@ -47,8 +47,38 @@ empleados.
 ### collect 
 
  Crea una colección de elementos que contienen los resultados de las operaciones anteriores del stream.
- Ejemplos: Collectors.toList, Collectors.toSet, Collectors.toMap.
 
+ Firma:
+```Java
+<R> R collect(Supplier<R> supplier,
+              BiConsumer<R,? super T> accumulator,
+              BiConsumer<R,R> combiner)
+```
+
+ Ejemplo _literal_:
+```Java
+//Supplier<ArrayList<String>> proveedor = () -> new ArrayList<>;
+Supplier<ArrayList<String>> proveedor = ArrayList::new;
+
+//BiConsumer<ArrayList<String>, String> acumulador = (lista, str) -> lista.add(str);
+BiConsumer<ArrayList<String>, String> acumulador = ArrayList::add;
+		
+//BiConsumer<ArrayList<Empleado>, ArrayList<Empleado>> combinador = (lista1, lista2) -> lista1.addAll(lista2);
+BiConsumer<ArrayList<String>, ArrayList<String>> combinador = ArrayList::addAll;
+
+empleados.
+    .stream()
+    .map(Empleado::getNombre())
+    .collect(proveedor, acumulador, combinador);
+```
+ Ejemplo _no literal_ **usar**: Collectors.toList, Collectors.toSet, Collectors.toMap.
+```Java
+List<Nombres> = 
+    empleados.
+    .stream()
+    .map(Empleado::getNombre())
+    .collect(Collectors.toList());
+```
 ### Reduce
 
  Reduce los elementos del stream a **un solo** valor mediante una función de acumulación.
