@@ -8,7 +8,7 @@ Siempre producen un resultado, pueden retornar un objeto, una colección o nada/
  Retorna la suma
 
 * **Min**
-Devuelven el valor menor/mayor de los elementos
+Devuelven el valor menor de los elementos
 
 ```Java
 Optional<T> min(Comparator<? super T> comparator);
@@ -48,11 +48,27 @@ empleados.
 
 * Reduce
 
- Reduce los elementos del stream a **un solo** valor medianto una función de acumulación.
+ Reduce los elementos del stream a **un solo** valor mediante una función de acumulación.
 
 ```Java
 //T,U -> R
 Optional<T> reduce(BinaryOperator<T> accumulator);
+
+List<Integer> numeros = Arrays.asList(1, 2, 3, 4 , 5 );
+int suma = (int) numeros.stream()
+    .filter(n -> n % 2 == 1)
+    .mapToInt(n -> n * n)
+    .reduce(0, Integer::sum);
+
+//cuando el metodo reduce no tiene identity (primer parametro) devuelve un Optional
+//para contemplar el caso de que un filter elimine todos los elementos y no tenga "nada" que retornar.
+OptionalInt sumatoriaSalarioOptional= Empleado.empleadosParaTest()
+	.stream()
+	.filter(e->e.getSalario()>1_000_000)
+	.mapToInt(e->e.getSalario())
+	.reduce((salario1, salario2)->salario1+salario2);
+
+sumatoriaSalarioOptional.ifPresent(System.out::println);
 ```
 
 * Average
