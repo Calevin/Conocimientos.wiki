@@ -5,19 +5,34 @@
 * Pueden ser sin estado o con estado.
 
 ### Tipos
- *siempre retornan otro Stream*, son encoladas hasta que una operación terminal sea invocada (son Lazy). Pueden ser sin estado o con estado.
 
-* Filter
+* **filter**
+
+ Produce un stream que solo contiene los elementos que cumplen con el [Predicate](https://github.com/Calevin/Conocimientos/wiki/Function:-Predicate) (se puede componer con _and_, _or_ o _negate_).
+
 ```Java
  Stream<T> filter(Predicate<? super T> predicate);
-```
-* Map
 
- Produce un stream en el que cada elemento del  stream original está asociado a un nuevo valor.
+empleados
+    .stream()
+    .filter(e -> e.getEdad() > 21)
+    .forEach(System.out:println); 
+```
+
+* **map y mapToDouble/mapToInt/mapToLong**
+
+ Produce un stream en el que cada elemento del stream original está asociado a un nuevo valor.
 
 ```Java
  <R> Stream<R> map(Function<? super T, ? extends R> mapper);
+
+empleados
+    .stream()
+    .map(e -> new Edad(e.getEdad()))
+    .forEach(System.out::println); 
 ```
+mapToDouble/mapToInt/mapToLong: Se deben utilizar para evitar el auto-boxing
+
 * Order
 
 * Function
@@ -28,6 +43,17 @@
 ```Java
  Stream<T> sorted(Comparator<? super T> comparator);
  Stream<T> sorted(); //Usa comparator por defecto
+
+Documento.documentosParaTest()
+		.stream()
+		.sorted(Comparator.comparing(Documento::getTitulo))
+		.forEach(System.out::println);
+
+Documento.documentosParaTest()
+		.stream()
+		.sorted(Comparator.comparing(Documento::getTitulo)
+				.thenComparing(Documento::getVersion))
+		.forEach(System.out::println);
 ```
 * Distinct
 
