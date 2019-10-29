@@ -1,15 +1,15 @@
-### Características
+## Características
 Esta operación inicia el procesamiento de las operaciones intermedias. 
 
 Siempre producen un resultado, pueden retornar un objeto, una colección o nada/void (usando Optional)
 
-* **sum** (solo en IntStream/LongStream/DoubleStream)
+### Sum
+Retorna la suma de todos los elementos (solo en IntStream/LongStream/DoubleStream).
 
- Retorna la suma
+### Min
+Devuelven el menor valor de los elementos.
 
-* **Min**
-Devuelven el valor menor de los elementos
-
+Firma:
 ```Java
 Optional<T> min(Comparator<? super T> comparator);
 OptionalInt mix() //en IntStream
@@ -17,15 +17,18 @@ OptionalLong mix() //en LongStream
 OptionalDouble mix() //en DoubleStream
 ```
 
-* **Max**
-Devuelven el valor mayor de los elementos
+### Max
+Devuelven el mayor valro de los elementos.
 
+Firma:
 ```Java
 Optional<T> max(Comparator<? super T> comparator);
 OptionalInt max() //en IntStream
 OptionalLong max() //en LongStream
 OptionalDouble max() //en DoubleStream
-
+```
+Ejemplo:
+```Java
 empleados.
     .stream()
     .max(
@@ -33,27 +36,30 @@ empleados.
     .forEach(System.out::println);   
 ```
 
-* toArray
+### toArray
 
- Crea un arreglo con los resultados del stream
+ Crea un arreglo con los resultados del stream.
 
-* forEach
+### forEach
 
- Realiza un procesamiento sobre cada elemento 
+ Realiza un procesamiento sobre cada elemento.
 
-* collect 
+### collect 
 
  Crea una colección de elementos que contienen los resultados de las operaciones anteriores del stream.
  Ejemplos: Collectors.toList, Collectors.toSet, Collectors.toMap.
 
-* Reduce
+### Reduce
 
  Reduce los elementos del stream a **un solo** valor mediante una función de acumulación.
 
+Firma:
 ```Java
 //T,U -> R
 Optional<T> reduce(BinaryOperator<T> accumulator);
-
+```
+Ejemplos:
+```Java
 List<Integer> numeros = Arrays.asList(1, 2, 3, 4 , 5 );
 int suma = (int) numeros.stream()
     .filter(n -> n % 2 == 1)
@@ -79,30 +85,30 @@ Optional<Documento> mayorVersion = Documento.documentosParaTest()
 	.reduce(Versionable::esVersionMayor);
 ```
 
-* Average
+### Average
 
- Calcula el promedio de los elementos
+ Calcula el promedio de los elementos.
 
-* Count
+### Count
 
- Devuelve el numero de elementos
+ Devuelve el numero de elementos.
 
 
-* findFirst
+### findFirst
 
- Encuentra el primero que cumple la condición
+ Encuentra el primero que cumple la condición.
 
-* findAny
+### findAny
 
- Encuentra cualquier elemento que cumpla la condición
+ Encuentra cualquier elemento que cumpla la condición.
 
-* anyMatch/allMatch/noneMatch
+### anyMatch/allMatch/noneMatch
 
- Devuelve un boolean en caso de que cumplan alguno, todos o ninguno la condición
+ Devuelve un boolean en caso de que cumplan alguno, todos o ninguno la condición.
 
+ Firmas:
 ```Java
 boolean anyMatch(Predicate<? super T) predicate);
 boolean allMatch(Predicate<? super T) predicate);
 boolean noneMatch(Predicate<? super T) predicate);
 ```
-
