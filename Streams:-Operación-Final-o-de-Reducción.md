@@ -61,7 +61,8 @@ int suma = (int) numeros.stream()
     .reduce(0, Integer::sum);
 
 //cuando el metodo reduce no tiene identity (primer parametro) devuelve un Optional
-//para contemplar el caso de que un filter elimine todos los elementos y no tenga "nada" que retornar.
+//para contemplar el caso de que un filter elimine todos los elementos 
+//y no tenga "nada" que retornar.
 OptionalInt sumatoriaSalarioOptional= Empleado.empleadosParaTest()
 	.stream()
 	.filter(e->e.getSalario()>1_000_000)
