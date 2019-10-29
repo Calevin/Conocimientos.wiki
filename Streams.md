@@ -39,6 +39,9 @@
 
 **2. [Operaciones Intermedias (es opcional)](https://github.com/Calevin/Conocimientos/wiki/Streams:-Operaciones-Intermedias)**
 * Filter
+
+ Produce un stream que solo contiene los elementos que cumplen con el predicate.
+
 ```Java
  Stream<T> filter(Predicate<? super T> predicate);
 ```
