@@ -63,7 +63,8 @@ Supplier<ArrayList<String>> proveedor = ArrayList::new;
 //BiConsumer<ArrayList<String>, String> acumulador = (lista, str) -> lista.add(str);
 BiConsumer<ArrayList<String>, String> acumulador = ArrayList::add;
 		
-//BiConsumer<ArrayList<Empleado>, ArrayList<Empleado>> combinador = (lista1, lista2) -> lista1.addAll(lista2);
+//BiConsumer<ArrayList<Empleado>, ArrayList<Empleado>> combinador 
+//    = (lista1, lista2) -> lista1.addAll(lista2);
 BiConsumer<ArrayList<String>, ArrayList<String>> combinador = ArrayList::addAll;
 
 empleados.
@@ -73,11 +74,17 @@ empleados.
 ```
  Ejemplo _no literal_ **usar**: Collectors.toList, Collectors.toSet, Collectors.toMap.
 ```Java
+//To list
 List<Nombres> = 
     empleados.
     .stream()
     .map(Empleado::getNombre())
     .collect(Collectors.toList());
+
+//To map
+Map<Integer, Empleado> mapEmpleados = Empleado.empleadosParaTest()
+    .stream()
+    .collect(Collectors.toMap(Empleado::getId, p->p));
 ```
 ### Reduce
 
