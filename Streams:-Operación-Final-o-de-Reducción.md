@@ -70,6 +70,13 @@ OptionalInt sumatoriaSalarioOptional= Empleado.empleadosParaTest()
 	.reduce((salario1, salario2)->salario1+salario2);
 
 sumatoriaSalarioOptional.ifPresent(System.out::println);
+
+//Reduce no solo sirve como acumulador, por ejemplo se puede
+//usa un BiOperator que es una especialización de BiFunction
+//En vez de acumular lo que se hace es ir almacenando el mayor
+Optional<Documento> mayorVersion = Documento.documentosParaTest()
+	.stream()
+	.reduce(Versionable::esVersionMayor);
 ```
 
 * Average
