@@ -80,6 +80,10 @@ Stream<T> peek(Consumer<? super T> action);
  Esta operación inicia el procesamiento de las operaciones intermedias.
  Siempre producen un resultado, pueden retornar un objeto, una colección o nada/void (usando Optional)
 
+* **sum** (solo en IntStream/LongStream/DoubleStream)
+
+ Retorna la suma
+ 
 * toArray
 
  Crea un arreglo con los resultados del stream
