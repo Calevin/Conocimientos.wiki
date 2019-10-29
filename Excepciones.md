@@ -9,3 +9,6 @@
 Dos escenarios:
 * El procedimiento hace lo que tiene que hacer
 * No hace nada y comunica la razón de porque no pudo hacer nada.
+
+### Fuentes:
+http://xurxodev.com/desde-donde-comunicar-o-tratar-situaciones-de-error/
