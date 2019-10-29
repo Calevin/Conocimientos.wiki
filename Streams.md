@@ -37,10 +37,7 @@
 * Resources (por ejemplo archivos): Files.lines(Paths.get("readme.txt"));
 * Rangos de stream
 
-**2. Operaciones Intermedias (es opcional)**
-
- *siempre retornan otro Stream*, son encoladas hasta que una operación terminal sea invocada (son Lazy). Pueden ser sin estado o con estado.
-
+**2. [Operaciones Intermedias (es opcional)](https://github.com/Calevin/Conocimientos/wiki/Streams:-Operaciones-Intermedias)**
 * Filter
 ```Java
  Stream<T> filter(Predicate<? super T> predicate);
