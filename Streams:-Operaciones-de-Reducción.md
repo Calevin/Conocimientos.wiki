@@ -149,3 +149,6 @@ boolean anyMatch(Predicate<? super T) predicate);
 boolean allMatch(Predicate<? super T) predicate);
 boolean noneMatch(Predicate<? super T) predicate);
 ```
+
+### Fuentes:
+https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html
