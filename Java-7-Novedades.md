@@ -72,6 +72,21 @@ public void newMultiMultiCatch(){
 #### Nueva API NIO2.0
 Java 7 tiene también una nueva API, NIO 2.0, que proporciona mejoras a la hora de trabajar con Java IO. El nuevo paquete java.nio.file viene con nuevas clases e interfaces como Path, Paths, FileSystem, FileSystems y otras. Path, por ejemplo, es el equivalente mejorado de java.io.File.
 
+| Nombre | Tipo      | Responsabilidad  |
+|:-------|:---------:|-----------------:|
+| Path   | Interface | Gestiona ruta    |
+| Paths  | Clase     | Obtiene ruta     |
+| Files   | Clase     | Uso de rutas     |
+
+##### Path: 
+* getFileName()
+* toAbsolutePath()
+##### Paths:
+* Path get("archivo.txt);
+##### Files:
+* copy(Path ruta, Path rutaDestino);
+* Stream <Path> Files.list(Path);
+
 #### Identificadores exóticos
  Los identificadores exóticos están aquí por la proposición JSR292, que trata principalmente de hacer la JVM accesible a lenguajes dinámicos. 
  Un identificador exótico nos permitiría llamar a una variable "nombre variable con espacios". Lo siguiente sería correcto:
