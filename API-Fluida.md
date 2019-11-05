@@ -36,3 +36,5 @@ https://dzone.com/articles/the-java-8-api-design-principles?fromrel=true
 https://www.arquitecturajava.com/java-fluent-interface-y-properties/
 
 https://www.wikiwand.com/en/Fluent_interface#/Java
+
+https://www.infoq.com/articles/internal-dsls-java/
