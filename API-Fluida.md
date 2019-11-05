@@ -32,3 +32,5 @@ System.out.println(fecha);
 https://dzone.com/articles/java-fluent-api-design
 
 https://dzone.com/articles/the-java-8-api-design-principles?fromrel=true
+
+https://www.arquitecturajava.com/java-fluent-interface-y-properties/
