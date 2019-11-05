@@ -31,11 +31,7 @@
 
 * **[Streams](https://github.com/Calevin/Conocimientos/wiki/Streams)**
 
-* **[Streams: Collector: groupingBy](https://github.com/Calevin/Conocimientos/wiki/Streams:-Collector:-groupingBy)**
-
-* **[Streams: Operaciones de Reducción](https://github.com/Calevin/Conocimientos/wiki/Streams:-Operaciones-de-Reducci%C3%B3n)**
-
-* **[Streams: Operaciones Intermedias](https://github.com/Calevin/Conocimientos/wiki/Streams:-Operaciones-Intermedias)**
+* **[Optional](https://github.com/Calevin/Conocimientos/wiki/Optional)**
 
 ## Java 8: Streams:
 
