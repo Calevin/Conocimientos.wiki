@@ -8,7 +8,7 @@
 
 * **[Collections](https://github.com/Calevin/Conocimientos/wiki/Collections)**
 
-* **[[Concurrencia](https://github.com/Calevin/Conocimientos/wiki/Concurrencia)**
+* **[Concurrencia](https://github.com/Calevin/Conocimientos/wiki/Concurrencia)**
 
 * **[JNDI](https://github.com/Calevin/Conocimientos/wiki/JNDI)**
 
