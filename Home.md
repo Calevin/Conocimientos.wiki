@@ -37,4 +37,39 @@
 
 * **[Streams: Operaciones Intermedias](https://github.com/Calevin/Conocimientos/wiki/Streams:-Operaciones-Intermedias)**
 
+## Java 8: Streams:
+
+* **[Streams](https://github.com/Calevin/Conocimientos/wiki/Streams)**
+
+* **[Collector: groupingBy](https://github.com/Calevin/Conocimientos/wiki/Streams:-Collector:-groupingBy)**
+
+* **[Operaciones de Reducción](https://github.com/Calevin/Conocimientos/wiki/Streams:-Operaciones-de-Reducci%C3%B3n)**
+
+* **[Operaciones Intermedias](https://github.com/Calevin/Conocimientos/wiki/Streams:-Operaciones-Intermedias)**
+
+## Java 8: 
+
+* **[Function](https://github.com/Calevin/Conocimientos/wiki/Function)**
+
+* **[Monada](https://github.com/Calevin/Conocimientos/wiki/Function:-Monada)**
+
+* **[BiConsumer](https://github.com/Calevin/Conocimientos/wiki/Function:-BiConsumer)**
+
+* **[BiFunction](https://github.com/Calevin/Conocimientos/wiki/Function:-BiFunction)**
+
+* **[BinaryOperator (especialización de BiFunction)](https://github.com/Calevin/Conocimientos/wiki/Function:-BinaryOperator-(especializaci%C3%B3n-de-BiFunction))**
+
+* **[BiPredicate](https://github.com/Calevin/Conocimientos/wiki/Function:-BiPredicate)**
+
+* **[Consumer](https://github.com/Calevin/Conocimientos/wiki/Function:-Consumer)**
+
+* **[Predicate](https://github.com/Calevin/Conocimientos/wiki/Function:-Predicate)**
+
+* **[Supplier](https://github.com/Calevin/Conocimientos/wiki/Function:-Supplier)**
+
+* **[UnaryOperator (especialización de Function)](https://github.com/Calevin/Conocimientos/wiki/Function:-UnaryOperator)**
+
+
+
+
 
