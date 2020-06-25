@@ -15,10 +15,11 @@ Dos escenarios:
 
  Responsabilidad: Traer los datos que cumplen dichos filtros.
 
- Casos esperables:
+ **Casos esperables:**
 * Encontrar los datos correspondientes.
 * No encontrar ningún dato correspondiente.
- Casos Excepcionales:
+
+ **Casos Excepcionales:**
 * No poder acceder al origen de los datos.
 
 ### Flujo:
