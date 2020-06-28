@@ -42,21 +42,37 @@ Observamos y comparamos para luego unirlos y buscar un nexo o relación (proposi
 La clasificación es el proceso mental que permite agrupar objetos con base en sus semejanzas.
 
 # Lógica proposicional e inferencias lógicas
-La lógica proposicional analiza las relaciones entre proposiciones, así como la verdad o falsedad de las mismas.
+## Lógica proposicional 
 
-* Variables: Son letras que utilizamos para denotar enunciados y argumentos.
-* Conectores: Son símbolos importantes que ayudan a conectar estas variables, también son llamados conectivos lógicos.
-* Auxiliares: Son signos de agrupación que nos sirve para agrupar y darle sentido de organización de lo que se está escribiendo.
+La lógica proposicional analiza las relaciones entre proposiciones, así como la verdad o falsedad de las mismas, es el nivel más básico de la lógica.
+
+### Elementos de la lógica proposicional
+
+* Variables: Las variables proposicionales son los símbolos que sustituyen a las proposiciones. Son letras que utilizamos para denotar enunciados y argumentos. Las letras más comunes para asignar las variables son p, q, r, s, t.
+
+* Conectores: Alteran, relacionan o conectan enunciados simples haciéndolos complejos. Son símbolos importantes que ayudan a conectar estas variables, también son llamados conectivos lógicos. Los más frecuentes son la negación (¬), la conjunción (^) la disyunción (v), el condicional (→) y el bicondicional (↔).
+
+* Auxiliares:  Cuando son muchos los enunciados complejos en un solo reglón, se utilizan los símbolos auxiliares. No tienen ningún significado lógico, pero se usan con el objetivo de clarificar la comprensión de los enunciados. Son signos de agrupación que nos sirve para agrupar y darle sentido de organización de lo que se está escribiendo. Los símbolos auxiliares son los paréntesis (…) y los corchetes […].
 
 ### Conceptos importantes: 
+
 1.Enunciado: Es un conjunto de palabras que tienen un sujeto y predicado.
+
 2.Proposición: Es un enunciado al que se le puede dar un valor de verdad (verdadero o falso).
-3.Premisa: Es el enunciado/proposición que tenemos afirmado.
-4.Argumento: Es un conjunto de premisas.
-5.Conclusión: Se redacta a partir del argumento.
+
+3. Argumento. Conjunto de proposiciones que sirven de premisas que conducen a una conclusión.
+
+4.Premisa: Proposición aseverada o supuesta que sirve de apoyo o razón para aceptar la conclusión de un argumento.
+
+5.Conclusión: Es la proposición aseverada con base en otras proposiciones (premisas) del argumento.
 
 ### Inferencias lógicas
 Son el proceso de razonamiento por el cual se deriva o extrae una conclusión de una o varias premisas, estas se pueden clasificar según:
+
+**Lógica** es la disciplina que estudia los métodos y principios que se usan para distinguir el razonamiento bueno (correcto) del malo (incorrecto).
+
+**Inferencia** es el proceso de razonamiento, compuesto por proposiciones, por el cual se deriva o extrae una conclusión de una o varias premisas.
+El término Inferencia es considerado como sinónimo de: “predicción”, “derivación” o “deducción”
 
 **Número de premisas:**
 1. Inmediatas: Una sola premisa.
