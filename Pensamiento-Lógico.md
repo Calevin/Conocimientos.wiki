@@ -55,19 +55,55 @@ La lógica proposicional analiza las relaciones entre proposiciones, así como l
 4.Argumento: Es un conjunto de premisas.
 5.Conclusión: Se redacta a partir del argumento.
 
-### inferencias lógicas
+### Inferencias lógicas
 Son el proceso de razonamiento por el cual se deriva o extrae una conclusión de una o varias premisas, estas se pueden clasificar según:
 
 **Número de premisas:**
 1. Inmediatas: Una sola premisa.
 Premisa: Diego siempre llega tarde.
-Conclusión: Entonces, es falso que llegue temprano
+Conclusión: Entonces, es **falso** que llegue temprano
 
 2. Mediatas: Dos o más premisas.
-Premisa 1: Todos los futbolistas son atletas.
-Premisa 2: Diego y Lionel son futbolistas.
-Conclusión: Diego y Lionel son atletas.
+Premisa 1: Todos los **futbolistas son atletas**.
+Premisa 2: Diego y Lionel son **futbolistas**.
+Conclusión: Diego y Lionel son **atletas**.
 
 **Forma de razonamiento:**
 1. Deductivas
+Premisa 1: Ningún mamífero **nace del huevo**. (verdad)
+Premisa 2: Toda ave **nace del huevo**. (verdad)
+Conclusión: Ningún ave es mamifero. (verdad)
+
 2. Inductiva
+Premisa 1: El tucán **tiene pico**.
+Premisa 2: El condor **tiene pico**.
+Premisa 3: EL aguila **tiene pico**.
+Conclusión: Toda ave **tiene pico**.
+
+### Conectivos lógicos
+ Los conectivos lógicos transforman las proposiciones simples en complejas, es decir, vamos a unir dos o más proposiciones con estos conectivos.
+
+| CONECTIVO     | SE LEE                 | SÍMBOLO  |
+| ------------- |:----------------------:|:--------:|
+| Negación      | Se lee No, nunca, jamás| ¬, ~  |
+| Conjunción    | Y                      | ^, &  |
+| Disyunción    | O                      |  |
+| Condicional   | Si… entonces           |-> |
+| Bicondicional | Si y sólo si           |<-> |
+
+ Ejemplos
+> p: Diego es futbolista
+
+> q: Diego gano un mundial
+
+ Ejemplos
+> ¬p: Diego no es futbolista.
+
+> p^q: Diego es futbolista y gano un mundial.
+
+> p o q: Diego es futbolista o gano un mundial .
+
+> p->q: Si Diego es futbolista entonces gana un mundial. 
+
+> q<->p: Gana un mundial si y sólo si Diego es futbolista.
+
