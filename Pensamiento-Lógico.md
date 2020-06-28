@@ -1,4 +1,4 @@
-## Habilidades básicas del pensamiento
+# Habilidades básicas del pensamiento
 Procesos que permiten obtener información del objeto de observación y concluir al respecto.
 
 * Observación
@@ -41,11 +41,33 @@ Observamos y comparamos para luego unirlos y buscar un nexo o relación (proposi
 ### Clasificación
 La clasificación es el proceso mental que permite agrupar objetos con base en sus semejanzas.
 
-## Lógica proposicional e inferencias lógicas
+# Lógica proposicional e inferencias lógicas
 La lógica proposicional analiza las relaciones entre proposiciones, así como la verdad o falsedad de las mismas.
 
 * Variables: Son letras que utilizamos para denotar enunciados y argumentos.
 * Conectores: Son símbolos importantes que ayudan a conectar estas variables, también son llamados conectivos lógicos.
 * Auxiliares: Son signos de agrupación que nos sirve para agrupar y darle sentido de organización de lo que se está escribiendo.
 
+### Conceptos importantes: 
+1.Enunciado: Es un conjunto de palabras que tienen un sujeto y predicado.
+2.Proposición: Es un enunciado al que se le puede dar un valor de verdad (verdadero o falso).
+3.Premisa: Es el enunciado/proposición que tenemos afirmado.
+4.Argumento: Es un conjunto de premisas.
+5.Conclusión: Se redacta a partir del argumento.
 
+### inferencias lógicas
+Son el proceso de razonamiento por el cual se deriva o extrae una conclusión de una o varias premisas, estas se pueden clasificar según:
+
+**Número de premisas:**
+1. Inmediatas: Una sola premisa.
+Premisa: Diego siempre llega tarde.
+Conclusión: Entonces, es falso que llegue temprano
+
+2. Mediatas: Dos o más premisas.
+Premisa 1: Todos los futbolistas son atletas.
+Premisa 2: Diego y Lionel son futbolistas.
+Conclusión: Diego y Lionel son atletas.
+
+**Forma de razonamiento:**
+1. Deductivas
+2. Inductiva
