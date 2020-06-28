@@ -60,44 +60,62 @@ La lógica proposicional analiza las relaciones entre proposiciones, así como l
 
 2.Proposición: Es un enunciado al que se le puede dar un valor de verdad (verdadero o falso).
 
-3. Argumento. Conjunto de proposiciones que sirven de premisas que conducen a una conclusión.
+3.Argumento: Conjunto de proposiciones que sirven de premisas que conducen a una conclusión.
 
 4.Premisa: Proposición aseverada o supuesta que sirve de apoyo o razón para aceptar la conclusión de un argumento.
 
 5.Conclusión: Es la proposición aseverada con base en otras proposiciones (premisas) del argumento.
 
-### Inferencias lógicas
-Son el proceso de razonamiento por el cual se deriva o extrae una conclusión de una o varias premisas, estas se pueden clasificar según:
+## Inferencia lógica
+ Es el proceso de razonamiento por el cual se deriva o extrae una conclusión de una o varias premisas.
 
 **Lógica** es la disciplina que estudia los métodos y principios que se usan para distinguir el razonamiento bueno (correcto) del malo (incorrecto).
 
 **Inferencia** es el proceso de razonamiento, compuesto por proposiciones, por el cual se deriva o extrae una conclusión de una o varias premisas.
 El término Inferencia es considerado como sinónimo de: “predicción”, “derivación” o “deducción”
 
-**Número de premisas:**
-1. Inmediatas: Una sola premisa.
+### Tipos de inferencia.
+
+**Según el número de premisas:**
+1. Inmediatas: Presenta una sola premisa, de la cual derivamos una conclusión.
+
 Premisa: Diego siempre llega tarde.
+
 Conclusión: Entonces, es **falso** que llegue temprano
 
-2. Mediatas: Dos o más premisas.
+2. Mediatas: Compuesto por dos o más premisas de las cuales se deriva la conclusión.
+
 Premisa 1: Todos los **futbolistas son atletas**.
+
 Premisa 2: Diego y Lionel son **futbolistas**.
+
 Conclusión: Diego y Lionel son **atletas**.
 
-**Forma de razonamiento:**
-1. Deductivas
+**Según la forma de razonamiento:**
+1. Deductivas: Razonamiento cuya conclusión se deriva del contenido directo de las premisas enunciadas
+
 Premisa 1: Ningún mamífero **nace del huevo**. (verdad)
+
 Premisa 2: Toda ave **nace del huevo**. (verdad)
+
 Conclusión: Ningún ave es mamifero. (verdad)
 
-2. Inductiva
+2. Inductiva: Razonamiento cuyas premisas representan casos particulares de las cuales se deriva una conclusión que resulta un principio general.
+
 Premisa 1: El tucán **tiene pico**.
+
 Premisa 2: El condor **tiene pico**.
+
 Premisa 3: EL aguila **tiene pico**.
+
 Conclusión: Toda ave **tiene pico**.
+
+### Proposiciones lógicas
+La lógica proposicional es la parte de la lógica que estudia la formación de proposiciones complejas a partir de proposiciones simples.
 
 ### Conectivos lógicos
  Los conectivos lógicos transforman las proposiciones simples en complejas, es decir, vamos a unir dos o más proposiciones con estos conectivos.
+
 
 | CONECTIVO     | SE LEE                 | SÍMBOLO  |
 | ------------- |:----------------------:|:--------:|
