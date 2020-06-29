@@ -1,7 +1,13 @@
-## Conjunto
- Un **conjunto** es la agrupación, clase, o colección de objetos o elementos que pertenecen y responden a la misma categoría.
+# Teoría de conjuntos
 
- Existen cuatro formas de las cuales podemos definir los conjuntos:
+ Nos permite utilizar los conjuntos para analizar, clasificar y ordenar conocimientos desarrollando a compleja red conceptual en que almacenamos nuestro aprendizaje.
+
+## Conceptos básicos
+* **Elemento:** Cada uno de los términos que conforma un conjunto.
+* **Conjunto:** Agrupación de elementos que pertenecen a una misma categoría.
+* **Subconjunto:** Conjunto de elementos que tienen las mismas características y que está incluido dentro de otro conjunto más amplio.
+
+## Formas de definir los conjuntos:
 
 1. **Extensión o enumeración:** Sus elementos son encerrados entre llaves y separados por comas. Cada conjunto describe un listado de todos sus elementos. Además, sus elementos no se repiten.
 * A = {A, E, I, O, U}
