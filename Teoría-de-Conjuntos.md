@@ -1,5 +1,4 @@
-## Conceptos Básicos
-### Conjunto
+## Conjunto
  Un **conjunto** es la agrupación, clase, o colección de objetos o elementos que pertenecen y responden a la misma categoría.
 
  Existen cuatro formas de las cuales podemos definir los conjuntos:
@@ -30,21 +29,21 @@ En general si A y B son dos conjuntos cualesquiera, decimos que B es un subconju
 * Si B no es subconjunto de A se indicará con una diagonal B ⊄ A.
 
 
-### Tipos de Conjuntos
-#### Conjunto Universo (U, Ω).
+## Tipos de Conjuntos
+### Conjunto Universo (U, Ω).
 Se denomina así al conjunto formado por todos los elementos del tema de referencia.
 * U = {x/x es un animal}
 * A = {x/x es un mamífero}
 * B = {x/x es un reptil}
 
-#### Conjunto Vacío ( { }, Ø).
+### Conjunto Vacío ( { }, Ø).
 Se denomina así al conjunto que no tiene ningún elemento. A pesar de no tener elementos se le considera como conjunto.
 
-#### Conjunto Unitario.
+### Conjunto Unitario.
 Es el conjunto que tiene un solo elemento.
 Ejemplo: Conjunto de los meses del año que tiene menos de treinta días, solamente febrero pertenece a dicho conjunto.
 
-#### Conjuntos Disjuntos
+### Conjuntos Disjuntos
 Se llaman conjuntos disjuntos aquellos que no tienen ningún elemento que pertenezca a ambos al mismo tiempo.
 
 Ejemplo: Los dos conjuntos siguientes:
@@ -53,7 +52,7 @@ Ejemplo: Los dos conjuntos siguientes:
 
 Son disjuntos ya que no tienen ningún elemento común.
 
-#### Conjuntos Iguales.
+### Conjuntos Iguales.
 Los conjuntos son iguales, si tienen los mismos elementos, por ejemplo:
 El conjunto { a, b, c } también puede escribirse:
 { a, c, b }, { b, a, c }, { b, c, a }, { c, a, b }, { c, b, a }
@@ -61,5 +60,19 @@ El conjunto { a, b, c } también puede escribirse:
 En teoría de conjuntos se acostumbra no repetir a los elementos por ejemplo:
 El conjunto { b, b, b, d, d } simplemente será { b, d }.
 
-#### Conjunto Infinito
+### Conjunto Infinito
 Es aquel conjunto cuya cantidad de elemento no se puede contar; es decir, es aquel conjunto en que sus elementos no se pueden nombrar o enumerar. Son ejemplos de conjuntos infinitos los conjuntos numéricos: números naturales (N), números enteros (Z), números reales ®, números racionales (Q), números imaginarios (I) y números complejos ©.
+
+## Operaciones con Conjuntos.
+
+### Unión:
+La unión de dos conjuntos A y B es el conjunto A ∪ B que contiene cada elemento que está por lo menos en uno de ellos
+
+### Intersección
+La intersección de dos conjuntos A y B es el conjunto A ∩ B que contiene todos los elementos comunes de A y B.
+
+### Diferencia
+La diferencia entre dos conjuntos A y B es el conjunto A \ B que contiene todos los elementos de A que no pertenecen a B.
+
+### Complemento
+El complemento de un conjunto A es el conjunto AC que contiene todos los elementos (respecto de algún conjunto referencial) que no pertenecen a A.
