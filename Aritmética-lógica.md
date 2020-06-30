@@ -1,4 +1,4 @@
-#Aritmética lógica
+# Aritmética lógica
 ## Razones
 Una razón es una comparación entre dos o más cantidades, se puede expresar mediante una fracción o a través de los dos puntos.
 
@@ -11,3 +11,11 @@ El producto de los términos medios es igual al producto de los términos extrem
 
 ## Teorema de Thales
 El Teorema de Thales dice que si dos rectas, son cortadas por un sistema de rectas paralelas, entonces los segmentos que resultan sobre una de las dos rectas son proporcionales a los correspondientes segmentos obtenidos sobre la otra.
+
+# Series Numéricas
+Las series numéricas son sucesiones ordenadas de números que guardan un vínculo entre si.
+
+* Finitas: es una sucesión que tiene final.
+* Infinitas: es una sucesión que no tiene final.
+* Ascendentes: van de un número menor a uno mayor.
+* Descendentes: van de un número mayor a uno menor.
