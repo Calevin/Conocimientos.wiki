@@ -3,8 +3,8 @@
 **Find in files:** ctrl+sift+F
 
 ## Crear tareas
-
+0. **Ctrl+Shift+P** escribir "Tasks"
 1. Ir a "configure task..."
 2. Ir a "Create task.json file from template" y "Others" (se crea en la carpeta .vscode un archivo task.json)
 3. Editar el archivo task.json para crear la tarea
-4. Ctrl+Shift+P -> Run Task -> elegir la tarea
+4. **Ctrl+Shift+P** -> Run Task -> elegir la tarea
