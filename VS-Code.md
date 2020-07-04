@@ -1,4 +1,11 @@
 ## Shortcuts
+**Move line up/down:** Alt + ↑ / ↓
+
+**Comentar multiples lineas:** Ctrl+}
+
+**Abrir archivo o preguntar para crearlo:** Ctrl+ click en una ruta de archivo, 
+
+**Quitar identación:** Shift+Tab
 
 **Find in files:** ctrl+sift+F
 
