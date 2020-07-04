@@ -1,11 +1,12 @@
 ## Shortcuts
+
 **Move line up/down:** Alt + ↑ / ↓
 
 **Comentar multiples lineas:** Ctrl+}
 
 **Abrir archivo o preguntar para crearlo:** Ctrl+ click en una ruta de archivo, 
 
-**Go to Definition:**F12 
+**Go to Definition:** F12 
 
 **Peek Definition:** Alt+F12 (ESC para cerrar peek)
 
@@ -15,6 +16,9 @@
 
 **Open Markdown preview:** Ctrl+Shift+V
 
+**Zen mode:** Ctrl + K Z
+
+**Ocultar/Mostrar sidebar:** Ctrl + B
 
 ## Crear tareas
 0. **Ctrl+Shift+P** escribir "Tasks"
