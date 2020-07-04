@@ -29,6 +29,8 @@
 
 **Ir a una linea:** Ctrl + P => luego escribir : + numero linea
 
+**Rename:** F2
+
 ## Crear Multi-cursores
 **Crear Multi-cursores:** Ctrl + Alt+ ↑ / ↓
 **Crear múltiples cursores usando el "Next find match":** Ctrl + D
