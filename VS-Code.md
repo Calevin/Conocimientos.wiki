@@ -27,6 +27,9 @@
 **Reabrir anterior** Ctrl + Shift + T    
 **Cambiar de tab** Ctrl + TAB          
 
+## Crear Multi-cursores
+**Crear Multi-cursores:** Ctrl + Alt+ ↑ / ↓
+
 ## Crear tareas
 0. **Ctrl+Shift+P** escribir "Tasks"
 1. Ir a "configure task..."
