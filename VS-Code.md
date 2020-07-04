@@ -20,6 +20,8 @@
 
 **Ocultar/Mostrar sidebar:** Ctrl + B
 
+**Abrir nueva terminal:** Ctrl+Shift+
+
 ## Crear tareas
 0. **Ctrl+Shift+P** escribir "Tasks"
 1. Ir a "configure task..."
