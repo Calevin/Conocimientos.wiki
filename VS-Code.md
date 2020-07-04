@@ -22,6 +22,11 @@
 
 **Abrir nueva terminal:** Ctrl+Shift+
 
+**Cerrar tab** Ctrl + W            
+**Cerrar todas** Ctrl + K  Ctrl + W  
+**Reabrir anterior** Ctrl + Shift + T    
+**Cambiar de tab** Ctrl + TAB          
+
 ## Crear tareas
 0. **Ctrl+Shift+P** escribir "Tasks"
 1. Ir a "configure task..."
