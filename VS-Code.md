@@ -5,6 +5,10 @@
 
 **Abrir archivo o preguntar para crearlo:** Ctrl+ click en una ruta de archivo, 
 
+**Go to Definition:**F12 
+
+**Peek Definition:** Alt+F12 (ESC para cerrar peek)
+
 **Quitar identación:** Shift+Tab
 
 **Find in files:** ctrl+sift+F
