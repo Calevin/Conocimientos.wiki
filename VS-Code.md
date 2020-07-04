@@ -2,6 +2,9 @@
 
 **Find in files:** ctrl+sift+F
 
+**Open Markdown preview:** Ctrl+Shift+V
+
+
 ## Crear tareas
 0. **Ctrl+Shift+P** escribir "Tasks"
 1. Ir a "configure task..."
