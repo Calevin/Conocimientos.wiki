@@ -27,8 +27,11 @@
 **Reabrir anterior** Ctrl + Shift + T    
 **Cambiar de tab** Ctrl + TAB          
 
+**Ir a una linea:** Ctrl + P => luego escribir : + numero linea
+
 ## Crear Multi-cursores
 **Crear Multi-cursores:** Ctrl + Alt+ ↑ / ↓
+**Crear múltiples cursores usando el "Next find match":** Ctrl + D
 
 ## Crear tareas
 0. **Ctrl+Shift+P** escribir "Tasks"
