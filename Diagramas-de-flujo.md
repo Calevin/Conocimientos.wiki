@@ -12,3 +12,11 @@ Muestra la relación secuencial entre ellas, facilitando la rápida comprensión
 3. Organizarlos por tipo y figura
 4. Crea el diagrama de flujo
 5. Confirma el diagrama
+
+## Los diagramas de flujo pueden:
+
+* Explicar la lógica de un programa.
+* Organizar una perspectiva general antes de codificar.
+* Demostrar organización en el código.
+* Mostrar la estructura de un sitio web o aplicación.
+* Ser útiles para explicar a los demás nuestros proyectos.
