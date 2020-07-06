@@ -1,7 +1,7 @@
 # Git
 
-| Comando                          | Info                      | info  |
-|----------------------------------|-------------------------| -----:|
+| Comando                          | Info                                                                                     | Categoria  |
+|----------------------------------|------------------------------------------------------------------------------------------|:----------:|
 | git config --list                | list all the settings Git | CONFIG |
 | git config --list --show-origin  | gives the source file of the config setting. | CONFIG |
 | git diff <hash1> <hash2> archivo | Compara entre commits | DIFF |
