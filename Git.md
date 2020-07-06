@@ -1,4 +1,4 @@
-# Git
+### Comandos
 
 | Comando                          | Info                                                                                     | Categoria  |
 |----------------------------------|------------------------------------------------------------------------------------------|:----------:|
@@ -30,6 +30,12 @@
 | git log --decorate                          | Te muestra donde se encuentra el head point en el log.                                        | PRETTY |
 | git log --graph --oneline --decorate        | Formateado                                                                                    | PRETTY |
 | git log --pretty=format:"%cn hizo un commit %h el dia %cd" | Muestra mensajes personalizados de los commits.                                | PRETTY |
+
+### Branching
+
+| Comando                          | Info                                                                                     | Categoria  |
+|----------------------------------|------------------------------------------------------------------------------------------|:----------:|
+| git branch                      | list all branchs | BRANCHING |
 
 ### HEAD
 La cabecera o HEAD representan la rama y el commit de esa rama donde estamos trabajando. Por defecto, esta cabecera aparecerá en el último commit de nuestra rama principal. Pero podemos cambiarlo al crear una rama (git branch rama, git checkout -b rama) o movernos en el tiempo a cualquier otro commit de cualquier otra rama con los comandos (git reset id-commit, git checkout rama-o-id-commit).
