@@ -11,6 +11,23 @@
 | git reset --hard <hash commit>   | Borramos toda la información de los commits y del área de staging se borra del historial.| BORRADO |
 | git reset HEAD                   | sacar archivos del área de Staging. | BORRADO |
 
+
+### Stashing
+| Comando                          | Info                                                                                     | Categoria  |
+|----------------------------------|------------------------------------------------------------------------------------------|:----------:|
+| git stash                        | Agregar los cambios al stash | STASH |
+| git stash save "mensaje identificador" | Agregar los cambios al stash con mensaje identificador | STASH |
+| git stash pop                       | Recuperar y sacar de la lista el último estado del stashed | STASH |
+| git stash pop stash@{<num_stash>}   | Para recuperar los cambios de un stash específico y eliminarlo del stash | STASH |
+| git stash apply stash@{<num_stash>} | Para aplicar los cambios de un stash específico (sin eliminarlo del stash) | STASH |
+| git stash list                      | Ver la lista de cambios guardados en Stash  | STASH |
+| git stash branch <nombre_de_la_rama> | Para crear una rama y aplicar el stash mas reciente | STASH |
+| git stash branch <nombre_de_la_rama> stash@{<num_stash>} | Para crear una rama y aplicar un stash específico | STASH |
+| git stash drop                      | Para eliminar los cambios más recientes dentro del stash (el elemento 0) | STASH |
+| git stash drop stash@{<num_stash>}  | Para eliminar los cambios de un stash especifico | STASH |
+| git stash clear                     | Eliminar todos los elementos del stash | STASH |
+
+
 ### Log
 | Comando                          | Info                                                                                     | Categoria  |
 |----------------------------------|----------------------------------------------------------------------------------------------------------|:----------:|
