@@ -27,7 +27,8 @@
 | git stash drop stash@{<num_stash>}  | Para eliminar los cambios de un stash especifico | STASH |
 | git stash clear                     | Eliminar todos los elementos del stash | STASH |
 | git stash -u                        | Para agregar un archivo que estén en el staging (git stash --include-untracked) | STASH | 
-
+| git stash show                      | muestra los cambios registrados en el stash | STASH | 
+| git stash show -p stash@{1} | muestra los cambios registrados en un stash especifico | STASH |
 
 ### Log
 | Comando                          | Info                                                                                     | Categoria  |
