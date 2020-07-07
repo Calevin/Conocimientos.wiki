@@ -36,6 +36,8 @@
 | Comando                          | Info                                                                                     | Categoria  |
 |----------------------------------|------------------------------------------------------------------------------------------|:----------:|
 | git branch                      | list all branchs | BRANCHING |
+| git show-branch --all           | list all branchs + info | BRANCHING |
+
 
 ### Conflictos
 Recuerda que siempre debemos crear un nuevo commit para aplicar los cambios del merge. Si Git puede resolver el conflicto hará commit automáticamente. Pero, en caso de no pueda resolverlo, debemos solucionarlo y hacer el commit.
