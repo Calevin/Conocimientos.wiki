@@ -58,6 +58,14 @@
 | git show-branch --all           | list all branchs + info | BRANCHING |
 
 
+### Limpieza
+| Comando                          | Info                                                                                     | Categoria  |
+|---------------------------------|------------------------------------------------------------------------------------------|:----------:|
+| git clean --dry-run             | Ver que se va a borrar | BORRADO |
+| git clean -f                    | Borrar                 | BORRADO |
+| git clean -f-d                  | Borrar también directorios    | BORRADO |
+| git clean -f -X                 | Borrar ignorando el gitignore | BORRADO |
+
 ### Conflictos
 Recuerda que siempre debemos crear un nuevo commit para aplicar los cambios del merge. Si Git puede resolver el conflicto hará commit automáticamente. Pero, en caso de no pueda resolverlo, debemos solucionarlo y hacer el commit.
 
