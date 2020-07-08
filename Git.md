@@ -52,10 +52,12 @@
 
 ### Branching
 
-| Comando                          | Info                                                                                     | Categoria  |
-|----------------------------------|------------------------------------------------------------------------------------------|:----------:|
-| git branch                      | list all branchs | BRANCHING |
-| git show-branch --all           | list all branchs + info | BRANCHING |
+| Comando                         | Info                                                                                     | Categoria  |
+|---------------------------------|------------------------------------------------------------------------------------------|:----------:|
+| git branch                      | listar branchs                   | BRANCHING |
+| git branch -r                   | listar branchs remotos           | BRANCHING |
+| git branch -a                   | listar branchs locales y remotos | BRANCHING |
+| git show-branch --all           | list all branchs + info          | BRANCHING |
 
 
 ### Limpieza
