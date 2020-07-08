@@ -26,6 +26,13 @@ Permite almacenar y analizar los datos y eventos de los registros de GCP y AWS.
 * Almacena registros por hasta 90 días.
 * Se integra con los servicios de Google Cloud Platform.
 
+### Traces
+Es un sistema de rastreo que te permite revisar la latencia de tus aplicaciones. 
+* Puedes hacer seguimiento de como se están propagando las solicitudes. 
+* Permite detectar cuellos de botella.
+* Detecta problemas.
+* Hace evaluación de rendimiento.
+
 ### Fuentes
 https://cloud.google.com/products/operations
 
