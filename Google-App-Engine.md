@@ -92,10 +92,10 @@ Ejemplo con Let's Encrypt
 3. Let's Encrypt pide poner un archivo en una ruta especifica para validar
 
 ### Tipos de instancias en App Engine
-* Tipo residente: Corren todo el tiempo y no se apagan para garantizar el rendimiento de la
+* **Tipo residente**: Corren todo el tiempo y no se apagan para garantizar el rendimiento de la
 aplicación. Tendrás siempre el mejor rendimiento pero los costos son mas altos.
 
-* Tipo dinámico: Mas elástica, se prenden y apagan máquinas de acuerdo con la necesidad
+* **Tipo dinámico**: Mas elástica, se prenden y apagan máquinas de acuerdo con la necesidad
 del negocio. El prender y apagar las maquinas te ayuda a reducir los costos pero puede afectar el
 performance del sistema.
 
@@ -108,6 +108,8 @@ performance del sistema.
 * Escalamiento automático, usa ambos tipos de instancias, le puedes configurar n instancias
 de tipo residente, pero si tu aplicación requiere mas demanda puede crecer de manera
 dinámica. Estas maquinas se van a apagar hasta el número mínimo n que definiste.
+
+**La configuración de escalamiento se realiza en el archivo app.yaml**
 
 ### Fuentes
 [Documentación de Google App Engine](https://cloud.google.com/appengine/docs/)
