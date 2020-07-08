@@ -26,6 +26,16 @@ Restricciones: no se pueden hacer escrituras al filesystem, las peticiones no pu
 * Buscas la mayor economía posible.
 * Tienes picos de tráfico repentinos
 
+#### Google App Engine Flexible
+Caracteristicas:
+* Acceso pos SSH.
+* Escritura sobre el disco.
+* Puedes usar librerías de terceros.
+* Despliegues sobre Docker.
+* ¿Cuándo usar Flexible?
+
+Requieres acceder a recursos del Sistema Operativo.
+Usas librerías de terceros.
 
 ### Fuentes
 [Documentación de Google App Engine](https://cloud.google.com/appengine/docs/)
