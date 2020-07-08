@@ -111,6 +111,20 @@ dinámica. Estas maquinas se van a apagar hasta el número mínimo n que definis
 
 **La configuración de escalamiento se realiza en el archivo app.yaml**
 
+### Cloud Tasks
+Es una caraterística de App Engine que nos permite manejar tarea en segundo plano.
+
+Tipos de colas de tareas:
+
+* **Push**: Tareas que trabajan para recibir inputs. Tienen un limite. Garantizan la ejecución de la tarea.
+
+* **Pull**: Reaccionan cuando otra actividad se ejecuta.
+
+ Se configuran en el archivo queue.yaml o mediante Cloud Tasks API [comparación](https://cloud.google.com/tasks/docs/queue-yaml)
+
+[Revisar](https://cloud.google.com/tasks/)
+
+
 ### Fuentes
 [Documentación de Google App Engine](https://cloud.google.com/appengine/docs/)
 
