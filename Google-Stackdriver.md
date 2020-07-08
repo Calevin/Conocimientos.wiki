@@ -32,6 +32,9 @@ Es un sistema de rastreo que te permite revisar la latencia de tus aplicaciones.
 * Permite detectar cuellos de botella.
 * Detecta problemas.
 * Hace evaluación de rendimiento.
+* Se integra con los servicios de Google Cloud Platform.
+* Permite crear reportes 
+* Permite análisis en tiempo real
 
 ### Fuentes
 https://cloud.google.com/products/operations
