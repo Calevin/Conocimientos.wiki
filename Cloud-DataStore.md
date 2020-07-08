@@ -7,6 +7,9 @@
 * Orientada a la redundancia
 * Soporta transacciones ACID. 
 
+## Conceptos
+* Entity: A single object
+* 
 
 ### Links
 console.cloud.google.com
