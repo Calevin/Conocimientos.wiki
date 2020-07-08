@@ -131,9 +131,38 @@ Se puede agendar la ejecución en una fecha o intervalos específicos.
 
 Se configura mediante el archivo cron.yaml.
 [Documentación con Java 11](https://cloud.google.com/appengine/docs/standard/java11/scheduling-jobs-with-cron-yaml)
+
 [The right way of implementing Cron and Task Queues on Google App Engine](https://www.igorkromin.net/index.php/2018/03/22/the-right-way-of-implementing-cron-and-task-queues-on-google-app-engine/)
 
+[Supported Time Zone Values](https://cloud.google.com/dataprep/docs/html/Supported-Time-Zone-Values_66194188?hl=es-419)
 
+### Cloud Endpoints
+
+* Herramientas en backedn para generar APIs RESTful
+* Generación dinámica de cliente en JS, iOS o Android
+* Autenticación, serialización de datos, API Explorer
+* Alta escalabilidad y disponibilidad
+
+[Google APIs Explorer](https://developers.google.com/apis-explorer/)
+
+### Google Cloud Security Scanner
+* identica vulnerabilidades
+* Ejecuta todas las posibles entradas que pueda tener un usuario
+
+#### Cosas que busca el scanner:
+* XSS Cross site scripting. Inserción de código JS.
+* Flash injection.
+* Contenido mixto (HTTP o HTTPS).
+* Borrar contraseñas de texto
+* Uso de librerías de JS que sean inseguras u obsoletas.
+
+#### Recomendaciones para un escaneo seguro
+
+* Corre el escaneo en un entorno de pruebas.
+* Usa una cuenta de pruebas
+* Bloquea elementos individuales de UI.
+* Realiza respaldo de tus datos
+* Excluye URLs
 
 ### Fuentes
 [Documentación de Google App Engine](https://cloud.google.com/appengine/docs/)
