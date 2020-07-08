@@ -146,6 +146,8 @@ Se configura mediante el archivo cron.yaml.
 [Google APIs Explorer](https://developers.google.com/apis-explorer/)
 
 ### Google Cloud Security Scanner
+Dashboard -> Scurity Scan
+
 * identica vulnerabilidades
 * Ejecuta todas las posibles entradas que pueda tener un usuario
 
@@ -163,6 +165,23 @@ Se configura mediante el archivo cron.yaml.
 * Bloquea elementos individuales de UI.
 * Realiza respaldo de tus datos
 * Excluye URLs
+
+### Reglas de Firewall
+Dashboard -> Firewall Rules
+
+* Permite o restringe trafico de redes especificas
+* Permite el trafico solo de servicios específicos
+* Bloquea direcciones IP abusivas 
+
+### Identity Access Proxy
+Security -> Aware proxy
+
+ Administra el acceso a la app y recursos, a nivel de cuentas
+
+### Cloud Source Repositories
+ Manejo de repositorios alojados en Google Cloud Platform
+
+
 
 ### Fuentes
 [Documentación de Google App Engine](https://cloud.google.com/appengine/docs/)
