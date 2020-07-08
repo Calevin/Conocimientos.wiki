@@ -124,6 +124,13 @@ Tipos de colas de tareas:
 
 [Revisar](https://cloud.google.com/tasks/)
 
+### Tareas programadas (CRON)
+Es un servicio que nos permite ejecutar tareas cada cierto tiempo. Son tareas que se pueden ejecutar automáticamente.
+
+Se puede agendar la ejecución en una fecha o intervalos específicos.
+
+Se configura mediante el archivo cron.yaml.
+[Documentación con Java 11](https://cloud.google.com/appengine/docs/standard/java11/scheduling-jobs-with-cron-yaml)
 
 ### Fuentes
 [Documentación de Google App Engine](https://cloud.google.com/appengine/docs/)
