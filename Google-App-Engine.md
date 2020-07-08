@@ -180,6 +180,16 @@ Security -> Aware proxy
 
 ### Cloud Source Repositories
  Manejo de repositorios alojados en Google Cloud Platform
+* Se puede sincronizar con repositorios git de Github, etc
+
+
+### Stackdriver Debugger
+ Herramientas que nos permiten hacer la revisión y analisis de código en la nube, en producción.
+* Permite verificar el estado de la app
+* Permite usar breakpoints
+* Soporte para IDEs
+* Configuración secilla
+* Se puede usar con Cloud Source Repositories o con Github, Gitlab, etc
 
 
 
