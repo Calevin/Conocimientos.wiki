@@ -1,8 +1,8 @@
 # GAE Cloud Shell
 
 Comandos 
-| Comando                               | Resultado          | Info  |
-| ------------------------------------- |--------------------|:-----:|
+| Comando                               | Resultado          |
+| ------------------------------------- |--------------------|
 | gcloud app deploy                     | Realizar el despliegue del hola mundo al proyecto previamente configurado |
 | gcloud auth login                     | Realizar login en tu proyecto de GCP desde una línea de comandos |
 | cd <-directorio->                     | Entrar al directorio del proyecto |
