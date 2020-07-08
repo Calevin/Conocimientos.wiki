@@ -35,7 +35,9 @@
 |----------------------------------|----------------------------------------------------------------------------------------------------------|:----------:|
 | git log -3                                  | Limitamos el número de commits.                                                               | LOG |
 | git log -p                                  | Explica el número de líneas que se cambiaron y te muestra que se cambió en el contenido.      | LOG |
-| git shortlog                                | Indica que commits ha realizado un usuario, mostrando el usuario y el titulo de sus commits.  | LOG |
+| git shortlog                                | Indica cuantos commits ha realizado un usuario, mostrando el usuario y el titulo de sus commits.  | LOG |
+| git shortlog -sn                            | Indica que commits ha realizado un usuario, mostrando el usuario y el titulo de sus commits.  | LOG |
+| git shortlog -sn --all --no-merges          | Indica que commits ha realizado un usuario, incluyendo commits borrado, excluyendo merge commits  | LOG |
 | git log --stat                              | Explica el número de líneas que se cambiaron brevemente.                                      | LOG |
 | git log --author=“Name Author”              | Commits realizados por autor que cumplan exactamente con el nombre.                           | LOG |
 | git log -S “Por contenido”                  | Buscar los commits con el contenido dentro del archivo.                                       | BUSCAR |
@@ -68,7 +70,6 @@
 | git clean -f-d                  | Borrar también directorios    | BORRADO |
 | git clean -f -X                 | Borrar ignorando el gitignore | BORRADO |
 
-
 ### Re-Escribir la historia
 | Comando                          | Info                                                                    | Categoria  |
 |---------------------------------|--------------------------------------------------------------------------|:----------:|
@@ -78,6 +79,14 @@
 | git reset --soft <hash> | Recuperará todos los cambios diferentes al commit <hash>, se agregan al staging, se mueve el head al commit <hash> | |
 | git merge <hash> | Merge con commit especifico | |
 | git checkout -b <nombre_branch> <hash> | Recuperar branch | |
+
+
+### Blame
+| Comando                          | Info                                                                    | Categoria  |
+|---------------------------------|--------------------------------------------------------------------------|:----------:|
+| git blame <ARCHIVO>             | muestra quien hizo cada cosa linea por linea |  |
+| git blame ARCHIVO -L<l1>,<l2>| muestra quien hizo cada cosa linea por linea en lineas indicadas |  |
+
 
 ### Conflictos
 Recuerda que siempre debemos crear un nuevo commit para aplicar los cambios del merge. Si Git puede resolver el conflicto hará commit automáticamente. Pero, en caso de no pueda resolverlo, debemos solucionarlo y hacer el commit.
