@@ -131,6 +131,9 @@ Se puede agendar la ejecución en una fecha o intervalos específicos.
 
 Se configura mediante el archivo cron.yaml.
 [Documentación con Java 11](https://cloud.google.com/appengine/docs/standard/java11/scheduling-jobs-with-cron-yaml)
+[The right way of implementing Cron and Task Queues on Google App Engine](https://www.igorkromin.net/index.php/2018/03/22/the-right-way-of-implementing-cron-and-task-queues-on-google-app-engine/)
+
+
 
 ### Fuentes
 [Documentación de Google App Engine](https://cloud.google.com/appengine/docs/)
