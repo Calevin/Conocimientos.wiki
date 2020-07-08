@@ -1,10 +1,10 @@
 # Google App Engine (GAE)
-### Problemas del modelo tradicional
+### **Problemas del modelo tradicional**
 * Elementos a gestionar: Hardware, SO, Servidor, BD, seguridad, actualizaciones...
 * Escalabilidad
 * Velocidad de entrega
 
-### Ventajas de GAE
+### **Ventajas de GAE**
  Enfocate en la aplicación y no en la infraestructura.
 
 * Fácil: No es necesario conocimientos avanzados.
@@ -13,29 +13,87 @@
 * Económico: Se paga según el uso.
 * Simple:
 
-### App Engine Standard vs App Engine Flexible
-#### Google App Engine Standard
+## App Engine Standard vs App Engine Flexible
+### **Google App Engine Standard**
  
-Google App Engine Estándar es el entorno que trabaja Google en sus aplicaciones desde el año 2008. En este ambiente podemos usar diferentes [lenguajes](https://cloud.google.com/appengine/docs/standard/)como Python, Java, Ruby, PHP, GO y Node.js.
+Funciona con contenedores con runtimes especificos, los cuales soportan: [lenguajes](https://cloud.google.com/appengine/docs/standard/) Python, Java, Ruby, PHP, GO y Node.js.
 
-Restricciones: no se pueden hacer escrituras al filesystem, las peticiones no pueden tardar mas de 60 segundos y el uso de software de terceros es limitado.
-
-¿Cuándo deberías usar GAE Standard?
-
-* Vas a desarrollar desde cero.
-* Buscas la mayor economía posible.
-* Tienes picos de tráfico repentinos
-
-#### Google App Engine Flexible
 Caracteristicas:
+* Runtimes Especificos
+* Autoescalamiento
+* Cuota gratuita
+* Precio basado en uso 
+
+Restricciones: 
+* No se pueden hacer escrituras al filesystem (ej: variable de entorno)
+* Las peticiones no pueden tardar mas de 60 segundos
+* El uso de software de terceros es limitado.
+
+_**¿Cuándo deberías usar GAE Standard?**_
+
+* Desarrollo desde cero.
+* Si se Busca la mayor economía posible.
+* Si el proyecto tiene picos de tráfico repentinos
+
+### **Google App Engine Flexible**
+Caracteristicas:
+* Runtimes personalizados
+* Precio basado en use de computo
 * Acceso pos SSH.
 * Escritura sobre el disco.
 * Puedes usar librerías de terceros.
 * Despliegues sobre Docker.
-* ¿Cuándo usar Flexible?
 
-Requieres acceder a recursos del Sistema Operativo.
-Usas librerías de terceros.
+_**¿Cuándo usar Flexible?**_
+
+* Requieres acceder a recursos del Sistema Operativo.
+* Usas librerías de terceros.
+* Si se busca mayor control sobre la configuración
+
+### **Servicios de App Engine**
+* Servicios, aquitectura orientada a microservicios.
+* Versiones, varias versiones de tu aplicación que puedes usar como quieras.
+* Maquinas virtuales.
+* Memcache, base de datos volatil de tipo llave/valor. Puede acceder mediante APIs.
+* Mail
+* Blobstore, para almacenamiento de elementos de gran tamaño.
+* Busqueda sobre informacion indexada
+
+### **Herramientas**
+#### Cloud SDK 
+Interfaz de línea de comandos para el uso de productos y servicios en GCP
+
+localhost:8000 para ver consola web
+
+#### Cloud Shell
+Línea de comandos basada en el navegador
+
+### **Manejo de versiones en App Engine**
+
+ Sirve para migrar tráfico a las nuevas versiones de tu aplicación, tambien sirve para dividir el tráfico entre dos o más versiones de tu aplicación.
+
+ Ver [A/B Testing](https://www.inboundcycle.com/blog-de-inbound-marketing/que-es-el-testing-ab)
+
+ En la pestaña Versions se puede splitear el trafico, seleccionado % para cada version.
+
+ ### **Dominios personalizados y certificados SSL**
+ Ventajas dominio .app
+ * Más seguro
+ * Obtener un dominio más memorables
+ * Una mnaera más rapida de que se encuentre nuestro sitio
+
+#### certificados SSL
+ 1. App Engine -> Settings -> Custom domains -> Add domain
+ 2. Configurar en el proveedor de dominio (por ejemplo google domain's y Let's Encrypt)
+
+Ejemplo con Let's Encrypt
+1. Clonar proyecto desde git
+2. Ejecutar (via Cloud Sheel) /letsencrypt-auto -a manual certonly
+3. Let's Encrypt pide poner un archivo en una ruta especifica para validar
+
+
 
 ### Fuentes
 [Documentación de Google App Engine](https://cloud.google.com/appengine/docs/)
+
+[app.yaml Configuration File](https://cloud.google.com/appengine/docs/flexible/nodejs/reference/app-yaml)
