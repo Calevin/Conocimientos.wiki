@@ -75,6 +75,7 @@
 | git reset --hard <hash> | Perderá todo lo que se encuentra en staging y en el Working directory y se moverá el head al commit  | |
 | git reset --soft <hash> | Recuperará todos los cambios diferentes al commit <hash>, se agregan al staging, se mueve el head al commit <hash> | |
 | git merge <hash> | Merge con commit especifico | |
+| git checkout -b <nombre_branch> <hash> | Recuperar branch | |
 
 ### Conflictos
 Recuerda que siempre debemos crear un nuevo commit para aplicar los cambios del merge. Si Git puede resolver el conflicto hará commit automáticamente. Pero, en caso de no pueda resolverlo, debemos solucionarlo y hacer el commit.
