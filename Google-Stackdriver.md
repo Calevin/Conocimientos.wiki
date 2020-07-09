@@ -12,6 +12,9 @@ StackDrive->Debug
 * Se puede usar con Cloud Source Repositories o con Github, Gitlab, etc
 
 ### Error Reporting
+ Cuenta, analiza y recopila los bloqueos de los servicios de nube en ejecución. Los resultados se muestran en una interfaz centralizada de administración de errores que permite filtrarlos y ordenarlos. Una vista dedicada muestra los detalles de los errores: un gráfico de tiempo, casos, cantidad de usuarios afectados, fechas de primer y último caso y un seguimiento de pila de excepciones limpio. Acepta recibir alertas móviles y por correo electrónico de los errores nuevos. 
+
+
 * Servicio que nos permite analizar la cantidad de errores que tenemos en tiempo real. 
 * Hace agrupamiento de errores.
 * Permite filtrar de manera sencilla.
@@ -19,7 +22,9 @@ StackDrive->Debug
 * Facilita el seguimiento a errores.
 
 ### Logging
-Permite almacenar y analizar los datos y eventos de los registros de GCP y AWS.
+ Incluye almacenamiento para registros, una interfaz de usuario llamada Logs Viewer y una API para administrar registros de manera programática.  
+
+ Permite leer y escribir entradas de registro, buscar y filtrar sus registros, exportar sus registros y crear métricas basadas en registros.
 
 * Genera alertas. 
 * Permite hacer búsquedas detalladas.
