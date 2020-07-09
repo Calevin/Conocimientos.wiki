@@ -28,6 +28,9 @@ Permite almacenar y analizar los datos y eventos de los registros de GCP y AWS.
 
 ### Traces
 Es un sistema de rastreo que te permite revisar la latencia de tus aplicaciones. 
+
+Trace se habilita automáticamente para todas las aplicaciones que se ejecutan en el entorno estándar de App Engine. Para las aplicaciones que se ejecutan en una VM o un contenedor, incluidas las instancias de VM de Compute Engine y el entorno flexible de App Engine, y contenedores en Kubernetes Engine debe hacerse la correspondiente configuración.
+
 * Puedes hacer seguimiento de como se están propagando las solicitudes. 
 * Permite detectar cuellos de botella.
 * Detecta problemas.
