@@ -40,16 +40,4 @@ Existen múltiples soluciones dentro de GC para el manejo de grandes cantidades 
 
 [Curso](https://platzi.com/clases/data-studio/)
 
-# Machine Learning 
-Machine Learning es un mecanismo para mejorar y potenciar sus servicios.
-
-# Vision API
-* Identificación de objetos
-* Detección de rostros y emociones
-* OCR
-* Búsquedas web
-* Identificación de contenido explícito
-* y más
-
-
 [Ejemplo CSV](https://www.kaggle.com/martj42/international-football-results-from-1872-to-2017#results.csv)
