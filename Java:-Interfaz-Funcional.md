@@ -62,7 +62,7 @@ Ejemplo e = () -> {
 ```
 
 ### Hay 4 Grandes Grupos
-* [**Predicate**](https://github.com/Calevin/Conocimientos/wiki/Predicate)
+* [**Predicate**](https://github.com/Calevin/Conocimientos/wiki/Java:-Predicate)
 ```Java
 Predicate<T> {
     boolean test(T t)
@@ -70,7 +70,7 @@ Predicate<T> {
 ```
 **Uso**: Validación de criterios. Ejemplo: parámetro del filter en stream
 
-* [**Supplier**](https://github.com/Calevin/Conocimientos/wiki/Supplier) 
+* [**Supplier**](https://github.com/Calevin/Conocimientos/wiki/Java:-Supplier) 
 ```Java
 Supplier<T> {
     T get()
@@ -78,7 +78,7 @@ Supplier<T> {
 ```
 Uso: Creación de objetos
 
-* [**Consumer**](https://github.com/Calevin/Conocimientos/wiki/Consumer)
+* [**Consumer**](https://github.com/Calevin/Conocimientos/wiki/Java:-Consumer)
 ```Java
 Consumer<T> }
     void accept(T t)
@@ -86,7 +86,7 @@ Consumer<T> }
 ```
 **Uso**: Consumir métodos del parámetro. Tiene efectos secundarios. Ejemplo: parámetro de forEach de stream
 
-* [**Function**](https://github.com/Calevin/Conocimientos/wiki/Function)
+* [**Function**](https://github.com/Calevin/Conocimientos/wiki/Java:-Function)
 ```Java
 Function<T, R> {
     R apply(T t)
