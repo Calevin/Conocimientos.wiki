@@ -174,9 +174,11 @@ Dashboard -> Firewall Rules
 * Bloquea direcciones IP abusivas 
 
 ### Identity Access Proxy
-Security -> Aware proxy
+Security -> Aware proxy: Administra el acceso a la app y recursos, a nivel de cuentas
 
- Administra el acceso a la app y recursos, a nivel de cuentas
+#### ¿Cómo funciona Cloud IAP?
+Cuando una aplicación o recurso está protegido por Cloud IAP, solo se puede acceder a través del proxy por miembros (usuarios) que tienen la función correcta de Identidad de nube y Administración de acceso (Cloud IAM). Cuando otorga a un usuario acceso a una aplicación o recurso mediante Cloud IAP, están sujetos a los controles de acceso detallados implementados por el producto en uso sin requerir una VPN. Cuando un usuario intenta acceder a un recurso protegido por Cloud IAP, Cloud IAP realiza comprobaciones de autenticación y autorización.
+
 
 ### Cloud Source Repositories
  Manejo de repositorios alojados en Google Cloud Platform
