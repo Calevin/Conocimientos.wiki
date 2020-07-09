@@ -5,7 +5,7 @@
 * Velocidad de entrega
 
 ### **Ventajas de GAE**
- Enfocate en la aplicación y no en la infraestructura.
+ Enfocate en la aplicación y no en la infraestructura. (PaaS)
 
 * Fácil: No es necesario conocimientos avanzados.
 * Escalable: Crecimiento configurable
@@ -37,7 +37,7 @@ _**¿Cuándo deberías usar GAE Standard?**_
 
 ### **Google App Engine Flexible**
 Caracteristicas:
-* Runtimes personalizados
+* Runtimes personalizados para Python, Java, Go, Node.js, Ruby, PHP y .Net
 * Precio basado en use de computo
 * Acceso pos SSH.
 * Escritura sobre el disco.
@@ -61,7 +61,7 @@ _**¿Cuándo usar Flexible?**_
 
 ### **Herramientas**
 #### Cloud SDK 
-Interfaz de línea de comandos para el uso de productos y servicios en GCP
+Interfaz de línea de comandos para el uso de productos y servicios en GCP. Incluye un servidor web que simula los servicios de App Engine y se puede correr en una máquina local
 
 localhost:8000 para ver consola web
 
@@ -101,9 +101,9 @@ performance del sistema.
 
 ### Escalamiento de Instancias
 
-* Escalamiento Manual.
+* Escalamiento Manual. Este tipo de escalamiento utiliza instancias de tipo residente.
 
-* Escalamiento básico: usa instancias dinámicas.
+* Escalamiento básico: Este tipo de escalamiento utiliza instancias de tipo dinámico.
 
 * Escalamiento automático, usa ambos tipos de instancias, le puedes configurar n instancias
 de tipo residente, pero si tu aplicación requiere mas demanda puede crecer de manera
@@ -116,9 +116,9 @@ Es una caraterística de App Engine que nos permite manejar tarea en segundo pla
 
 Tipos de colas de tareas:
 
-* **Push**: Tareas que trabajan para recibir inputs. Tienen un limite. Garantizan la ejecución de la tarea.
+* **Push**: Tareas que trabajan para recibir inputs. Tienen un limite (10 min). Garantizan la ejecución de la tarea.
 
-* **Pull**: Reaccionan cuando otra actividad se ejecuta.
+* **Pull**: Reaccionan cuando otra actividad se ejecuta. Tienen un número finito de intentos para correr la tarea.
 
  Se configuran en el archivo queue.yaml o mediante Cloud Tasks API [comparación](https://cloud.google.com/tasks/docs/queue-yaml)
 
