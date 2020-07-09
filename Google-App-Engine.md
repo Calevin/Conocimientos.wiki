@@ -169,6 +169,10 @@ Dashboard -> Scurity Scan
 ### Reglas de Firewall
 Dashboard -> Firewall Rules
 
+Una característica clave de seguridad para los desarrolladores de aplicaciones y los administradores es permitir o rechazar solicitudes entrantes basadas en direcciones IP de origen. Esta capacidad puede ayudarlo a realizar pruebas de producción sin exponer su aplicación al mundo, bloquear el acceso a su aplicación desde ubicaciones geográficas específicas o bloquear solicitudes de un usuario malintencionado.
+
+Cuando el firewall de App Engine recibe una solicitud que ha configurado para ser denegada, devuelve una respuesta Prohibida HTTP 403 sin siquiera golpear su aplicación. Si su aplicación está inactiva, esto evita que las nuevas instancias se activen y, si está recibiendo mucho tráfico, la solicitud denegada no se agregará a su carga ni le costará dinero.
+
 El firewall de App Engine le permite controlar el acceso a su aplicación App Engine a través de un conjunto de reglas que pueden permitir o denegar solicitudes de los rangos especificados de direcciones IP. No se cobre por el tráfico o ancho de banda bloqueado por el firewall
 
 Un firewall proporciona un control de acceso independiente de la identidad para su aplicación de App Engine. El firewall de App Engine le permite definir hasta 1000 reglas individuales que permiten o restringen un rango de direcciones IP y subredes.
