@@ -37,7 +37,7 @@
 * Resources (por ejemplo archivos): Files.lines(Paths.get("readme.txt"));
 * Rangos de stream
 
-**2. [Operaciones Intermedias (es opcional)](https://github.com/Calevin/Conocimientos/wiki/Streams:-Operaciones-Intermedias)**
+**2. [Operaciones Intermedias (es opcional)](https://github.com/Calevin/Conocimientos/wiki/Java:-Streams:-Operaciones-Intermedias)**
 * Filter
 
  Produce un stream que solo contiene los elementos que cumplen con el predicate.
