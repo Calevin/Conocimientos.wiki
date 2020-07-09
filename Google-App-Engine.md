@@ -169,6 +169,12 @@ Dashboard -> Scurity Scan
 ### Reglas de Firewall
 Dashboard -> Firewall Rules
 
+El firewall de App Engine le permite controlar el acceso a su aplicación App Engine a través de un conjunto de reglas que pueden permitir o denegar solicitudes de los rangos especificados de direcciones IP. No se cobre por el tráfico o ancho de banda bloqueado por el firewall
+
+Un firewall proporciona un control de acceso independiente de la identidad para su aplicación de App Engine. El firewall de App Engine le permite definir hasta 1000 reglas individuales que permiten o restringen un rango de direcciones IP y subredes.
+
+Para configurar un firewall, necesita definir reglas que especifiquen un valor de prioridad, el rango de direcciones IP para permitir o denegar, y una descripción opcional.
+
 * Permite o restringe trafico de redes especificas
 * Permite el trafico solo de servicios específicos
 * Bloquea direcciones IP abusivas 
