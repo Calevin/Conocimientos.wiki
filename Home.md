@@ -5,67 +5,67 @@
 
 * **[Google](https://github.com/Calevin/Conocimientos/wiki/Google)**
 
-## Temas
-* **[Excepciones](https://github.com/Calevin/Conocimientos/wiki/Excepciones)**
+## Java: Temas
+* **[Excepciones](https://github.com/Calevin/Conocimientos/wiki/Java:-Excepciones)**
 
-* **[Collections](https://github.com/Calevin/Conocimientos/wiki/Collections)**
+* **[Collections](https://github.com/Calevin/Conocimientos/wiki/Java:-Collections)**
 
-* **[Concurrencia](https://github.com/Calevin/Conocimientos/wiki/Concurrencia)**
+* **[Concurrencia](https://github.com/Calevin/Conocimientos/wiki/Java:-Concurrencia)**
 
-* **[JNDI](https://github.com/Calevin/Conocimientos/wiki/JNDI)**
+* **[JNDI](https://github.com/Calevin/Conocimientos/wiki/Java:-JNDI)**
 
-* **[RegEx, Pattern & Matcher](https://github.com/Calevin/Conocimientos/wiki/RegEx,-Pattern-&-Matcher)**
+* **[RegEx, Pattern & Matcher](https://github.com/Calevin/Conocimientos/wiki/Java:-RegEx,-Pattern-&-Matcher)**
 
-* **[API Fluida](https://github.com/Calevin/Conocimientos/wiki/API-Fluida)**
+* **[API Fluida](https://github.com/Calevin/Conocimientos/wiki/Java:-API-Fluida)**
 
 * **[Test](https://github.com/Calevin/Conocimientos/wiki/Test)**
 
 ## Java 8
-* **[API Date & Time](https://github.com/Calevin/Conocimientos/wiki/API-Date-&-Time)**
+* **[API Date & Time](https://github.com/Calevin/Conocimientos/wiki/Java:-API-Date-&-Time)**
 
-* **[Expresión Lambda](https://github.com/Calevin/Conocimientos/wiki/Expresi%C3%B3n-Lambda)**
+* **[Expresión Lambda](https://github.com/Calevin/Conocimientos/wiki/Java:-Expresi%C3%B3n-Lambda)**
 
-* **[Function](https://github.com/Calevin/Conocimientos/wiki/Function)**
+* **[Function](https://github.com/Calevin/Conocimientos/wiki/Java:-Function)**
 
-* **[Interfaz Funcional](https://github.com/Calevin/Conocimientos/wiki/Interfaz-Funcional)**
+* **[Interfaz Funcional](https://github.com/Calevin/Conocimientos/wiki/Java:-Interfaz-Funcional)**
 
-* **[Métodos Referenciados](https://github.com/Calevin/Conocimientos/wiki/M%C3%A9todos-Referenciados)**
+* **[Métodos Referenciados](https://github.com/Calevin/Conocimientos/wiki/Java:-M%C3%A9todos-Referenciados)**
 
-* **[Streams](https://github.com/Calevin/Conocimientos/wiki/Streams)**
+* **[Streams](https://github.com/Calevin/Conocimientos/wiki/Java:-Streams)**
 
-* **[Optional](https://github.com/Calevin/Conocimientos/wiki/Optional)**
+* **[Optional](https://github.com/Calevin/Conocimientos/wiki/Java:-Optional)**
 
 ## Java 8: Streams:
 
-* **[Streams](https://github.com/Calevin/Conocimientos/wiki/Streams)**
+* **[Streams](https://github.com/Calevin/Conocimientos/wiki/Java:-Streams)**
 
-* **[Collector: groupingBy](https://github.com/Calevin/Conocimientos/wiki/Streams:-Collector:-groupingBy)**
+* **[Collector: groupingBy](https://github.com/Calevin/Conocimientos/wiki/Java:-Streams:-Collector:-groupingBy)**
 
-* **[Operaciones de Reducción](https://github.com/Calevin/Conocimientos/wiki/Streams:-Operaciones-de-Reducci%C3%B3n)**
+* **[Operaciones de Reducción](https://github.com/Calevin/Conocimientos/wiki/Java:-Streams:-Operaciones-de-Reducci%C3%B3n)**
 
-* **[Operaciones Intermedias](https://github.com/Calevin/Conocimientos/wiki/Streams:-Operaciones-Intermedias)**
+* **[Operaciones Intermedias](https://github.com/Calevin/Conocimientos/wiki/Java:-Streams:-Operaciones-Intermedias)**
 
 ## Java 8: 
 
-* **[Function](https://github.com/Calevin/Conocimientos/wiki/Function)**
+* **[Function](https://github.com/Calevin/Conocimientos/wiki/Java:-Function)**
 
-* **[Monada](https://github.com/Calevin/Conocimientos/wiki/Function:-Monada)**
+* **[Monada](https://github.com/Calevin/Conocimientos/wiki/Java:-Function:-Monada)**
 
-* **[BiConsumer](https://github.com/Calevin/Conocimientos/wiki/Function:-BiConsumer)**
+* **[BiConsumer](https://github.com/Calevin/Conocimientos/wiki/Java:-Function:-BiConsumer)**
 
-* **[BiFunction](https://github.com/Calevin/Conocimientos/wiki/Function:-BiFunction)**
+* **[BiFunction](https://github.com/Calevin/Conocimientos/wiki/Java:-Function:-BiFunction)**
 
-* **[BinaryOperator (especialización de BiFunction)](https://github.com/Calevin/Conocimientos/wiki/Function:-BinaryOperator-(especializaci%C3%B3n-de-BiFunction))**
+* **[BinaryOperator (especialización de BiFunction)](https://github.com/Calevin/Conocimientos/wiki/Java:-Function:-BinaryOperator-(especializaci%C3%B3n-de-BiFunction))**
 
-* **[BiPredicate](https://github.com/Calevin/Conocimientos/wiki/Function:-BiPredicate)**
+* **[BiPredicate](https://github.com/Calevin/Conocimientos/wiki/Java:-Function:-BiPredicate)**
 
-* **[Consumer](https://github.com/Calevin/Conocimientos/wiki/Function:-Consumer)**
+* **[Consumer](https://github.com/Calevin/Conocimientos/wiki/Java:-Function:-Consumer)**
 
-* **[Predicate](https://github.com/Calevin/Conocimientos/wiki/Function:-Predicate)**
+* **[Predicate](https://github.com/Calevin/Conocimientos/wiki/Java:-Function:-Predicate)**
 
-* **[Supplier](https://github.com/Calevin/Conocimientos/wiki/Function:-Supplier)**
+* **[Supplier](https://github.com/Calevin/Conocimientos/wiki/Java:-Function:-Supplier)**
 
-* **[UnaryOperator (especialización de Function)](https://github.com/Calevin/Conocimientos/wiki/Function:-UnaryOperator)**
+* **[UnaryOperator (especialización de Function)](https://github.com/Calevin/Conocimientos/wiki/Java:-Function:-UnaryOperator)**
 
 
 
