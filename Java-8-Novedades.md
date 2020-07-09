@@ -1,10 +1,10 @@
 ### Novedades
 
-* **[Interfaz Funcional](https://github.com/Calevin/Conocimientos/wiki/Interfaz-Funcional)**
+* **[Interfaz Funcional](https://github.com/Calevin/Conocimientos/wiki/Java:-Interfaz-Funcional)**
 
-* **[Expresión Lambda](https://github.com/Calevin/Conocimientos/wiki/Expresi%C3%B3n-Lambda)**
+* **[Expresión Lambda](https://github.com/Calevin/Conocimientos/wiki/Java:-Expresi%C3%B3n-Lambda)**
 
-* **[Métodos Referenciados](https://github.com/Calevin/Conocimientos/wiki/M%C3%A9todos-Referenciados)**
+* **[Métodos Referenciados](https://github.com/Calevin/Conocimientos/wiki/Java:-M%C3%A9todos-Referenciados)**
 
 * **Métodos por defecto en Interfaces**
 
@@ -20,6 +20,6 @@ public default void forEach(Consumer<? super T> action) {
 }
 ``` 
 
-* **[Streams](https://github.com/Calevin/Conocimientos/wiki/Streams)**
+* **[Streams](https://github.com/Calevin/Conocimientos/wiki/Java:-Streams)**
 
 * **Optional**
