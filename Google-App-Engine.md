@@ -125,11 +125,17 @@ Tipos de colas de tareas:
 [Revisar](https://cloud.google.com/tasks/)
 
 ### Tareas programadas (CRON)
-Es un servicio que nos permite ejecutar tareas cada cierto tiempo. Son tareas que se pueden ejecutar automáticamente.
 
-Se puede agendar la ejecución en una fecha o intervalos específicos.
+* Tareas lanzadas automáticamente por GAE
+* Se puede agendar la ejecución  en una fecha específica o en intervalos regulares
+* Son invocadas mediante una petición GET HTTP
+* Tienen un tiempo límite de 10 minutos para su ejecución
 
 Se configura mediante el archivo cron.yaml.
+
+```
+
+```
 [Documentación con Java 11](https://cloud.google.com/appengine/docs/standard/java11/scheduling-jobs-with-cron-yaml)
 
 [The right way of implementing Cron and Task Queues on Google App Engine](https://www.igorkromin.net/index.php/2018/03/22/the-right-way-of-implementing-cron-and-task-queues-on-google-app-engine/)
@@ -165,6 +171,10 @@ Dashboard -> Scurity Scan
 * Bloquea elementos individuales de UI.
 * Realiza respaldo de tus datos
 * Excluye URLs
+
+
+Cloud Security Scanner actualmente solo es compatible con el entorno estándar de App Engine y las instancias de Compute Engine. Todavía no está habilitado para el entorno flexible de App Engine u otros recursos de Google Cloud Platform (GCP)
+
 
 ### Reglas de Firewall
 Dashboard -> Firewall Rules
