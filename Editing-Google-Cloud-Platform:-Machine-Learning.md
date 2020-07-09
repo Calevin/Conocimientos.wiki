@@ -16,3 +16,12 @@ Machine Learning es un mecanismo para mejorar y potenciar sus servicios.
 * Análisis a nivel de milisegundos
 * Transcripción del audio del video
 * y más
+
+# Speech to Text y Text to Speech
+* Convierte un flujo de audio a texto
+* Soporte para contexto
+* Pasa de un texto a voz
+* Usando las voces de DeepMind
+* Soporte de SSML
+* Volumen, velocidad y tonos ajustables
+* Adaptado a varios idiomas y sus variantes
