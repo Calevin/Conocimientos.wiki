@@ -40,3 +40,6 @@ Google Cloud Functions es una plataforma completamente serverless donde podrás 
 * Ejecuta en un sandbox de node.js
 * Responde ante eventos predefinidos en GCP
 * Compatible con el ecosistema de bibliotecas
+
+### Links
+[Conéctate a instancias con métodos avanzados](https://cloud.google.com/compute/docs/instances/connecting-advanced#before-you-begin)
