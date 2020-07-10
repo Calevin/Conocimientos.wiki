@@ -108,3 +108,5 @@ Opcion: "IAM y administracion" para añadir miembros y dar accesos
 
 ### Links
 [Comprobar latencia](http://www.gcping.com/)
+
+[Fundamentos PDF](https://static.platzi.com/media/public/uploads/platzislides_eaee3abd-297b-47b0-9b6f-ed7e8a9cd5ba.pdf)
