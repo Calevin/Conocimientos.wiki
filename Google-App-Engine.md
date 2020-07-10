@@ -209,3 +209,5 @@ Cuando una aplicación o recurso está protegido por Cloud IAP, solo se puede ac
 [Documentación de Google App Engine](https://cloud.google.com/appengine/docs/)
 
 [app.yaml Configuration File](https://cloud.google.com/appengine/docs/flexible/nodejs/reference/app-yaml)
+
+[Arquitectura de microservicios en Google App Engine](https://cloud.google.com/appengine/docs/standard/java/microservices-on-app-engine#service_isolation)
