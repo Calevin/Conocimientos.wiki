@@ -1,5 +1,7 @@
 # Google Cloud Platform
 
+**[Nivel gratuito de Google Cloud](https://cloud.google.com/free/docs/gcp-free-tier)**
+
 ## ¿Que es la nube?
 * Son servicios compartidos públicamente en lugar de crear una infraestructura propia.
 * Servicios de Cómputo ofrecidos por un Proveedor y pueden ser consumidos por cualquier usuario.
