@@ -14,6 +14,7 @@
 | head - n "n" | Muestra las primeras "n" lineas | |
 | tail         | Muestra las ultimas lineas | |
 | tail -n "n"  | Muestra las ultimas "n" lineas | |
+| less [archivo]  | Muestra el archivo de manera paginada | |
 | grep "exp"   | Busca "exp" dentro del contenido de un archivo con Regex ||
 | grep -i "exp" | Ignora case ||
 | sed          | (Screem Editor) permite reemplazar una expresión por otra. ||
