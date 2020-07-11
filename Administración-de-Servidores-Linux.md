@@ -202,8 +202,66 @@ awk '{print $1}' /var/log/nginx/access.log | sort | uniq -c | sort -nr
 
 
 awk '{print $9}' /var/log/nginx/access.log | sort | uniq -c | sort -nr
-
 ```
+
+## Seguridad
+### Malas prácticas
+
+* No desactivar el usuario root
+* Realizar un login con usuario y password (sin ssh)
+* No validar la versión de software usada
+* Utilizar comandos r* o telnet
+* No identificar los servicios y puertos abiertos en el S.O
+* No gestionar correctamente los permisos de los usuarios
+### Revisar actualizaciones
+#### CentOS
+```
+yum check-update --security
+yum update security
+```
+#### Ubuntu
+```
+apt-get update
+apt-get upgrade
+```
+### Superficie de Ataque 
+La Superficie de Ataque es el conjunto de vulnerabilidades o datos conocidos que pueden ser explotados por un atacante informático. Cada servicio de nuestras aplicaciones es un nuevo punto de entrada a nuestra red. No solo debemos proteger nuestros servidores, también debemos proteger todos los servicios que corren en él.
+
+### Lynis
+Lynis es una herramienta que analiza nuestros servidores y para darnos algunas recomendaciones. La estudiaremos más a fondo en una próxima clase.
+| comando             | Info                              |
+|---------------------|-----------------------------------|
+| sudo lynis audit system | Realiza un escaneo del sistema operativo, mostrándonos sugerencias y el estado de peligro de ciertos detalles en nuestra distribución |
+
+[Tutorial de Lynis: aprende a auditar la seguridad de tu Linux](https://www.welivesecurity.com/la-es/2014/09/01/tutorial-de-lynis-aprende-auditar-seguridad-linux/)
+
+[Can Lynis create a HTML report?](https://cisofy.com/faq/can-lynis-create-a-html-report/)
+### OWASP
+También existen frameworks o manuales como OWASP que nos explican las características de aplicaciones web vulnerables y cómo programarlas de forma segura.
+
+### Firewall ufw
+Los Firewalls son herramientas que monitorean el tráfico de nuestras redes para identificar amenazas e impedir que afecten nuestro sistema.
+
+En Ubuntu Server podemos usar ufw (Uncomplicated Firewall) para crear algunas reglas, verificar los puertos que tenemos abiertos y realizar una protección básica de nuestro sistema
+
+| comando             | Info                              |
+|---------------------|-----------------------------------|
+| sudo ufw status       | Muestra el estado (activo/inactivo) y las reglas del firewall. Con el modificador numbered me muestra las reglas numeradas |
+| sudo ufw allow puerto | Habilita un puerto |
+| sudo ufw enable | Enciende el firewall |
+| sudo ufw delete [numero_de_regla] | Borra una regla |
+| sudo ufw allow from [direccion_ip] proto protocolo to any port puerto | Restringe las direcciones ip que pueden conectarse a cierto puerto. Recordar que SSH trabaja con el protocolo TCP |
+| sudo ufw reset | Elimina todas las reglas |
+
+_Recomendación: Abrir al público únicamente el puerto 80 (http), 443 (https). Para un conjunto de IP’s específicas, habilitar el puerto 22 (ssh)_
+
+### Escaneo (con Kali)
+| comando             | Info                              |
+|---------------------|-----------------------------------|
+| nmap -sV -sC -0 -oA [nombre_archivo_salida] [dirección_ip_del_servidor] | Realiza un mapeo de la red |
+| nikto -h ip_del_host -o [nombre_archivo_salida] | Escanea vulnerabilidades en un servidor |
+
+### Link
 [How to Setup Nginx as a Reverse Proxy for Apache on Ubuntu 18.04 VPS](https://www.atlantic.net/vps-hosting/how-to-setup-nginx-as-a-reverse-proxy-for-apache-on-ubuntu-18-04-vps/)
 ```
 server{
