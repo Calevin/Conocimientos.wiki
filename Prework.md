@@ -19,5 +19,27 @@ Se crearán dos llaves:
 #### id_rsa.pub: llave pública.
 * cat id_rsa.pub: nos mostrará el contenido, se usa para conectarnos a servidores.
 
+## Instalación de Ubuntu Bash en Windows
+### Configuraciones para windows 10
+
+* Configuraciones -> For developers -> Activar la opción “Developers mode”
+* Control Panel -> Programs -> Turn Wnidows features on or off -> Habilitar “Windows subsystem for Linux” -> Reiniciar PC
+
+### Instalar terminar de Ubuntu
+
+* Ir a la Microsoft Store
+* buscar “ubuntu” -> Instalar -> Abrir
+* Escribir una contraseña y un usuario
+
+### Instalar nodejs
+
+* curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+* Confirmar con tu contraseña
+* sudo apt-get install -y nodejs
+* Confirmar con: node -v
+
+### Configurar VSC
+* Seccion de “Extensiones” -> Buscar: Remote - WSL -> Instalar
+
 # Link
 [Curso](https://platzi.com/clases/prework/)
