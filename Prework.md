@@ -41,5 +41,31 @@ Se crearán dos llaves:
 ### Configurar VSC
 * Seccion de “Extensiones” -> Buscar: Remote - WSL -> Instalar
 
+## ¿Que es EsLint?
+ESLint es una herramienta de análisis de código estático para identificar patrones problemáticos encontrados en el código JavaScript.
+
+### Instalación de EsLint
+```
+sudo npm install -g eslint
+```
+o
+```
+sudo npm i -g eslint
+```
+
+### Configuración de Eslint
+```
+npx eslint --init
+❯ To check syntax and find problems
+❯ JavaScript modules (import/export)
+❯ React
+? Does your project use TypeScript? (y/N) N
+? Where does your code run? Browser
+❯ Use a popular style guide
+? Which style guide do you want to follow? Airbnb: https://github.com/airbnb/javascript
+? What format do you want your config file to be in? JavaScript
+? Would you like to install them now with npm? (Y/n) Y
+```
+
 # Link
 [Curso](https://platzi.com/clases/prework/)
