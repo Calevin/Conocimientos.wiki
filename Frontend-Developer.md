@@ -483,3 +483,181 @@ _La eleccion de la metodologia depende del proyecto y del equipo_
 
 ### ¿Qué es un componente?
 Un componente, tanto en diseño como desarrollo web, es un elemento muy pequeño que tiene la capacidad de ser reutilizado en diferentes partes de una aplicación. Por ejemplo: botones, iconos, cards, entre otras.
+
+#### Selector ~
+El selector ~ de CSS nos permite dar estilos a todos que cumplan los requisitos y sean “hermanos directos”, es decir, que tengan el mismo elemento padre.
+Por ejemplo:
+```CSS
+.PrimerTitulo ~ h2 {
+  background-color: red;
+}
+```
+```html
+<article class="ContenedorPadre">
+  <h2 class="PrimerTitulo">Este es el primer elemento H2</h2>
+  <!-- Este título tendrá color de fondo rojo -->
+  <h2>Este es el segundo elemento H2</h2>
+  <div class="ElementoPadreDiferente">
+      <!-- Este título NO tendrá color de fondo rojo porque su padre es diferente -->
+    <h2>Este es el tercer elemento H2</h2>
+  </div>
+  <!-- Este título también tendrá color de fondo rojo -->
+  <h2>Este es el cuarto elemento H2</h2>
+</article>
+```
+
+#### Selector +
+También existe el selector +. Solo aplica los estilos al primer hermano directo de nuestros elementos.
+```CSS
+.PrimerTitulo + h2 {
+  background-color: blue;
+}
+```
+```html
+<article class="ContenedorPadre">
+  <h2 class="PrimerTitulo">Este es el primer elemento H2</h2>
+  <!-- Este título SÍ tendrá color de fondo azul -->
+  <h2>Este es el segundo elemento H2</h2>
+  <div class="ElementoPadreDiferente">
+      <!-- Este título NO tendrá color de fondo azul -->
+    <h2>Este es el tercer elemento H2</h2>
+  </div>
+  <!-- Este título no tendrá color de fondo azul -->
+  <h2>Este es el cuarto elemento H2</h2>
+</article>
+```
+
+### Flexbox
+Uno de los trabajos más difíciles en CSS es alinear elementos. Para hacerlo más fácil podemos contar con Flexbox.
+
+Es importante tener presente que tendremos un contenedor y los elementos que queremos organizar dependiendo de nuestras necesidades.
+
+[FLEXBOX FROGGY](https://flexboxfroggy.com/#es)
+
+[A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
+[Conceptos Básicos de flexbox](https://developer.mozilla.org/es/docs/Web/CSS/CSS_Flexible_Box_Layout/Conceptos_Basicos_de_Flexbox)
+
+[flexbox cheatsheet](https://darekkay.com/dev/flexbox-cheatsheet.html)
+
+[CSS Flexbox Simulator](https://juliansci.github.io/css-flexbox-simulator/)
+
+### CSS Grid
+Con CSS Grid podemos maquetar todo el layout/estructura general de nuestro sitio para que se adapten a diferentes tamaños de pantalla, lo que conocemos como diseño responsivo.
+
+Al igual que Flebox, tenemos propiedades diferentes, tanto para el contenedor como para los elementos, y podemos usarlos dependiendo de nuestras necesidades.
+
+[GRID GARDEN](https://cssgridgarden.com/#es)
+
+[Web Design Experiments by Jen Simmons](https://labs.jensimmons.com/)
+
+[Curso de CSS Grid Layout](https://platzi.com/clases/css-grid-layout/)
+
+[A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
+
+[grid Mozilla](https://developer.mozilla.org/es/docs/Web/CSS/grid)
+
+### Media queries
+Los media queries nos ayudan a ajustar nuestros diseño a dispositivos más pequeños como tablets y celulares.
+
+Es recomendable seguir la metodología de Mobile First: comenzar a diseñar para el dispositivo más pequeño e ir creando las media queries para las pantallas más grandes.
+
+### Preprocesador
+Una de las cosas que puedes hacer para evitar tantas líneas de código es utilizar los preprocesadores de CSS, los cuales extienden las funcionalidades de CSS común, permitiéndonos tener variables, funciones, mixins, reutilización de código, flexibilidad en el desarrollo, etc.
+
+#### ¿cómo es que funcionan los preprocesadores?
+Un preprocesador se escribe con una sintaxis especial que nosotros le indicamos y debe compilarse a CSS para ser comprendido por el navegador. En sí lo que estamos haciendo es CSS pero con esteroides.
+
+Los más conocidos y usados son: [LESS](http://lesscss.org/), [SASS](https://sass-lang.com/guide) y [Stylus](http://lesscss.org/)
+
+[Curso de Preprocesadores CSS](https://platzi.com/clases/preprocesadores/)
+
+### SAAS
+[Taller de SASS & BEM](https://github.com/teffcode/sass-workshop#1-introducci%C3%B3n-a-sass-syntactically-awesome-stylesheets)
+
+[Video: Compila SASS Automaticamente en Visual Studio Code](https://www.youtube.com/watch?v=A1tyKkkziTc)
+
+#### Variable
+Definimos la variable con $nombreDeVariable:
+```CSS
+$blanco : #fff;
+```
+para usarlo
+```CSS
+a {
+	color: $blanco
+}
+```
+#### ANIDAMIENTO
+Para usar una regla de estilos dentro de otra:
+```CSS
+.login__container—register {
+  font-size: 14px;
+	  a {
+		  color: $blanco;
+		  font-weight: bold;
+		  text-decoration: none;
+	  }
+}
+```
+En vez de como las teníamos antes:
+```CSS
+.login__container—register {
+font-size: 14px;
+ }
+.login__container—register a {
+	color: $blanco;
+	font-weight: bold;
+	text-decoration: none;
+}
+```
+#### HERENCIA EN SASS:
+Definimos una regla de estilos:
+```CSS
+.flex {
+  display: flex;
+  align-items: center;
+}
+```
+Y para heredarla a otra regla o elementos:
+```CSS
+.header {
+  @extend .flex
+  background-color: #000;
+  heigth: 100px;
+  width: 100%;
+}
+```
+#### MIXINS
+Se define el mixing con: @mixin nombre (sin punto precediendo el nombre)
+```CSS
+@mixin flex {
+  display: flex;
+  align-items: center;
+}
+```
+Para aplicarlo: donde se quiera incluir se pone @include nombre;
+```CSS
+.header {
+@include flex;
+  background-color: #000;
+  heigth: 100px;
+  width: 100%;
+}
+```
+
+### Accesibilidad 
+Debemos pensar en esas personas con una discapacidad visual que no tienen la posibilidad de ver lo mismo que la mayoría de nosotros. Estas personas no siempre usan el mouse, sino lectores de pantalla.
+
+Un Lector de Pantalla se encarga de leer toda la aplicación elemento por elemento. Que los lectores de pantalla funcionen es responsabilidad de las y los desarrolladores: debemos tener muy buena semántica, usar las etiquetas y atributos adecuados entre otras.
+
+[Curso de Accesibilidad Web](https://platzi.com/clases/accesibilidad-web/)
+
+[ANDI (Accessible Name & Description Inspector) is a free tool to test web content for accessibility.](https://www.ssa.gov/accessibility/andi/help/install.html)
+
+[tabindex Mozilla](https://developer.mozilla.org/es/docs/Web/HTML/Atributos_Globales/tabindex)
+
+### Links
+[Firefox Browser Developer Edition](https://www.mozilla.org/es-MX/firefox/developer/)
+
+[calc Mozilla](https://developer.mozilla.org/es/docs/Web/CSS/calc)
