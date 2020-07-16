@@ -410,4 +410,76 @@ La propiedad position tiene 7 valores diferentes:
 * initial: Ubica el elemento en la posicion que tiene de forma prederminada
 * inherit: Hereda esta propiedad de su elemento padre.
 
+### ¿Qué son y para qué nos sirven las arquitecturas CSS?
 
+Los objetivos son:
+
+* Predecible: Escribir reglas claras.
+* Reutilizable: No escribir codigo redundante.
+* Mantenible: Que sea facil de leer y adaptarnos a los estandares.
+* Escalable: Que pueda crecer facilmente pero sin afectar el rendimiento.
+
+Buenas practicas
+
+* Establecer reglas para que el equipo se entienda.
+* Explicar la estructura base o dar los fundamentos del proyecto a un nuevo integrante.
+* Evitar hojas de estilo muy extensas
+* Tener una buena documentación explicando ciertos aspectos del codigo.
+
+#### OOCSS
+ css orientado a objetos. Separa el diseño del contenido, así podemos reutilizar nuestro código
+```CSS
+// ejemplo, en vez de para cada elemento una clase.
+.globalWidth {
+	width: 100%;
+}
+```
+[An Introduction To Object Oriented CSS (OOCSS)](https://www.smashingmagazine.com/2011/12/an-introduction-to-object-oriented-css-oocss/)
+
+#### BEM
+Block Element Modifier. Separa los bloques, elementos y los modificadores
+```CSS
+.header {}  // bloque
+.header__button--red {} // block, element, modifier
+```
+[Get BEM Introduction](http://getbem.com/introduction/)
+
+#### SMACSS
+Scalable and Modular Arquitecture for CSS. Arquitectura de css escalable y modular. Para eso se realizan cinco pasos
+
+1. Dividir nuestro css en componentes **base**
+2. Definir **Layout**: Elementos que se utilizan solo una vez. ej. Footer, Header
+3. Definir **Modulos**: Componentes que se usan mas de una vez
+4. Definir **Estados**: Estos estados definen los cambios que existen en nuestros elementos/componentes. ej. Cambio de color cuando hacen hover
+5. Definir **Temas**: Separar los temas y sus cambios. Si tuvieras temas
+
+[A flexible guide](http://smacss.com/)
+
+#### ITCSS
+Inverted Triangle CSS. Triangulo Invertido de CSS. Lo que nos indica esta metodologia es poder dividir todos nuestros archivos de css en ciertas partes para que no se mezclen.
+* Ajustes
+* Herramientas
+* Genérico
+* Elementos
+* Objetos
+* Componentes
+* Utilidades
+
+Se busca evitar la especificidad.
+
+_NOTA: Especificidad: Hay elementos que tienen mucho mayor pesos que otros_
+_NOTA 2: No es tan buena practica usar !important_
+
+[How do I make my CSS scalable and maintainable?](https://www.xfive.co/blog/itcss-scalable-maintainable-css-architecture/)
+
+#### Atomic Design
+Basados en la quimica.
+
+Atomos < Moleculas < Organismos < Templates < Paginas
+
+[atomic design](https://bradfrost.com/blog/post/atomic-web-design/)
+
+_La eleccion de la metodologia depende del proyecto y del equipo_
+
+### ¿Qué es un componente?
+Un componente, tanto en diseño como desarrollo web, es un elemento muy pequeño que tiene la capacidad de ser reutilizado en diferentes partes de una aplicación. Por ejemplo: botones, iconos, cards, entre otras.
