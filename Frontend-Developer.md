@@ -661,3 +661,5 @@ Un Lector de Pantalla se encarga de leer toda la aplicación elemento por elemen
 [Firefox Browser Developer Edition](https://www.mozilla.org/es-MX/firefox/developer/)
 
 [calc Mozilla](https://developer.mozilla.org/es/docs/Web/CSS/calc)
+
+[Apuntes de un compañero](https://docs.google.com/document/d/187I3KCPVncnD00_7xJ9smhSPXPNMOYPwjavWakPycCM/edit#heading=h.aw8v9w97b68o)
