@@ -47,3 +47,5 @@ La resistencia no es más que la oposición al flujo de la corriente eléctrica 
 V = I * R
 ```
 Voltaje = Intensidad x Resistencia
+
+### Conceptos de circuito eléctrico
