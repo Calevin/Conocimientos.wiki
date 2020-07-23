@@ -31,4 +31,11 @@ Tenemos los elementos cargados en nuestro electrón, el electrón se encuentra e
 ### Potencia eléctrica
 La potencia es la cantidad de corriente multiplicada por el voltaje para obtener una nueva magnitud y esta nos sirve para definir la fuerza eléctrica. Utiliza la unidad W (Watt)
 
+### Campos de aplicación de la electricidad
+#### Eléctrica: Este campo se encarga de estudiar todo lo que ocurre desde el enchufe de tu casa hasta la represa de energía o esa fuente de energía que ocurre en tu país.
+
+#### Electrónica: Es el campo que usaremos en la carrera de IoT. Usamos voltajes pequeños de corriente directa que nos servirán para darle un uso lógico a la misma.
+
+#### Computación: Acá logramos que las computadoras pudieran resolver problemas matemáticos por nosotros. La lógica controlada en los circuitos nos ayudará.
+
 
