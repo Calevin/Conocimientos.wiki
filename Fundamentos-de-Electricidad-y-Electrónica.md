@@ -41,4 +41,9 @@ Es el campo que usaremos en la carrera de IoT. Usamos voltajes pequeños de corr
 #### Computación
 Acá logramos que las computadoras pudieran resolver problemas matemáticos por nosotros. La lógica controlada en los circuitos nos ayudará.
 
-
+### Resistencia y la ley de Ohm
+La resistencia no es más que la oposición al flujo de la corriente eléctrica de un circuito. Nos sirve para limitar la cantidad de corriente que pasamos por un circuito. La unidad de medida es el Ohm.
+```
+V = I * R
+```
+Voltaje = Intensidad x Resistencia
