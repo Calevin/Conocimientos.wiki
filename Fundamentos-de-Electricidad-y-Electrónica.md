@@ -55,3 +55,6 @@ El voltaje aplicado a cada elemento, será proporcional al valor de su resistenc
 
 #### Circuito Paralelo
 La corriente en un circuito paralelo fluye por caminos diferentes. Por este motivo, es posible que aunque un elemento se apague, los demás sigan encendidos, ya que los electrones tienen caminos alternativos para continuar fluyendo. Esto también permite que la corriente en cada elemento pueda ser distinta en función de su resistencia (ya que el voltaje es el mismo para todos los elementos del circuito)
+
+### ¿Qué es una fuente de poder?,
+Es cualquier dispositivo que utilicemos para proveer a nuestro circuito de la cantidad de voltaje y amperaje que necesitamos.
