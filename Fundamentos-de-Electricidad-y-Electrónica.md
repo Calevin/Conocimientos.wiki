@@ -22,7 +22,9 @@ Tenemos los elementos cargados en nuestro electrón, el electrón se encuentra e
 * Los materiales aislantes: tienen los electrones muy unidos al núcleo, por lo tanto va a ser muy difícil que los electrones fluyan.
 * Los materiales semiconductores: tienen la particularidad de que podemos hacerlos cambiar para que los electrones se encuentren más cerca o lejos del núcleo.
 
-
-
-
+### Voltaje y la corriente
+* La corriente eléctrica es la cantidad de carga que fluye en un instante dado. Tamaño del tubo.
+* El voltaje es la potencia de la carga al fluir. En un rió seria la fuerza con la que se mueve el agua.
+* Las baterías son como lagos/represa, no esta fluyendo la electricidad (agua).
+* Potencia seria la fuerza con la que gira el molino/turbina.
 
