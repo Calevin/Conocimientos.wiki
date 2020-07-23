@@ -28,3 +28,7 @@ Tenemos los elementos cargados en nuestro electrón, el electrón se encuentra e
 * Las baterías son como lagos/represa, no esta fluyendo la electricidad (agua).
 * Potencia seria la fuerza con la que gira el molino/turbina.
 
+### Potencia eléctrica
+La potencia es la cantidad de corriente multiplicada por el voltaje para obtener una nueva magnitud y esta nos sirve para definir la fuerza eléctrica. Utiliza la unidad W (Watt)
+
+
