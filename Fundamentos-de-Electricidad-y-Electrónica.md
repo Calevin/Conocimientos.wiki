@@ -49,3 +49,9 @@ V = I * R
 Voltaje = Intensidad x Resistencia
 
 ### Conceptos de circuito eléctrico
+#### Circuito Serie
+La corriente en un circuito serie tiene un único camino. Esto quiere decir que si el circuito se interrumpe en algún punto, todo el flujo de electrones se detendrá, y los elementos conectados al circuito se apagarán.
+El voltaje aplicado a cada elemento, será proporcional al valor de su resistencia. Es decir, que mientras mayor sea la resistencia de un elemento, mayor será el voltaje aplicado sobre él
+
+#### Circuito Paralelo
+La corriente en un circuito paralelo fluye por caminos diferentes. Por este motivo, es posible que aunque un elemento se apague, los demás sigan encendidos, ya que los electrones tienen caminos alternativos para continuar fluyendo. Esto también permite que la corriente en cada elemento pueda ser distinta en función de su resistencia (ya que el voltaje es el mismo para todos los elementos del circuito)
