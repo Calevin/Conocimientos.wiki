@@ -29,7 +29,7 @@ Tenemos los elementos cargados en nuestro electrón, el electrón se encuentra e
 * Potencia seria la fuerza con la que gira el molino/turbina.
 
 ### Potencia eléctrica
-La potencia es la cantidad de corriente multiplicada por el voltaje para obtener una nueva magnitud y esta nos sirve para definir la fuerza eléctrica. Utiliza la unidad W (Watt)
+La potencia es la cantidad de corriente (electrones en su flujo) multiplicada por el voltaje para obtener una nueva magnitud y esta nos sirve para definir la fuerza eléctrica. Utiliza la unidad W (Watt)
 
 ### Campos de aplicación de la electricidad
 #### Eléctrica
