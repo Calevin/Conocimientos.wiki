@@ -44,9 +44,15 @@ Acá logramos que las computadoras pudieran resolver problemas matemáticos por 
 ### Resistencia y la ley de Ohm
 La resistencia no es más que la oposición al flujo de la corriente eléctrica de un circuito. Nos sirve para limitar la cantidad de corriente que pasamos por un circuito. La unidad de medida es el Ohm.
 ```
-V = I * R
-```
 Voltaje = Intensidad x Resistencia
+V = I * R
+
+Resistencia = Voltaje / Intensidad
+R = V / I
+
+Intensidad = Voltaje / Resistencia
+I = V / R
+```
 
 ### Conceptos de circuito eléctrico
 #### Circuito Serie
