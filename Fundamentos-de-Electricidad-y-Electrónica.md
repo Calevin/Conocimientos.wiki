@@ -64,3 +64,6 @@ La corriente en un circuito paralelo fluye por caminos diferentes. Por este moti
 
 ### ¿Qué es una fuente de poder?,
 Es cualquier dispositivo que utilicemos para proveer a nuestro circuito de la cantidad de voltaje y amperaje que necesitamos.
+
+### Links
+https://augdiaugus.gitbook.io/recoleccion-de-notas-publicas/electricidad-y-electronica/electricidad-y-electronica
