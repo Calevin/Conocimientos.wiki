@@ -24,12 +24,15 @@
 * Ctrl+G: go to line
 
 ### Copiar/Pegar
-Ctrl+Shift+V: Historico de copias
-Shift+Alt+Click: Poner cursor (multiples)
+* Ctrl+Shift+V: Historico de copias
+* Shift+Alt+Click: Poner cursor (multiples)
 
 ### Selectores
-Ctrl+J: Seleccioname lo mismo que ya tengo seleccionado (KHA?)
-Ctrl+W: Seleccion incremental
+* Ctrl+J: Seleccioname lo mismo que ya tengo seleccionado (KHA?)
+* Ctrl+W: Seleccion incremental
+
+### Inspecciones/Intenciones
+* Alt+Enter: Ir a Intenciones
 
 ### Preferencias
 * Tab Placement: Lista de cosas abiertas...
