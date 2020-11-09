@@ -24,6 +24,7 @@
 
 ### Copiar/Pegar
 Ctrl+Shift+V: Historico de copias
+Shift+Alt+Click: Poner cursor (multiples)
 
 ### Selectores
 Ctrl+J: Seleccioname lo mismo que ya tengo seleccionado (KHA?)
