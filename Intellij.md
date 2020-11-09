@@ -1,1 +1,3 @@
 # Intellij IDEA
+
+* Shift+Shift: Abre todo...
