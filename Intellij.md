@@ -25,6 +25,9 @@
 ### Copiar/Pegar
 Ctrl+Shift+V: Historico de copias
 
+### Selectores
+Ctrl+G: Seleccioname lo mismo que ya tengo seleccionado (KHA?)
+
 ### Preferencias
 * Tab Placement: Lista de cosas abiertas...
 
