@@ -12,3 +12,8 @@
 
 ### Preferencias
 * Tab Placement: Lista de cosas abiertas...
+
+
+### Referencias:
+https://resources.jetbrains.com/storage/products/intellij-idea/docs/IntelliJIDEA_ReferenceCard.pdf
+https://www.jetbrains.com/help/rider/Keymaps_Comparison_Windows.html#top
