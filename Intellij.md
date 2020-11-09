@@ -11,7 +11,8 @@
 * Crtl+Alt+S: Settings
 
 ### Navegacion
-Ctrl+N: Navegacion clases
+* Ctrl+N: Navegacion clases
+* Crtl+Shift+O: Buscar por archivos
 
 ### Preferencias
 * Tab Placement: Lista de cosas abiertas...
