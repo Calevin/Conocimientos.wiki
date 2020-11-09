@@ -27,6 +27,7 @@ Ctrl+Shift+V: Historico de copias
 
 ### Selectores
 Ctrl+J: Seleccioname lo mismo que ya tengo seleccionado (KHA?)
+Ctrl+W: Seleccion incremental
 
 ### Preferencias
 * Tab Placement: Lista de cosas abiertas...
