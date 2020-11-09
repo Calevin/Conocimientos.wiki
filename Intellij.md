@@ -16,6 +16,7 @@
 * Crtl+E: Archivos recientes
 * Crtl+Shift+E: Locaciones recientes
 * Crtl+Alt+B: Ir implementacion de metodo (como el ctrl+click de eclipse...)
+* Crtl+Shift+T: Ir a test u opción de crear tests...
 
 ### Navegacion dentro de archivo
 * Crtl+F12: Ver metodos, atributos, etc de la clase (Como el ctrl+o de eclipse)
