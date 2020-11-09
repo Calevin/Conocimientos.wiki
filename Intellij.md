@@ -21,6 +21,7 @@
 ### Navegacion dentro de archivo
 * Crtl+F12: Ver metodos, atributos, etc de la clase (Como el ctrl+o de eclipse)
 * Ctrl+Shift+M: Navegar entre aperturas/cierres
+* Ctrl+G: go to line
 
 ### Copiar/Pegar
 Ctrl+Shift+V: Historico de copias
