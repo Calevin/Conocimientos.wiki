@@ -14,6 +14,7 @@
 * Ctrl+N: Navegacion clases
 * Crtl+Shift+N: Buscar por archivos
 * Crtl+Shift+Alt+N: Buscar symbol (metodos, etc)
+* Crtl+Alt+(flecha): Atras/Adelante
 
 ### Preferencias
 * Tab Placement: Lista de cosas abiertas...
