@@ -10,6 +10,8 @@
 * Alt+Insert: En directorio para crear archivo (en caso de carpetas concatenar nombres con puntos crea la jerarquia: ejemplo .com.calevin.src crea /com/calevin/src)
 * Crtl+Alt+S: Settings
 
+### Navegacion
+Ctrl+N: Navegacion clases
 
 ### Preferencias
 * Tab Placement: Lista de cosas abiertas...
