@@ -34,6 +34,9 @@
 ### Inspecciones/Intenciones
 * Alt+Enter: Ir a Intenciones
 
+### Generate
+* Alt+Insert: Menu de Generate (Getter, Setter, etc)
+
 ### Preferencias
 * Tab Placement: Lista de cosas abiertas...
 
