@@ -17,6 +17,9 @@
 * Crtl+Shift+E: Locaciones recientes
 * Crtl+Alt+B: Ir implementacion de metodo (como el ctrl+click de eclipse...)
 
+### Navegacion dentro de archivo
+* Crtl+F12: Ver metodos, atributos, etc de la clase (Como el ctrl+o de eclipse)
+
 ### Preferencias
 * Tab Placement: Lista de cosas abiertas...
 
