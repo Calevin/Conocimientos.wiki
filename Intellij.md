@@ -40,6 +40,9 @@
 ### Preferencias
 * Tab Placement: Lista de cosas abiertas...
 
+### Refactor
+* Shift+F6: Rename
+* Ctrl+Shift+Alt+L: Reformat (dialogo) (mejor shift+shift y escribir...)
 
 ### Referencias:
 https://resources.jetbrains.com/storage/products/intellij-idea/docs/IntelliJIDEA_ReferenceCard.pdf
