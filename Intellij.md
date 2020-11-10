@@ -4,9 +4,12 @@
 * Shift+Shift: Abre todo...
 * Ctrl+Shift+A: Abre todo en Actions
 * Alt+1: Abre menu 1
-* Crtl+Shift+F: Buscar texto en todo el proyecto
 * Alt+Insert: En directorio para crear archivo (en caso de carpetas concatenar nombres con puntos crea la jerarquia: ejemplo .com.calevin.src crea /com/calevin/src)
 * Crtl+Alt+S: Settings
+
+### Bucar
+* Crtl+Shift+F: Buscar texto en todo el proyecto
+* Alt+F7: Buscar donde se usa
 
 ### Navegacion
 * Ctrl+N: Navegacion clases
