@@ -24,3 +24,8 @@
 
 * **Los puertos** son las interfaces definidas en la capa de dominio para desacoplarnos de nuestra infraestructura. Ejemplo: UserRepository
 * **Los adaptadores** son las implementaciones posibles de esos puertos. Estas implementaciones traducirán esos contratos definidos en la interfaz a la lógica necesaria a ejecutar en base a un determinado proveedor. Ejemplo: MySqlUserRepository
+
+### Testing
+* **Test unitarios:** Capa de Aplicación y Dominio
+* **Test de integración:** Capa de Infraestructura
+* **Test de Aceptación:** Todas las capas
