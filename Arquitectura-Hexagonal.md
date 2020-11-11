@@ -19,4 +19,8 @@
 |                 |                     | Repos (interface) | Implementation para una BD  |
 
 
- Esto permite cambiar 
+### Puertos y adaptadores
+ podemos pensar que:
+
+* **Los puertos** son las interfaces definidas en la capa de dominio para desacoplarnos de nuestra infraestructura. Ejemplo: UserRepository
+* **Los adaptadores** son las implementaciones posibles de esos puertos. Estas implementaciones traducirán esos contratos definidos en la interfaz a la lógica necesaria a ejecutar en base a un determinado proveedor. Ejemplo: MySqlUserRepository
