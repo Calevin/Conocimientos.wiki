@@ -2,7 +2,7 @@
 ## Caso de uso
 ### Alta de usuario:
 
-* StudentPutController (INFRA): Request
+* StudentPutController (INFRA): Request, el punto donde se conoce (y acopla) con el protocolo de comunicacion con el cliente
 * StudentSingUpper (APP): App Services
 * StudentFinder (DOMAIN): Servicio de dominio: Buscar el usuario a ver si ya existe
 * Student (DOMAIN): Entidad
