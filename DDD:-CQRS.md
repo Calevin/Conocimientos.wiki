@@ -2,6 +2,8 @@
 ## Diferencia con DDD sin CQRS
  El cambio es que el Controller (capa infra) ya no se comunica directamente con el App Services (capa App), ahora el Controller (capa infra) se comunica con un Bus (también capa infra) que se comunica con un Handler (capa App) y este se comunica con el App Services (capa App).
 
+**NOTA:** sin CQRS lo que se deberia hacer es aplicar el patrón DTO, con lo que el Application Service recibiría un DTO de request de entrada y pasaría a devolver un DTO de response
+
 # Flujo
 ## Controlller (capa infra)
  Instancia un Command o una Query se lo manda al Bus (para crear el command o query toma los primitivos). Ahora el Controller tiene una sola responsabilidad y no dos como antes...
