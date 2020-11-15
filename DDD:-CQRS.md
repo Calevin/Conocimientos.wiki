@@ -6,7 +6,7 @@
 
 # Flujo
 ## Controlller (capa infra)
- Instancia un Command o una Query se lo manda al Bus (para crear el command o query toma los primitivos). Ahora el Controller tiene una sola responsabilidad y no dos como antes...
+ Instancia un Command o una Query se lo manda al Bus (para crear el command o query toma los primitivos). Ahora el Controller tiene una sola responsabilidad y no dos como antes, ahora su única responsabilidad es establecer únicamente el protocolo de comunicación con clientes.
 
 ## Bus (capa infra)
  El Bus tiene el Handler Location, el sabe el mapeo 1 query - 1 handler.
