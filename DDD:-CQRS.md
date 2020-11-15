@@ -6,10 +6,10 @@
 ## Controlller (capa infra)
  Instancia un Command o una Query se lo manda al Bus (para crear el command o query toma los primitivos). Ahora el Controller tiene una sola responsabilidad y no dos como antes...
 
-# Bus (capa infra)
+## Bus (capa infra)
  El Bus tiene el Handler Location, el sabe el mapeo 1 query - 1 handler.
 
 _Puede ser asíncrono, puede representar una barrera de ecosistema entre el controller y el app service_
 
-# Handler (capa App)
+## Handler (capa App)
  Se encarga de hacer las instancias de los VO que necesitan los Casos de uso/App Services (capa App), ahora la responsabilidad de crear los VO esta en este momento y no en el Controller, por eso el Handler es parte de la capa App.
