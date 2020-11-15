@@ -17,5 +17,11 @@
 }
 ```
 
+## Relacion
+ Un evento puede publicarse en n subscribers
+
+## Subscribers
+ Son como los controller, es decir los controllers reciben request y  los subscribers reciben events y toman los primitivos del "mensaje", los mapean y ejecutan el caso de uso... (el caso de uso seria re-utilizable)
+
 ## Disparador
  El aggregate root es el responsable de lanzar los eventos, cada vez que hay una mutación/cambio de estado el mismo aggregate root se guarda el evento, el aggregate root **no publica el evento**, lo genera y lo registra  
