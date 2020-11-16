@@ -22,5 +22,8 @@
 
 ## @Configuration
  Configuración sin usar archivo XML.
-
+```Java
+@Configuration
+@ComponentScan("com.nombre.paquete")
+```
 
