@@ -15,7 +15,7 @@
 ```
 
 ## @PostConstruct
- Método que se ejecuta después del constructor Bean
+ Método que se ejecuta después del constructor Bean (no funcionan con prototype, Spring no maneja el ciclo de vida de este tipo de objetos)
 
 ## @PreDestroy
- Método que se ejecuta después del apagado del contenedor Spring
+ Método que se ejecuta después del apagado del contenedor Spring (no funcionan con prototype, Spring no maneja el ciclo de vida de este tipo de objetos)
