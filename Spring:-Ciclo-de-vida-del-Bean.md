@@ -1,1 +1,7 @@
 # Spring: Ciclo de vida del Bean
+
+1) Se inicia el Contenedor Spring
+2) Instanciación de Bean
+3) Inyección de dependencias
+4) Procesado del Bean
+5) Se apaga el Contenedor Spring
