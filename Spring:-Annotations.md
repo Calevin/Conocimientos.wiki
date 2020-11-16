@@ -19,3 +19,8 @@
 
 ## @PreDestroy
  Método que se ejecuta después del apagado del contenedor Spring (no funcionan con prototype, Spring no maneja el ciclo de vida de este tipo de objetos)
+
+## @Configuration
+ Configuración sin usar archivo XML.
+
+
