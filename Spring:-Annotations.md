@@ -25,5 +25,11 @@
 ```Java
 @Configuration
 @ComponentScan("com.nombre.paquete")
+public classs ClasePropioConfig{
+}
+
+//Otra clase:
+//ClasPathXmlApplicationContext contexto = ...
+AnnotationConfigApplicationContext contexto = new AnnotationConfigApplicationContext(ClasePropioConfig.class)
 ```
 
