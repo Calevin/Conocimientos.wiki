@@ -26,6 +26,10 @@
 @Configuration
 @ComponentScan("com.nombre.paquete")
 public classs ClasePropioConfig{
+    @Bean
+    public creacionMiBean() {
+        
+    }
 }
 
 //Otra clase:
@@ -36,7 +40,18 @@ AnnotationConfigApplicationContext contexto = new AnnotationConfigApplicationCon
 ## @Bean
  Pedir beans al contenedor sin usar un archivo xml
 ```Java
-
+@Configuration
+@ComponentScan("com.nombre.paquete")
+public classs ClasePropioConfig{
+    @Bean
+    public MiBeanInterface miBeanImpl() { //Nombre del metodo se corresponde con el id del bean a inyectar
+        return new MiBeanImpl();
+    }
+    @Bean
+    public OtroBeanImpl beanNecesario(){
+        return new OtroBeanImpl( miBeanImpl() );
+    }
+}
 ```
 
 
