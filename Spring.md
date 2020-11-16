@@ -1,4 +1,16 @@
 # Spring
 ## Ventajas
-### Inyección de dependencias
- Bajo acoplamiento...
+* Inyección de dependencias: Bajo acoplamiento...
+
+## Módulos del Core
+### Infraestructura
+
+### Acceso a Datos
+### Contenedor central
+* Beans: 
+* Core:
+* SpEL: Potente lenguaje de expresiones que permite manipular objetos en tiempo de ejecucion
+* Context: Almacen de los beans en memoria
+
+### Web/MVC
+### Test
