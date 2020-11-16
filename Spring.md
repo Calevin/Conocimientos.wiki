@@ -4,8 +4,13 @@
 
 ## Módulos del Core
 ### Infraestructura
+* POA: Programacion Orientada a Aspectos
 
 ### Acceso a Datos
+* JDBC
+* ORM
+* Transactions
+
 ### Contenedor central
 * Beans: 
 * Core:
