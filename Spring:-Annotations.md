@@ -33,3 +33,10 @@ public classs ClasePropioConfig{
 AnnotationConfigApplicationContext contexto = new AnnotationConfigApplicationContext(ClasePropioConfig.class)
 ```
 
+## @Bean
+ Pedir beans al contenedor sin usar un archivo xml
+```Java
+
+```
+
+
