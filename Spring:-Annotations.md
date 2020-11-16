@@ -48,10 +48,13 @@ public classs ClasePropioConfig{
         return new MiBeanImpl();
     }
     @Bean
-    public OtroBeanImpl beanNecesario(){
+    public OtroBeanImpl beanNecesario(){  //Nombre del metodo se corresponde con el id del bean a inyectar
         return new OtroBeanImpl( miBeanImpl() );
     }
 }
+
+//Otra clase:
+OtroBeanImpl otro = contexto.getBean("beanNecesario", OtroBeanImpl.class);
 ```
 
 
