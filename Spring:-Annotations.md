@@ -57,4 +57,16 @@ public classs ClasePropioConfig{
 OtroBeanImpl otro = contexto.getBean("beanNecesario", OtroBeanImpl.class);
 ```
 
+## @PropertySource y @Value
+```Java
+@Configuration
+@ComponentScan("com.nombre.paquete")
+@PropertySource("classpath:archivo.properties")
+public classs ClasePropioConfig{
+...
+//Otra clase
+@Value("${mailProperty})
+private String mail;
+```
+
 
