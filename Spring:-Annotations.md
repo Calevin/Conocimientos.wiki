@@ -13,3 +13,9 @@
 ```Java
 @Scope("prototype")
 ```
+
+## @PostConstruct
+ Método que se ejecuta después del constructor Bean
+
+## @PreDestroy
+ Método que se ejecuta después del apagado del contenedor Spring
