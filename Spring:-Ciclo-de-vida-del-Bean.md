@@ -4,7 +4,7 @@
 2) Instanciación de Bean
 3) Inyección de dependencias
 4) Procesado del Bean
-5) Método init
+5) Método init: Cargar dependencias, Activación de servicios (abrir sockets, conexión), etc
 6) Bean lista para uso
 7) Se apaga el Contenedor Spring
-8) Método destroy
+8) Método destroy: Liberación de recursos, Cerrar conexiones, etc
