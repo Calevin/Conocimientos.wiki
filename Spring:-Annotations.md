@@ -7,3 +7,9 @@
 
 ## @Qualifier
  En caso de tener varias clases que implementen una interface el @Autowired no va a saber cual usar, en ese caso se usa la annotations @Qualifier para especificar cual usar.
+
+## @Scope
+ Para definir el patrón de creación de bean, o el scope de vida del mismo
+```Java
+@Scope("prototype")
+```
