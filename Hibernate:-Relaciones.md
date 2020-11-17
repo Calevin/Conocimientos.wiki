@@ -12,6 +12,6 @@ private DetallesCliente detallesCliente;
  Para una relacion bi-direccional la otra clase deberia tener:
 ```Java
 //Estando en la clase DetallesCliente
-@OneToOne(mappedBy="detallesCliente", cascade=CascadeType.ALL)
+@OneToOne(mappedBy="detallesCliente")
 private Cliente cliente;
 ```
