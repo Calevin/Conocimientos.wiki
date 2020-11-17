@@ -58,3 +58,24 @@ clienteAmodificar.setCampo("nuevo valor");
 session.getTransaction().commit();
 session.close();
 ```
+
+## DELETE
+```Java
+Cliente cliente = new Cliente(1, "test");
+
+Session session = factory.openSession();
+
+session.beginTransaction();
+
+int clienteID = 1;
+
+
+Cliente clienteAeliminar = session.get(Cliente.class, clienteID );
+//SI NO ENCUENTRA EL CLIENTE EL GET DEVUELVE NULL
+if(clienteAeliminar ) {
+    session.delete(clienteAeliminar);
+}
+
+session.getTransaction().commit();
+session.close();
+```
