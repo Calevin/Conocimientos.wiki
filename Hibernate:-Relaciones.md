@@ -37,3 +37,6 @@ session.delete(detallesClienteAeliminar);
 private Cliente cliente;
 
 ```
+
+### Links
+https://java-white-box.blogspot.com/2015/05/hibernate-que-es-la-persistencia.html
