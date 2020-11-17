@@ -41,3 +41,20 @@ session.save(cliente);
 @Column(name="id_cliente")
 private int id;
 ```
+## UPDATE
+```Java
+Cliente cliente = new Cliente(1, "test");
+
+Session session = factory.openSession();
+
+session.beginTransaction();
+
+int clienteID = 1;
+
+Cliente clienteAmodificar = session.get(Cliente.class, clienteID );
+
+clienteAmodificar.setCampo("nuevo valor");
+
+session.getTransaction().commit();
+session.close();
+```
