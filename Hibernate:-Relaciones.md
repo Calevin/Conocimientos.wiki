@@ -36,6 +36,10 @@ session.delete(detallesClienteAeliminar);
 @JoinColumn(name="id_cliente")
 private Cliente cliente;
 
+
+//Estando en la clase Cliente
+@OneToMany(mappedBy="cliente")
+private List<Pedido> pedidos;
 ```
 
 ### Links
