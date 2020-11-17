@@ -1,5 +1,4 @@
-# Hibernate
-## Annotations
+# Hibernate Annotations
 ### @Entity
  Declara que la clase es una entidad
 
