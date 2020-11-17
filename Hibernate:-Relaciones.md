@@ -2,11 +2,16 @@
 
 ## Relaciones
 ### Uno a Uno
- Es uni o bi direccional dependiendo si la relación esta en una sola de las clases o en ambas...
 
 ```Java
 //Estando en la clase Cliente
 @OneToOne(cascade=CascadeType.ALL)
-@JoinColumn(name="id")
+@JoinColumn(name="id_detalle")
 private DetallesCliente detallesCliente;
+```
+ Para una relacion bi-direccional la otra clase deberia tener:
+```Java
+//Estando en la clase DetallesCliente
+@OneToOne(mappedBy="detallesCliente", cascade=CascadeType.ALL)
+private Cliente cliente;
 ```
