@@ -8,3 +8,6 @@
 
 ### @Column(name="nombre_columna")
  Declara que el atributo es una columna de una tabla mapeada
+
+### @Id
+ Declara que el atributo esta mapeado a una PK
