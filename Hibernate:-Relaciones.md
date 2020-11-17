@@ -14,4 +14,11 @@ private DetallesCliente detallesCliente;
 //Estando en la clase DetallesCliente
 @OneToOne(mappedBy="detallesCliente")
 private Cliente cliente;
+
+//...
+int detalleClienteID = 1;
+DetallesCliente detallesClienteAeliminar = session.get(DetallesCliente .class, detalleClienteID );
+
+session.delete(detallesClienteAeliminar);
+
 ```
