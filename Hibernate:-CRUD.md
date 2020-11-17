@@ -15,4 +15,15 @@ SessionFactory factory = new Configuration()
 
 Session session = factory.openSession();
 
+session.beginTransaction();
+//OPERACIONES
+session.getTransaction().commit();
+session.close();
+```
+
+## Alta
+```Java
+Cliente cliente = new Cliente(1, "test");
+
+session.save(cliente);
 ```
