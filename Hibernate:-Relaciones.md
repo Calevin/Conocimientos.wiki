@@ -1,4 +1,10 @@
-## Cascadas
+## Tipos de Cascadas
+* CascadeType.PERSIST: Cascada de tipo persistencia (create) ,  asociada a operaciones de persistencia de la entidad, método persist().
+* CascadeType.MERGE: Cascada de tipo merge, método asociado merge().
+* CascadeType.REMOVE: Cascada de tipo remove, método asociado delete().
+* CascadeType.REFRESH: Cascada de tipo refresh,  método ascociado, refresh().
+* CascadeType.Detach: Cascada de tipo detach, asociada al método detach().
+* CascadeType.All: Cascada asociada con todos los métodos arriba descriptos, también se encuentran el método save-update, lock,  etc.
 
 ## Relaciones
 ### Uno a Uno
