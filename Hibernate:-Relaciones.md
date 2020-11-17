@@ -24,3 +24,10 @@ session.delete(detallesClienteAeliminar);
 ```
 
 ### Uno a Varios
+```Java
+//Estando en la clase Pedido
+@ManyToOne(cascade= {CascadeType.PERSIST, CascadeType.MERGE, CascadeType.DETACH, CascadeType.REFRESH})
+@JoinColumn(name="id_cliente")
+private Cliente cliente;
+
+```
