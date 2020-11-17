@@ -15,10 +15,12 @@ private DetallesCliente detallesCliente;
 @OneToOne(mappedBy="detallesCliente")
 private Cliente cliente;
 
-//...
+// Lo siguiente puede ser problematico si es un 1 a 1 con FK
 int detalleClienteID = 1;
 DetallesCliente detallesClienteAeliminar = session.get(DetallesCliente .class, detalleClienteID );
 
 session.delete(detallesClienteAeliminar);
 
 ```
+
+### Uno a Varios
