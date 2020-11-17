@@ -1,5 +1,5 @@
 # Hibernate: CRUD
-## Requerido
+## Sesion
  Usar la interface SessionFactory  y la clase Session
 * SessionFactory: Leer el archivo de conf y crea los objetos de Session
 * Session: Conecta con la BBDD, permite operaciones CRUD
@@ -26,4 +26,18 @@ session.close();
 Cliente cliente = new Cliente(1, "test");
 
 session.save(cliente);
+```
+
+## PK
+ Tipos:
+
+* Auto = Automático depende de la base
+* Identity = Autoincremental
+* Sequence = Usa una secuencia de la base 
+* Table = Usa una secuencia de una tabla oculta
+```Java
+@Id
+@GeneratedValue(strategy=GenerationType.IDENTITY)
+@Column(name="id_cliente")
+private int id;
 ```
