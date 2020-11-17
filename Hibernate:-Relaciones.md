@@ -38,7 +38,7 @@ private Cliente cliente;
 
 
 //Estando en la clase Cliente
-@OneToMany(mappedBy="cliente")
+@OneToMany(mappedBy="cliente", cascade= {CascadeType.PERSIST, CascadeType.MERGE, CascadeType.DETACH, CascadeType.REFRESH})
 private List<Pedido> pedidos;
 ```
 
