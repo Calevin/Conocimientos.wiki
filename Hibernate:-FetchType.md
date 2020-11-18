@@ -1,4 +1,5 @@
-# FetchType Eager vs FetchType Lazy
+# FetchType
+ Como nos van a devolver las entidades relacionadas
 
 ## FetchType Eager
 
