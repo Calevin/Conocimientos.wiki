@@ -1,4 +1,11 @@
 # Spring: Security
+### @EnableWebSecurity
+ Habilita seguridad web
+```Java
+@Configuration
+@EnableWebSecurity
+public class SecurityConfig extends WebSecurityConfigurerAdapter {
+```
 
 ### UserDetailsServices 
  Clase para proveer los usuarios del sistema, se debe implementar el metodo:
