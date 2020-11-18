@@ -2,7 +2,9 @@
  Como nos van a devolver las entidades relacionadas
 
 ## FetchType Eager
- Devuelve todo cuando se pide
+ Devuelve todo cuando se pide.
+
+ Por defecto en: Uno a Uno y Varios a Uno
 ```Java
 
 @OneToMany(fetch=FetchType.EAGER, 
