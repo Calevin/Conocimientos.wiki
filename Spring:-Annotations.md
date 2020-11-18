@@ -70,4 +70,13 @@ private String mail;
 ```
 
 ## @Required
- Requerido. Va en el metodo set? y hay que definir un PostProcessor?
+ Requerido. Va en el método set? y hay que definir un PostProcessor?
+
+## @GetMapping
+ Mapea el método una petición get
+
+## @PostMapping
+ Mapea el método una petición post
+
+## @RequestBody
+ Mapea el json del request a una clase java, va en los parametros de un metodo con @PostMapping
