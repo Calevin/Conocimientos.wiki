@@ -78,5 +78,14 @@ private String mail;
 ## @PostMapping
  Mapea el método una petición post
 
+## @PutMapping
+ Mapea el método una petición put
+
+## @DeleteMapping
+ Mapea el método una petición delete
+
 ## @RequestBody
  Mapea el json del request a una clase java, va en los parametros de un metodo con @PostMapping
+
+## @PathVariable
+ Mapea el valor por url de un parametro, va en los los parametros de un metodo que reciba datos por parametro como @DeleteMapping
