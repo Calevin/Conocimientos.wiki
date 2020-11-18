@@ -69,4 +69,5 @@ public classs ClasePropioConfig{
 private String mail;
 ```
 
-
+## @Required
+ Requerido. Va en el metodo set? y hay que definir un PostProcessor?
