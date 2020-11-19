@@ -28,9 +28,18 @@ public class TestMiSpringConfig {
 @ContextConfiguration(classes=TestMiSpringConfig.class)
 public class MessageManagerTest {
 
+ //Esta es la clase a testear, Spring le va a inyectar el mock
  @Autowired
- private MessageService messager;
+ private MessageManager manager;
 
+ //Necesito el mock para comprobar
  @Autowired
  private MessageServiceMock serviceMock;
+
+ @Test
+ public void testAddMessage() {
+    manager.addMessage("1", "mensj uno");
+    assertEquals("1", service.getKey());
+    assertEquals("mensj uno", service.getMessage());
+ }
 ```
