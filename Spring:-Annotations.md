@@ -92,3 +92,5 @@ private String mail;
 
 ## @PropertySource
  Para cargar properties, soporta rutas a archivo locales o via url de red
+
+## @IdClass(ClaveCompuestaId.class)
