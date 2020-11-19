@@ -38,7 +38,9 @@ public class MessageManagerTest {
 
  @Test
  public void testAddMessage() {
+    //clase a testear
     manager.addMessage("1", "mensj uno");
+    //usar el mock para confirmar
     assertEquals("1", service.getKey());
     assertEquals("mensj uno", service.getMessage());
  }
