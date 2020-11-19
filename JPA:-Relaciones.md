@@ -28,6 +28,13 @@ DetallesCliente detallesClienteAeliminar = session.get(DetallesCliente .class, d
 session.delete(detallesClienteAeliminar);
 
 ```
+### Uno a Uno Embebido
+ Tengo 2 clases java relacionadas 1 a 1 , las 2 terminan en una sola tabla
+```Java
+@Embeddable
+public class embebida {
+
+```
 
 ### Uno a Varios
 ```Java
