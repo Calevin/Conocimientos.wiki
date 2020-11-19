@@ -89,3 +89,6 @@ private String mail;
 
 ## @PathVariable
  Mapea el valor por url de un parametro, va en los los parametros de un metodo que reciba datos por parametro como @DeleteMapping
+
+## @PropertySource
+ Para cargar properties, soporta rutas a archivo locales o via url de red
