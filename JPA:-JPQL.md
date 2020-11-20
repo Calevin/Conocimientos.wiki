@@ -14,6 +14,12 @@ SELECT c.dni FROM Cliente c
 @Query("SELECT u.id FROM otratabla u WHERE u.id > ?1 and u.id <?2")
 List <Integer> findIdByIdBetween(int inicial, int final)
 ```
+Permite SQL
+
+```Java
+@Query(value="SELECT 1+1 FROM DUAL", nativeQuery=true)
+int unoMasuno()
+```
 
 ### @Modifying
  Para consultas que van a modificar la base (borrados)
