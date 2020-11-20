@@ -1,8 +1,9 @@
 # Spring: JpaRepository
+## Configuracion
 ```Java
 @Configuration
-@PropertySpource
-@EnableJpaRepositories
+@PropertySpource(PackageNames.PROPERTIES) //CONSTANTE
+@EnableJpaRepositories(basePackages = PackageNames.DAOS, repositoryImplementationPostfix = "Impl")
 @EnableTransactionManagement
 public class PersistenceConfig () {
 
