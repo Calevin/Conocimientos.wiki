@@ -6,7 +6,7 @@
 @EnableJpaRepositories(basePackages = PackageNames.DAOS, repositoryImplementationPostfix = "Impl")
 @EnableTransactionManagement
 public class PersistenceConfig () {
-
+ //Para acceder al archivo properties
  @Autowired
  Enviroment enviroment;
 
