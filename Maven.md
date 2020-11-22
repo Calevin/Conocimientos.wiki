@@ -54,6 +54,7 @@
         </plugins>
     </build>
 ```
+**NOTA:** no es necesario definir el jdk asi, es solo un ejemplo de parametrizar un plugin
 
 ### Plugin: Compiler
 
@@ -72,3 +73,11 @@
 ...
  <groupId>${mi.propiedad}</groupId>
 ```
+### Propiedades implicitas
+ Propiedades propias de maven, ejemplo:
+```XML
+    <properties>
+        <maven.compiler.target>1.8</maven.compiler.target>
+        <maven.compiler.source>1.8</maven.compiler.source>
+    </properties
+``` 
