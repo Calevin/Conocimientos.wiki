@@ -68,6 +68,11 @@
 * **compiler:Compile** Compilar src
 * **compiler:TestCompile** Compilar test
 
+### Plugin: Test
+### Plugin: Package
+### Plugin: Install
+### Plugin: Clean
+
 ## Goal
  Tareas a ejecutar
 
