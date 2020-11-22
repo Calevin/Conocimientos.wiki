@@ -25,4 +25,9 @@
 ### Test
 
 ## Dependencias
-  
+```XML
+<dependencies>
+  <dependency>
+  </dependency>
+</dependencies>
+```
