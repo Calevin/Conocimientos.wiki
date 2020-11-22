@@ -23,10 +23,7 @@
 * Install
 * Deploy
 
-### Compilar
 
-* **Compiler:Compile** Compilar src
-* **Compiler:TestCompile** Compilar test
 ### Test
 ### Package
 ### Install
@@ -47,6 +44,12 @@
 ## Versionado
 ## Plugin
  Un plugin permite realizar una serie de tareas que están ligadas al ciclo de vida de Maven
+
+### Compiler
+
+* **compiler:Compile** Compilar src
+* **compiler:TestCompile** Compilar test
+
 ## Goal
  Tareas a ejecutar
  
