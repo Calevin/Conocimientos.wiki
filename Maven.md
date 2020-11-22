@@ -22,8 +22,9 @@
 * Deploy
 
 ### Compilar
-* Compilar src
-* Compilar test
+
+* **Compiler:Compile** Compilar src
+* **Compiler:TestCompile** Compilar test
 ### Test
 ### Package
 ### Install
