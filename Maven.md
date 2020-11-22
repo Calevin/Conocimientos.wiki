@@ -15,9 +15,11 @@
 ```
 
 ## Ciclo de vida
+* Validar
 * Compilar
 * Test
 * Package
+* Verifiy
 * Install
 * Deploy
 
