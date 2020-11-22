@@ -65,12 +65,15 @@
 
 ### Plugin: Compiler
 
-* **compiler:Compile** Compilar src
-* **compiler:TestCompile** Compilar test
+* **compiler:compile** Compilar src
+* **compiler:testcompile** Compilar test
 
 ### Plugin: Test
-### Plugin: Package
+* **surefire:test**
+### Plugin: War (parte del ciclo de vida package)
+* **war:war**
 ### Plugin: Install
+* **install:install**
 ### Plugin: Clean
 
 ## Goal
