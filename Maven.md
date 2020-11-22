@@ -45,6 +45,17 @@ Para que la version de una dependencia en el pom padre va a pisar la version de 
    </dependencies>
 </dependencyManagement>
 ```
+## Multi Modulo
+ Un conjunto de artefactos como si fuera un artefacto indivisible
+Pom Padre:
+```XML
+<modules>
+  <module>dominio</module>
+  <module>app</module>
+  <module>infra</module>
+</modules>
+
+```
 ## Ciclo de vida
 * Validar
 * Compilar
