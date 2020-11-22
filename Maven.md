@@ -14,13 +14,21 @@
 <version>
 ```
 ### POM.XML (padre)
- 
+ Padre:
+```XML
+ <groupId>com.calevin.maven</groupId>
+ <artifactId>proyectopadre</artifactId>
+ <version>0.1</version>
+ <packaging>pom</packaging>
+```
+
  En el proyecto hijo va:
 ```XML
 <parent>
    <groupId>com.calevin.maven</groupId>
    <artifactId>proyectopadre</artifactId>
    <version>0.1</version>
+   <packaging>jar</packaging>
 </parent>
 ```
 
