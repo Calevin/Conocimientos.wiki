@@ -13,6 +13,16 @@
 <artifactId>
 <version>
 ```
+### POM.XML (padre)
+ 
+ En el proyecto hijo va:
+```XML
+<parent>
+   <groupId>com.calevin.maven</groupId>
+   <artifactId>proyectopadre</artifactId>
+   <version>0.1</version>
+</parent>
+```
 
 ## Ciclo de vida
 * Validar
