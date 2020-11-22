@@ -45,5 +45,6 @@
 
 ## Goal
  Tareas a ejecutar
- 
+
+## Propiedades 
  
