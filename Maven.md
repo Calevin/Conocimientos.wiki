@@ -28,6 +28,10 @@
 ```XML
 <dependencies>
   <dependency>
+    <groupId><groupId>
+    <artifactId><artifactId>
+    <version><version>
+    <scope></scope>
   </dependency>
 </dependencies>
 ```
