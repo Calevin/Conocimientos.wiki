@@ -13,3 +13,16 @@
 <artifactId>
 <version>
 ```
+
+## Ciclo de vida
+* Compilar
+* Test
+* Package
+* Install
+* Deploy
+
+### Compilar
+### Test
+
+## Dependencias
+  
