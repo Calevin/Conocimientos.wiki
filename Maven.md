@@ -37,6 +37,9 @@
 ### Scopes
  Se define en que fase se requiere la dependencia 
 
+* Test: 
+* Provided: Se requiere para compilar pero no para el "ejecutable"
+
 ## Versionado
 ## Plugin
  Un plugin permite realizar una serie de tareas que están ligadas al ciclo de vida de Maven
