@@ -39,4 +39,10 @@
   </dependency>
 </dependencies>
 ```
-
+## Versionado
+## Plugin
+ Un plugin permite realizar una serie de tareas que están ligadas al ciclo de vida de Maven
+## Goal
+ Tareas a ejecutar
+ 
+ 
