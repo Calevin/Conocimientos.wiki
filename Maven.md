@@ -38,7 +38,7 @@
  Se define en que fase se requiere la dependencia 
 
 * Test: 
-* Compile: Se incluye en el "ejecutable"
+* Compile: Por defecto, Se incluye en el "ejecutable"
 * Provided: Se requiere para compilar pero no para el "ejecutable"
 
 ## Versionado
