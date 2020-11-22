@@ -20,15 +20,8 @@
 * Test
 * Package
 * Verifiy
-* Install
+* Install: Disponibiliza el artefacto, lo deja en la carpeta m2
 * Deploy
-
-
-### Test
-### Package
-### Install
- Disponibiliza el artefacto, lo deja en la carpeta m2
-### Deploy
 
 ## Dependencias
 ```XML
