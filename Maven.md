@@ -14,6 +14,8 @@
 <version>
 ```
 ### POM.XML (padre)
+_nota: la version de una dependencia en el pom padre va a pisar la version de la misma dependencia en los hijos_
+
  Padre:
 ```XML
  <groupId>com.calevin.maven</groupId>
