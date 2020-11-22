@@ -14,7 +14,6 @@
 <version>
 ```
 ### POM.XML (padre)
-_nota: la version de una dependencia en el pom padre va a pisar la version de la misma dependencia en los hijos_
 
  Padre:
 ```XML
@@ -33,7 +32,19 @@ _nota: la version de una dependencia en el pom padre va a pisar la version de la
    <packaging>jar</packaging>
 </parent>
 ```
-
+Para que la version de una dependencia en el pom padre va a pisar la version de la misma dependencia en los hijos
+ Padre:
+```XML
+<dependencyManagement>
+   <dependencies>
+      <dependency>
+         <groupId>
+         <artifactId>
+         <version>
+      </dependency>
+   </dependencies>
+</dependencyManagement>
+```
 ## Ciclo de vida
 * Validar
 * Compilar
