@@ -47,4 +47,11 @@
  Tareas a ejecutar
 
 ## Propiedades 
- 
+
+```XML
+<properties>
+  <mi.propiedad>valor</mi.propiedad>
+</properties>
+...
+ <groupId>${mi.propiedad}</groupId>
+```
