@@ -24,6 +24,9 @@
 ### Compilar
 ### Test
 ### Package
+### Install
+ Disponibiliza el artefacto
+### Deploy
 
 ## Dependencias
 ```XML
