@@ -34,6 +34,9 @@
   </dependency>
 </dependencies>
 ```
+### Scopes
+ Se define en que fase se requiere la dependencia 
+
 ## Versionado
 ## Plugin
  Un plugin permite realizar una serie de tareas que están ligadas al ciclo de vida de Maven
