@@ -22,6 +22,8 @@
 * Deploy
 
 ### Compilar
+* Compilar src
+* Compilar test
 ### Test
 ### Package
 ### Install
