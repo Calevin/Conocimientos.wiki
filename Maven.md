@@ -50,6 +50,16 @@ mvn:deploy
     <server> 
  </servers>
 ```
+ Después  en el pom del proyecto a subir hay que settear:
+
+```XML
+<distributionManagement>
+  <repository>
+    <id>miproyecto</id>
+	<url>http://minexus.com/repository/miproyecto</id>
+  </repository>
+</distributionManagement>
+```
 
 ## POM.XML
  Define como los artefactos van a construirse y su ciclo de vida
