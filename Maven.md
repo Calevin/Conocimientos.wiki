@@ -31,6 +31,14 @@
    </dependencies>
 </dependencyManagement>
 ```
+## Nexus
+ Repositorio remoto de artefactos...
+
+ Comando para subir artefacto:
+```
+mvn:deploy
+```
+
 ## POM.XML
  Define como los artefactos van a construirse y su ciclo de vida
 
