@@ -5,6 +5,9 @@
 ## Artefacto
  Conjunto que incluye: código fuente, estructura de carpetas, identificador, grupo y numero de versión.
 
+## Arquetipo
+ Plantilla de proyecto, incluye artefactos por defecto
+
 ## POM.XML
  Define como los artefactos van a construirse y su ciclo de vida
 
