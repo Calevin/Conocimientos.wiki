@@ -8,6 +8,13 @@
 ## Arquetipo
  Plantilla de proyecto, incluye artefactos por defecto
 
+```XML
+ <groupId>com.calevin.maven</groupId>
+ <artifactId>unartefacto</artifactId>
+ <version>0.1</version>
+ <packaging>maven-archetype</packaging>
+```
+
 ## POM.XML
  Define como los artefactos van a construirse y su ciclo de vida
 
