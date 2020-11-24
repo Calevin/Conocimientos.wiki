@@ -38,6 +38,18 @@
 ```
 mvn:deploy
 ```
+### Settings 
+ Es requerido configurar el servidor de nexus en el archivo settings de mvn
+
+```XML
+ <servers> 
+    <server>
+        <id>proyectoscalevin</id>
+        <username>calevin</username>
+        <password>pass</password>
+    <server> 
+ </servers>
+```
 
 ## POM.XML
  Define como los artefactos van a construirse y su ciclo de vida
