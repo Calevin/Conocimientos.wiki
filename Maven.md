@@ -15,6 +15,22 @@
  <packaging>maven-archetype</packaging>
 ```
 
+## Bill of Materials (BOM)
+ Mas flexible que un parent pom, permite definir una serie de dependencias para ser incluidas todas juntas
+
+```XML
+<dependencyManagement>
+   <dependencies>
+      <dependency>
+         <groupId>com.calevin.maven</groupId>
+         <artifactId>mibomjpa</artifactId>
+         <version>0.1</version>
+         <type>pom</type>
+         <scope>import</scope>
+      </dependency>
+   </dependencies>
+</dependencyManagement>
+```
 ## POM.XML
  Define como los artefactos van a construirse y su ciclo de vida
 
