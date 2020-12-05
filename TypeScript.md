@@ -103,7 +103,23 @@ estudiante.nombre = 'Jorge';
 estudiante.curso = 'JS';
 
 //TIPO DE DATO
+let estudiante2 = `{"nombre": "Seba", "curso": "Java"}`
+
 type Estudiante =  {nombre: string, curso: string};
-estudiante = <Estudiante>{};
-estudiante.curso = 'Java';
+
+let objetoEstudiante: Estudiante = <Estudiante>JSON.parse(estudiante2);
+```
+
+## Interfaces
+```js
+interface ICurso{
+  nombre: string;
+  id: number;
+}
+
+let cursoJava: ICurso = {
+  nombre: 'Java',
+  id: 1
+}
+
 ```
