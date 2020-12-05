@@ -89,3 +89,10 @@ let cadenaPaisesId : (string | number)[] =  ['Arg', 'Bra', 4];
 ```js
 type Curso = string | number;
 ```
+### Aserciones de tipo
+```js
+let codigoCurso: any;
+codigoCurso = 100;
+//Casting
+let numeroCurso: number = <number>codigoCurso;
+```
