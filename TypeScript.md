@@ -29,6 +29,8 @@ tsc --watch
 ```js
 //tipo implicito
 let isConectado = true;
-//tipo explicito
-let isInscripto: boolean = true;
+//tipo explicito (no es necesario el valor al declarar)
+let isInscripto: boolean;
+
+isInscripto  = true;
 ```
