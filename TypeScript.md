@@ -76,3 +76,10 @@ fuction saludo(nombre?: string): string{
 console.log(saludo('Sebastian'));
 console.log(saludo());
 ```
+###  Creando alias para tipos de datos
+```js
+let paisId : string | number;
+paisId = 'Arg';
+paisId = 3;
+
+```
