@@ -82,4 +82,10 @@ let paisId : string | number;
 paisId = 'Arg';
 paisId = 3;
 
+let cadenaPaisesId : (string | number)[] =  ['Arg', 'Bra', 4];
+
+```
+### Creando tipo propio
+```js
+type Curso = string | number;
 ```
