@@ -18,6 +18,10 @@ Se hace mediante el archivo: [tsconfig.json](https://www.staging-typescript.org/
 ```
 ## Comandos
 ```
+// crear un tsconfig.json
+tsc --init
+```
+```
 // inicia un proceso que esta compilando todo el tiempo
 tsc --watch
 ```
