@@ -59,4 +59,20 @@ function retornaError(error: string): never{
 }
 
 
+//Tipo: Null y Undefined
+let variableNoDefinida: undefined = undefined;
+let variableNull = null;//infiere el tipo como any
+let variableNullexplicito: null = null;
+
+//Opcionales
+fuction saludo(nombre?: string): string{
+ if(nombre){
+  return 'Hola ' + nombre
+ }
+
+ return 'Hola ';
+}
+
+console.log(saludo('Sebastian'));
+console.log(saludo());
 ```
