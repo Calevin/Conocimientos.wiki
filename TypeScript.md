@@ -2,7 +2,20 @@
 
 ## Configuracion de la compilacion
 Se hace mediante el archivo: [tsconfig.json](https://www.staging-typescript.org/tsconfig)
+```json
+{
+  "compilerOptions": {
+    "outDir": "./dist"
+  },
 
+  "include": [
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "src/**/*-test.ts"
+  ]
+}
+```
 ## Comandos
 ```
 // inicia un proceso que esta compilando todo el tiempo
