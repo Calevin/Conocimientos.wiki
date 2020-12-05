@@ -34,3 +34,25 @@ let isInscripto: boolean;
 
 isInscripto  = true;
 ```
+
+## Tipos especiales
+```js
+//Tipo: Any
+//se infiere como any
+//any es similar al var de js
+let desconocido;
+desconocido = 'cadena';
+desconocido = 1;
+
+let otrodesconocido: any;
+otrodesconocido= 'otra cadena';
+otrodesconocido= 2;
+
+//Tipo: Void
+let vacio: void;
+//solo se puede "asignar" void
+
+
+
+
+```
