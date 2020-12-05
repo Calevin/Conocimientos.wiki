@@ -95,4 +95,15 @@ let codigoCurso: any;
 codigoCurso = 100;
 //Casting
 let numeroCurso: number = <number>codigoCurso;
+
+//VARIABLE
+let estudiante: {nombre: string, curso: string};
+
+estudiante.nombre = 'Jorge';
+estudiante.curso = 'JS';
+
+//TIPO DE DATO
+type Estudiante =  {nombre: string, curso: string};
+estudiante = <Estudiante>{};
+estudiante.curso = 'Java';
 ```
