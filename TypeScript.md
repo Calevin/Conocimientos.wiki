@@ -52,7 +52,11 @@ otrodesconocido= 2;
 let vacio: void;
 //solo se puede "asignar" void
 
-
+//Tipo: Never
+//Significa que la funcion no va retornar algo valido
+function retornaError(error: string): never{
+   throw new Error('Error personal: ' + error);
+}
 
 
 ```
