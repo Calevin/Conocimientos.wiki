@@ -113,13 +113,22 @@ let objetoEstudiante: Estudiante = <Estudiante>JSON.parse(estudiante2);
 ## Interfaces
 ```js
 interface ICurso{
-  nombre: string;
   id: number;
+  nombre: string;
+  info?: string; //es opcional
 }
 
 let cursoJava: ICurso = {
+  id: 1,
   nombre: 'Java',
-  id: 1
+  info: 'Curso de java'
 }
 
+let otroCurso: ICurso;
+
+otroCurso = {
+  id: 1,
+  nombre: 'Angular'
+//no es necesario info
+}
 ```
