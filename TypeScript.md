@@ -25,4 +25,10 @@ tsc --init
 // inicia un proceso que esta compilando todo el tiempo
 tsc --watch
 ```
-
+## Variables
+```js
+//tipo implicito
+let isConectado = true;
+//tipo explicito
+let isInscripto: boolean = true;
+```
