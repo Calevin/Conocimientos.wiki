@@ -44,4 +44,4 @@ ng generate module mimodulo
 * Plantillas/Template (codigo html con Binding y Directivas)
 * Estilos (CSS, SASS, etc)
 * Clases Typescript (metodos, atributos, etc)
-* Metadatos
+* Metadatos (Decoradores, funciones, propiedades para el framework)
