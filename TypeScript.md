@@ -142,3 +142,7 @@ npm init
 ``` 
 npm install lodash --save
 ```
+ Para instalar el archivo de tipos
+``` 
+npm install --save @types/lodash
+```
