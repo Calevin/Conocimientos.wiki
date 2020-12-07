@@ -132,3 +132,13 @@ otroCurso = {
 //no es necesario info
 }
 ```
+
+## Archivos .d.ts
+ Para generar el archivo package.json
+```
+npm init
+```
+ Para instalar un paquete (ejemplo lodash), se crea la carpeta node_modules y se guarda el modulo
+``` 
+npm install lodash --save
+```
