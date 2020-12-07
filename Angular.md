@@ -45,3 +45,16 @@ ng generate module mimodulo
 * Estilos (CSS, SASS, etc)
 * Clases Typescript (metodos, atributos, etc)
 * Metadatos (Decoradores, funciones, propiedades para el framework)
+
+```typescript
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'miapp-root',
+  templateUrl: './app.component.html',
+  stylesUrls: ['./app.component.css']
+})
+export class MiAppComponent {
+  title = 'primera app angular';
+}
+```
