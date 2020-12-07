@@ -38,3 +38,10 @@ ng generate component micomponente
 ng generate module mimodulo
 //https://angular.io/cli/generate
 ```
+
+## Que es un componente
+ Es una combinación de elementos
+* Plantillas/Template (codigo html con Binding y Directivas)
+* Estilos (CSS, SASS, etc)
+* Clases Typescript (metodos, atributos, etc)
+* Metadatos
