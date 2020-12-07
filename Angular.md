@@ -1,9 +1,40 @@
 # Angular
+
+
+## Estructura de un proyecto
+* .editorconfig: Configuracion de editores
+* .gitignore
+* README.MD
+* angular.json: Configuraciones por defecto para Angular CLI, incluye opciones de build, serve, test, etc
+* package.json: Dependencias NPM
+* src/: Codigo fuente (root-level)
+* node_modules/: Provee los paquetes NPM
+* tsconfig.json: Configuraciones para TypeScript
+* tslint.json:: Configuraciones para TSLint (analicis estatico de codigo)
+* app/: Contiene los archivos de componentes
+* assets/: Contiene imagenes y otros archivos
+* enviroments/: Contiene configuracion para entornos
+* favicon.ico
+* index.html: El archivo que se sirve cuando se visite el sitio (aca se inyenctan los js)
+* main.ts: Punto de entrada de la app
+* polyfills.ts: Provee scripts para soportar navegadores antiguos
+* style.*: Estilos (CSS o SASS, etc)
+* test.ts: Test
+
 ## Angular CLI
+```
+//Genera una carpeta de distribucion
+ng build 
+//Optimizado para prod:
+ng build --prod
+```
+### Generate
 ```
 ng generate <ALGO> [OPCIONES]
 ng generate class miclase
 ng generate interface miinterface
 ng generate enum mienum
 ng generate component micomponente
+ng generate module mimodulo
+//https://angular.io/cli/generate
 ```
