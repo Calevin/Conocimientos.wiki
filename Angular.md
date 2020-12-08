@@ -147,7 +147,13 @@ export class MiAppComponent {
 ## Propiedad @input
  En caso de una anidacion de componentes, el @Input (un decorador) permite pasar datos del componente padre al componente hijo
 ```html
+--prop es la variable compartida
 <parent-component>
-    <child-component></child-component>
+    <child-component [curso]="elCurso"></child-component>
 </parent-component>
+```
+ Ahora la variable curso es capaz de ver la variable curso del componente padre
+```typescript
+@Input()
+curso: Curso;
 ```
