@@ -158,7 +158,6 @@ export class MiAppComponent {
 curso: Curso;
 ```
 
-
 ## Propiedad @Output y eventemitter
   En caso de una anidacion de componentes, el @Output (un decorador) permite pasar datos del componente hijo al componente padre
 ```html
@@ -182,5 +181,23 @@ parent-component
 ```typescript
 metodoEnPadre(curso: Curso){
     console.log('metodoEnPadre', curso);
+}
+```
+
+
+## @ViewChild
+ Al acceder a #filtro accedemos al elemento input
+```
+--Template reference variable
+<input #filtro type="texto"/>
+```
+
+```typescript
+@ViewChild('filtro', {static: false})
+filtro: ElementRef;
+
+ngAfterViewInit(){
+//se usa este metodo para esperar que el elemento este renderizado
+  this.fitro.nativeElement.value = 'Angular';
 }
 ```
