@@ -116,3 +116,14 @@ export class MiAppComponent {
 * Atributos HTML personalizados
 * Permiten extender el vocabulario HTML
 
+ Hay directivas personalizadas y algunas propias del core del framework
+
+```typescript
+@Component({
+ selector: 'mi-app',
+```
+```html
+<body>
+ <mi-app></mi-app>
+</body>
+```
