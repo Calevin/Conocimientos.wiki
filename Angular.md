@@ -109,3 +109,10 @@ export class MiAppComponent {
 <p>Fecha de nacimiento {{ fecha | date}}</p>
 <p>Fecha de nacimiento {{ fecha | date | lowercase}}</p>
 ```
+
+## Directivas
+ Son:
+* Elementos HTML personalizados
+* Atributos HTML personalizados
+* Permiten extender el vocabulario HTML
+
