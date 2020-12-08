@@ -63,3 +63,14 @@ export class MiAppComponent {
  Enlaza un Componente con el DOM
 * Componente -> PROPIEDADES -> DOM
 * Componente <- EVENTOS <- DOM
+
+## Interpolación 
+ Otro tipo de Data Binding unidireccional, se sincroniza el backend (clase) con el front (plantilla)
+```
+//Template Expression van entre doble llaves
+<div>Curso: {{ curso }}<div>
+<div>{{'Curso: '+ curso }}<div>
+<div>{{ 50+20*10 }}<div>
+<div>{{ 'Curso: ' +  getNombreCurso() }}<div>
+<div><img src="{{ imageURL }}></img><div>
+```
