@@ -74,3 +74,29 @@ export class MiAppComponent {
 <div>{{ 'Curso: ' +  getNombreCurso() }}<div>
 <div><img src="{{ imageURL }}></img><div>
 ```
+## Property binding
+ Propiedades de una clase
+```
+//Property binding van entre doble corchetes
+//imagenCursoURL seria una propiedad de la clase
+<img [src]="imagenCursoURL">
+
+//deshabilitado seria una propiedad de la clase
+<button [disabled]="deshabilitado">
+ Boton
+</button>
+
+```
+
+##  Event binding
+ Relacion entre plantilla->clase 
+
+[Lista de eventos disponibles](https://developer.mozilla.org/en-US/docs/Web/events)
+```
+//Los eventos van entre parentesis
+//(click) seria el evento objetivo
+//onSave() seria el metodo de clase
+
+<button (click)="onSave()">Save</button>
+
+```
