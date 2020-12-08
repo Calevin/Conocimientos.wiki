@@ -157,3 +157,30 @@ export class MiAppComponent {
 @Input()
 curso: Curso;
 ```
+
+
+## Propiedad @Output y eventemitter
+  En caso de una anidacion de componentes, el @Output (un decorador) permite pasar datos del componente hijo al componente padre
+```html
+--prop es la variable compartida
+<parent-component>
+    <child-component [curso]="elCurso"
+                     (eventoEnHijo)="metodoEnPadre($event)"></child-component>
+</parent-component>
+```
+child-component
+```typescript
+@Output()
+eventoEnHijo: EventEmitter<Curso> = new EventEmitter<Curso>(); //de @angular/core
+
+editarCurso(curso: Curso) {
+    //propagando el objeto curso hacia el componente padre
+    this.eventoEnHijo.emit(curso);
+}
+```
+parent-component
+```typescript
+metodoEnPadre(evento: any){
+    console.log('metodoEnPadre', evento);
+}
+```
