@@ -88,7 +88,7 @@ export class MiAppComponent {
 
 ```
 
-##  Event binding
+## Event binding
  Relacion entre plantilla->clase 
 
 [Lista de eventos disponibles](https://developer.mozilla.org/en-US/docs/Web/events)
@@ -99,4 +99,13 @@ export class MiAppComponent {
 
 <button (click)="onSave()">Save</button>
 
+```
+
+
+## Pipe
+ Los pipes son pipes LOL, como todo pipe pueden concatenarse
+
+```
+<p>Fecha de nacimiento {{ fecha | date}}</p>
+<p>Fecha de nacimiento {{ fecha | date | lowercase}}</p>
 ```
