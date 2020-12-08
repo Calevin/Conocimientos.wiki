@@ -201,3 +201,22 @@ ngAfterViewInit(){
   this.fitro.nativeElement.value = 'Angular';
 }
 ```
+
+## Módulos
+ Agrupan conjuntos de características, permite
+* Configurar el inyector y el compilador para organizar contenido relacionado
+* Es una clase TypeScript marcada como @NgModule
+* Consolidan componentes, directivas y pipes en bloques
+* Se suelen enfocar en features, un dominio o una colección común (o utilitarios) 
+
+
+
+
+
+
+
+
+
+
+
+
