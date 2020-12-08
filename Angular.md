@@ -180,7 +180,7 @@ editarCurso(curso: Curso) {
 ```
 parent-component
 ```typescript
-metodoEnPadre(evento: any){
-    console.log('metodoEnPadre', evento);
+metodoEnPadre(curso: Curso){
+    console.log('metodoEnPadre', curso);
 }
 ```
