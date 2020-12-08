@@ -249,7 +249,42 @@ export class CursosService {
 [Style Guide](https://angular.io/guide/styleguide)
 
 
+## Asincronia
+ JavaScript corre en un solo hilo. Otros eventos se manejan usando asynchronous non-blockin I/O model
+* Codigo JS se ejecuta de manera secuencial
+* Operaciones I/O no son secuenciales
 
+## Promesas
+ No son mas que objetos que representan la abstraccion del resultado de una operacion asincrona(futura). 
+
+ Dicho resultado puede estar disponible ahora o en un futuro
+* Puede contener un resultado valido
+* Puede contener un error
+
+```javascript
+let primeraPromesa 
+  = new Promise((resolve, reject) => {
+    resolve('Exito');
+});
+
+//Resolver promesa
+primeraPromesa.then((mensaje) => {
+  console.log('Resultado', mensaje);
+});
+
+//Manejo de error
+let segundaPromesa 
+  = new Promise((resolve, reject) => {
+    reject('HUBO UN ERROR');
+});
+
+//Capturar error
+segundaPromesa .then((mensaje) => {
+  console.log('Resultado', mensaje);
+}).catch((mensaje) => {
+  console.log('ERROR', mensaje);
+});
+```
 
 
 
