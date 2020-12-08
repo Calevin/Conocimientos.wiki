@@ -58,3 +58,8 @@ export class MiAppComponent {
   title = 'primera app angular';
 }
 ```
+
+## Data Binding
+ Enlaza un Componente con el DOM
+* Componente -> PROPIEDADES -> DOM
+* Componente <- EVENTOS <- DOM
