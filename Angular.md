@@ -208,10 +208,32 @@ ngAfterViewInit(){
 * Es una clase TypeScript marcada como @NgModule
 * Consolidan componentes, directivas y pipes en bloques
 * Se suelen enfocar en features, un dominio o una colección común (o utilitarios) 
+* Se pueden agregar servicios
+* Se pueden cargar al inicio o usando estrategias como lazy loading (carga asíncrono con el router)
 
+```typescript
+@NgModule({ //Decorador parte del framework
+//Se declaran componentes, directivas y pipes que forman parte del modulo
+  declarations: [
+    AppComponent,
+    CoursesListComponent,
+    CoursesActionComponent
+ ],
+//Se declaran dependencias que necesite el modulo
+ imports: [
+    BrowserModule,
+    FormsModule
+ ],
+//Se declaran los servicios que el modulo vaya a necesitar 
+ providers: [CoursesService],
+ bootstrap: [AppComponent]
+})
+export class AppModule {}
+```
 
-
-
+## Servicios
+ Es una clase con un propósito bien definido, debe ser especifico y hacerlo bien.
+[Architecture Services](https://angular.io/guide/architecture-services)
 
 
 
