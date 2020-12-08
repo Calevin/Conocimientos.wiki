@@ -245,6 +245,8 @@ ng generate service cursos
 export class CursosService {
 ```
 
+## Buenas practicas en Angular
+[Style Guide](https://angular.io/guide/styleguide)
 
 
 
