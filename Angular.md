@@ -127,3 +127,19 @@ export class MiAppComponent {
  <mi-app></mi-app>
 </body>
 ```
+### Directivas Estructurales
+ Manipulan la estructura del DOM
+* Agregan elementos
+* Eliminan elementos
+* Actaulizan elementos
+
+ Ejemplos:
+```
+--*ngIf condicional
+<div *ngIf="curso && curso.length > 0" class="name"> {{ curso.name }} </div>
+
+--*ngFor iteracion, define un elemento para cada iteracion de la lista
+<ul>
+<li *ngFor="let elemento of elementos">{{elemento.nombre}}</li>
+</ul>
+```
