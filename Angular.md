@@ -234,7 +234,16 @@ export class AppModule {}
 ## Servicios
  Es una clase con un propósito bien definido, debe ser especifico y hacerlo bien.
 [Architecture Services](https://angular.io/guide/architecture-services)
-
+```
+ng generate service cursos
+```
+ Esto crearia cursos.service.ts
+```
+@Injectable({
+    providedIn: 'root'
+})
+export class CursosService {
+```
 
 
 
