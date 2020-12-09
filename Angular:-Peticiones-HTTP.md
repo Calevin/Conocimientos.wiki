@@ -15,7 +15,22 @@ import { HttpClientModule } from "@angular/common/http";
 })
 export class DatoService {
   getDatos(): Observable<Dato>{
-    return this.http.get<Dato>('/api/endpoint');
+    return this.http.get<Dato>('/api/endpoint')
+        .pipe(
+          catchError(this.manejarError)
+        );
+  }
+
+  private manejarError(error: HttpErrorResponse){
+    if(error.error instanceof ErrorEvent){
+      //Error del lado del cliente
+      console.error('Error: ', error.error.menssage);
+    } else {
+      //Error en el servidor
+      console.error(`Backend error ${error.status} ${error.error}`);
+    }
+    
+    return throwError('Error inesperado');
   }
 }
 ```
