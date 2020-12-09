@@ -1,11 +1,12 @@
 # Angular: Formularios
 
 ## Tipos
-* Template-driven forms:
-* Reactive forms: 
+* Template-driven forms: Angular infiere el "Objeto Formulario" desde el DOM
+* Reactive forms: El "Objeto Formulario" se crea programáticamente y se sincroniza con el DOM
 
 ## Template-driven forms
  Características
+* Angular infiere el "Objeto Formulario" desde el DOM
 * Formularios simples
 * Lógica de formulario básico
 * Fáciles de agregar
@@ -61,6 +62,26 @@ export class MiComponente {
 ```
 ```typescript
 export class MiComponente {
+    miModelo: unaClase {
+        unAtributo: string
+    } 
+}
+```
+
+## Reactive forms
+* El "Objeto Formulario" se crea con typescript y se sincroniza con el DOM
+* Proveen un enfoque basado en modelos de datos para el manejo de entradas de usuario
+
+```typescript
+import { ReactiveFormsModule } from '@angular/forms';
+
+@NgModule({
+  imports: [
+    //otros imports
+    ReactiveFormsModule
+  ],
+})
+export class MiComponenteReactivo {
     miModelo: unaClase {
         unAtributo: string
     } 
