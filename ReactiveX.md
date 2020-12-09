@@ -20,3 +20,19 @@ datos.subscribe({
   complete() { console.log('Completado'); }
 });
 ```
+
+
+```javascript
+import { of } from 'rxjs';
+import { map } from 'rxjs/operators';
+
+const numeros = of(1, 2, 3);
+
+const cuadrados = numeros.pipe(
+  map(( val: number) => val * val)
+);
+
+cuadrados.subscribe(x => console.log(x));
+
+
+```
