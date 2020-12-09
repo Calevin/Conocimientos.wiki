@@ -14,4 +14,17 @@ npm install webpack webpack-cli ts-loader
 npm install typescript
 //crear archivo webpack.config.js
 
+//finalmente
+npm start
+//esto generaria en /dist/build un archivo bundle.js
+```
+comprobrar a mano
+```html
+<html>
+  <head>
+    <script type="test/javascript" src="dist/build/bundle.js"></script>
+  <head>
+  <body>
+  </body>
+</html>
 ```
