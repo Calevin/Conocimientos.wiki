@@ -18,6 +18,10 @@ Se hace mediante el archivo: [tsconfig.json](https://www.staging-typescript.org/
 ```
 ## Comandos
 ```
+//instalar el compilador
+npm install -g typescript
+```
+```
 // crear un tsconfig.json
 tsc --init
 ```
@@ -108,6 +112,13 @@ let estudiante2 = `{"nombre": "Seba", "curso": "Java"}`
 type Estudiante =  {nombre: string, curso: string};
 
 let objetoEstudiante: Estudiante = <Estudiante>JSON.parse(estudiante2);
+```
+## TypeScript Class Expression
+ TS soporte definir los atributos de una clase con sus getters y setters en una linea
+```typescript
+export class Producto {
+    constructor(public nombre:string, public precio:number);
+}
 ```
 
 ## Interfaces
