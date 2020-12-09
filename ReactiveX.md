@@ -10,5 +10,13 @@
 * Combinar múltiples flujos de datos
 
 ```javascript
+import { from } from 'rxjs';
 
+const datos = from(fetch('/api/endpoint'));
+
+datos.subscribe({
+  next(respuesta) => { console.log(respuesta); },
+  error(err) { console.log('Error: ' + err ); },
+  complete() { console.log('Completado'); }
+});
 ```
