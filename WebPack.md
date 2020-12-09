@@ -10,6 +10,8 @@
 npm init --yes
 //instalar webpack (se agregan como dependencias al package.json)
 npm install webpack webpack-cli ts-loader
+//se requiere el ts.config.json y typescript
+npm install typescript
 //crear archivo webpack.config.js
 
 ```
