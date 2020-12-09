@@ -72,6 +72,7 @@ export class MiComponente {
 * El "Objeto Formulario" se crea con typescript y se sincroniza con el DOM
 * Proveen un enfoque basado en modelos de datos para el manejo de entradas de usuario
 
+1) Importarlo
 ```typescript
 import { ReactiveFormsModule } from '@angular/forms';
 
@@ -81,9 +82,25 @@ import { ReactiveFormsModule } from '@angular/forms';
     ReactiveFormsModule
   ],
 })
+export class MiAppModule {
+```
+2) Usarlo en un Componente
+```typescript
+import { Component } from '@angular/core';
+import { FormControl } from '@angular/forms';
+
+@Component({
+  //...
+})
 export class MiComponenteReactivo {
-    miModelo: unaClase {
-        unAtributo: string
-    } 
+    //FormControl: bloque basico que forma parte de un formulario
+    nombre = new FormControl('');
 }
+```
+3) Template
+```html
+<label>
+    Nombre:
+    <input type="text" [formControl]="name">
+</label>
 ```
