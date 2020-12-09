@@ -260,29 +260,26 @@ export class CursosService {
  Dicho resultado puede estar disponible ahora o en un futuro
 * Puede contener un resultado valido
 * Puede contener un error
+* Pueden concatenarse
 
 ```javascript
-let primeraPromesa 
-  = new Promise((resolve, reject) => {
-    resolve('Exito');
+const promesa = new Promise((resolve, reject) => {
+  resolve('1) Exito');
+  reject('1) Hubo un error');
 });
 
-//Resolver promesa
-primeraPromesa.then((mensaje) => {
-  console.log('Resultado', mensaje);
+const promesaDos = new Promise((resolve, reject) => {
+  resolve('2) Exito');
+  reject('2) Hubo un error');
 });
 
-//Manejo de error
-let segundaPromesa 
-  = new Promise((resolve, reject) => {
-    reject('HUBO UN ERROR');
-});
-
-//Capturar error
-segundaPromesa .then((mensaje) => {
-  console.log('Resultado', mensaje);
-}).catch((mensaje) => {
-  console.log('ERROR', mensaje);
+promesa.then((mensaje)=>{
+  console.log('A Then ', mensaje);
+  return promesaDos;
+}).then((mensajeDos)=>{
+  console.log('B Then ', mensajeDos);
+}).catch((error)=> {
+  console.log('A Catch ', error);
 });
 ```
 
