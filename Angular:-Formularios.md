@@ -1,8 +1,10 @@
 # Angular: Formularios
  Angular permite verificar el estado de un formulario
-* El formulario ha sido visitado?
-* El formulario ha sido modificado? 
-* El formulario es válido? 
+| Estado del formulario | Verdad      | False     |
+|-----------------------|:-----------:|:---------:|
+| Ha sido visitado?     | touched     | untouched |
+| Ha sido modificado?   | dirty       | pristine  |
+| Es válido?            | valid       | invalid   |
 
 ## Tipos
 * Template-driven forms:
