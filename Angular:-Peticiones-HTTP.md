@@ -45,8 +45,9 @@ mostrarDatos() {
       // catch and remplace
       catchError(error => {
         this.mensajeError = error;
-        //reemplazo el flujo por un array vacio
-        return of([]);
+        // se puede reemplazar el flujo por un array vacio: return of([]);
+        // Mejor se puede retornar un observable vacio propio de rxjs
+        return EMPTY;
       })
     ).subscribe(
       (respuesta: Dato) => this.datos = respuesta
