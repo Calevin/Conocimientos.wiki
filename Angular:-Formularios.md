@@ -21,6 +21,7 @@
 ```html
 <div class="card-body">
     <form #miFormulario="ngForm">
+        <input type="text" [(ngModel)]="variableNombre" #name="ngModel" required></input>
     </form>
     <div>
         <pre>
