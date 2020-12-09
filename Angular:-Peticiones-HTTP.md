@@ -13,12 +13,22 @@ import { HttpClientModule } from "@angular/common/http";
   bootstrap: [AppComponent]
 
 })
-export class AppModule {
+export class DatoService {
   getDatos(): Observable<Dato>{
     return this.http.get<Dato>('/api/endpoint');
   }
 }
 ```
+ Componente:
+```typescript
+mostrarDatos() {
+  this.datoService.getDatos()
+    .subscribe(
+      (respuesta: Dato) => this.datos = respuesta
+    );
+}
+```
+
 
 ### Links
 https://angular.io/api/common/http/HttpClient
