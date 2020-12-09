@@ -9,6 +9,8 @@
 * Formularios simples
 * Lógica de formulario básico
 * Fáciles de agregar
+* Agregan los mismos atributos de validación que un form HTML nativo
+* Angular usa directivas para hacer coincidir estos atributos con funciones de validación del propio framework
 
 ## Estado del formulario
  Angular permite verificar el estado de un formulario
