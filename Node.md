@@ -41,20 +41,26 @@ npm install @types/express
 ts-node .\servidor.ts
 ```
 ```typescript
+export class Factura {
+    constructor(private _numero:number, public _concepto:string, public _importe:number){
+    }
+}
+```
+```typescript
+//const express = require('express')
 import * as express from "express";
-
+import { Factura } from "./factura"
 const app:express.Application = express()
 const port = 3000
 
-var listaFacturas=[];
+var listaFacturas:Factura[]=[];
 
-listaFacturas.push({"numero":"1","concepto":"producto1","importe":100});
-listaFacturas.push({"numero":"2","concepto":"producto2","importe":200});
-listaFacturas.push({"numero":"3","concepto":"producto3","importe":300});
-listaFacturas.push({"numero":"4","concepto":"producto4","importe":400});
+listaFacturas.push(new Factura(1, "producto1", 100));
+listaFacturas.push(new Factura(2, "producto2", 200));
+listaFacturas.push(new Factura(3, "producto3", 300));
+listaFacturas.push(new Factura(4, "producto4", 400));
 
 app.get('/facturas', function (req:express.Request, res:express.Response) {
-    //console.log(req);
     res.send(listaFacturas);
   });
 
