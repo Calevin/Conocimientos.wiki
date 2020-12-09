@@ -30,3 +30,20 @@
     </div>
 </div>
 ```
+```typescript
+export class MiComponente {
+    //Captura del formulario (ngForm) 
+    //Via la variable de plantilla
+    @ViewChild('form') form: FormControl; 
+
+    onSubmit() {
+        if(this.form.valid){
+            //LOGICA, ENVIAR A UN SERVICIO, ETC
+            //reicinia el form
+            this.form.reset();
+        }
+    }
+}
+```
+### [FormControl](https://angular.io/api/forms/FormControl)
+ Es un objeto que permite saber el valor y el estado de un control de formulario. Implementa la mayor parte de la funcionalidad basica para acceder al valor, estado de validación, interacciones de usuario y eventos.
