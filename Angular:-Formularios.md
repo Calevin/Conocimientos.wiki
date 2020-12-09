@@ -49,3 +49,20 @@ export class MiComponente {
 ```
 ### [FormControl](https://angular.io/api/forms/FormControl)
  Es un objeto que permite saber el valor y el estado de un control de formulario. Implementa la mayor parte de la funcionalidad basica para acceder al valor, estado de validación, interacciones de usuario y eventos.
+
+### ngModel y el two-way data binding
+ Nos aseguramos que cada vez que el usuario modifique la plantilla estos se envíen a la clase
+```html
+<div class="card-body">
+    <form #miFormulario="ngForm">
+        <input type="text" [(ngModel)]="miModelo.unAtributo" #name="ngModel"></input>
+    </form>
+</div>
+```
+```typescript
+export class MiComponente {
+    miModelo: unaClase {
+        unAtributo: string
+    } 
+}
+```
