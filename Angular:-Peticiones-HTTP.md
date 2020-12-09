@@ -29,7 +29,7 @@ export class DatoService {
       //Error en el servidor
       console.error(`Backend error ${error.status} ${error.error}`);
     }
-    
+    //Retorna un Error como observable
     return throwError('Error inesperado');
   }
 }
