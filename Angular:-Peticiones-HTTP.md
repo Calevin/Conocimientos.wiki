@@ -38,7 +38,17 @@ export class DatoService {
 ```typescript
 mostrarDatos() {
   this.datoService.getDatos()
-    .subscribe(
+    .pipe(
+      // Para debuggear
+      tap(cursos => console.log('algo util') ),
+      // catchError from rxjs/operators
+      // catch and remplace
+      catchError(error => {
+        this.mensajeError = error;
+        //reemplazo el flujo por un array vacio
+        return of([]);
+      })
+    ).subscribe(
       (respuesta: Dato) => this.datos = respuesta
     );
 }
