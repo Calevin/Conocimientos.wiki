@@ -21,30 +21,44 @@
 * style.*: Estilos (CSS o SASS, etc)
 * test.ts: Test
 
-## Angular CLI
+## Arranque básico
+1) el main.ts ejecuta el app.module
+```typescript
+platformBrowserDynamic()
+  .bootstrapModule(AppModule) //REFERENCIA AL AppModule
+  .catch(err => console.error(err));
 ```
-//Genera una carpeta de distribucion
-ng build 
-//Optimizado para prod:
-ng build --prod
-```
-### Generate
-```
-ng generate <ALGO> [OPCIONES]
-ng generate class miclase
-ng generate interface miinterface
-ng generate enum mienum
-ng generate component micomponente
-ng generate module mimodulo
-//https://angular.io/cli/generate
+2) el app.module tiene el app.component
+```typescript
+  ...
+  bootstrap: [AppComponent] //REFERENCIA AL AppComponent
+})
+export class AppModule { }
 ```
 
+3) el app.component.ts tiene asociado como vista al app.component.html, al css, etc
+```
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.css']
+})
+export class AppComponent {
+```
+
+
 ## Que es un componente
+
+```
+ng generate micomponent
+```
+
  Es una combinación de elementos
 * Plantillas/Template (codigo html con Binding y Directivas)
 * Estilos (CSS, SASS, etc)
 * Clases Typescript (metodos, atributos, etc)
 * Metadatos (Decoradores, funciones, propiedades para el framework)
+* Archivos de testing (specs)
 
 ```typescript
 import { Component } from '@angular/core';
