@@ -3,6 +3,9 @@
 
  Para empaquetar todo en único archivo JS, resolviendo orden de dependencias entre otra cosas...
 
+## Cargar app en desarollo
+ Se levanta un webpack dev server y levanta el bundle (la app compilada) ahi
+
 ## TypeScript
  WebPack requiere la extensión tsloader para poder generar el bundle JS
 ```
@@ -28,3 +31,6 @@ comprobrar a mano
   </body>
 </html>
 ```
+
+### Links
+https://platzi.com/clases/webpack/
