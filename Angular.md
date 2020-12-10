@@ -50,7 +50,7 @@ export class AppComponent {
 ## Que es un componente
 
 ```
-ng generate micomponent
+ng generate component primercomponente
 ```
 
  Es una combinación de elementos
