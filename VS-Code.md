@@ -1,5 +1,11 @@
 ## Shortcuts
 
+**Abrir archivo por nombre: CTRL+P
+
+**Find in files:** ctrl+sift+F
+
+---
+
 **Move line up/down:** Alt + ↑ / ↓
 
 **Comentar multiples lineas:** Ctrl+}
