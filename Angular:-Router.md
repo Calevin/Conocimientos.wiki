@@ -1,6 +1,12 @@
 # Angular: Router
  Es la herramienta de Angular que nos permite cambiar de vistas (activas) mediante rutas
 
+## Urls por Defecto
+```typescript
+const routes: Routes = [
+  { path:"", redirectTo:"/lista", pathMatch:"full},
+```typescript
+
 ## Agregar la ruta
 Agregar la ruta y su componente en AppRoutingModule
 ```typescript
