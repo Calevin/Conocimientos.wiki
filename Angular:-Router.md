@@ -12,3 +12,7 @@ app.component.html debe tener:
 ```
 <router-outlet></router-outlet>
 ```
+Ejemplo via boton
+```
+<a [routerLink]="['/lista']">Lista</a>
+```
