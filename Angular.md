@@ -127,6 +127,24 @@ export class MiAppComponent {
 <p>Importe {{ importe | number : '1.2-2'}}</p>
 ```
 
+### Pipes Custom
+ Es una clase anotada con un @Pipe que implementa una interface PipeTransform
+```
+ng generate pipe iva
+```
+
+```typescript
+@Pipe({
+  name: 'iva'
+})
+export class IvaPipe implements PipeTransform {
+
+  transform(value: number): number {
+    return value*.21;
+  }
+}
+```
+
 ## Directivas
  Son:
 * Elementos HTML personalizados
