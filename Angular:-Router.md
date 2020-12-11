@@ -4,13 +4,14 @@
 ## Urls por Defecto
 ```typescript
 const routes: Routes = [
-  { path:"", redirectTo:"/lista", pathMatch:"full},
-```typescript
+  { path:"", redirectTo:"/lista", pathMatch:"full"},
+```
 
 ## Agregar la ruta
 Agregar la ruta y su componente en AppRoutingModule
 ```typescript
 const routes: Routes = [
+  { path:"", redirectTo:"/lista", pathMatch:"full"},
   { path:"lista", component:ListaProductosComponent},
   { path:"formularioEdicion/:categoria", component:FormularioProductosEdicionComponent }
 ];
