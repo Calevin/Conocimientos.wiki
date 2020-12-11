@@ -39,6 +39,7 @@ app.post('/login',(req, res) => {
 3) agregar uso de jwt en express
 ```javascript
 const expressJwt = require("express-jwt")
+//algorithms: ['RS256'] evita error "algorithms should be set"
 //Proteger todas las url con 'superclave' excepto el login
-app.use(expressJwt({secret:'superclave'}).unless({path:['/login']}));
+app.use(expressJwt({secret:'superclave', algorithms: ['RS256']}).unless({path:['/login']}));
 ```
