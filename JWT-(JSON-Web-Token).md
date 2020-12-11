@@ -17,5 +17,22 @@
 3) Petición: -> /productos (con Token Autenticación adjunto)
 4) Token se valida contra el **Filtro jwt** para ver si es valido o no, si es valido da acceso
 
-
+## Node y JWT
+1)  Instalar dependencias
+ ```
+npm install --save jsonwebtoken express-jwt
+ ```
+ ```javascript
+const jwt =  require("jsonwebtoken")
+//...
+app.post('/login',(req, res) => {
+  const usuario=req.body;
+  if(usuario.nombre=='admin' && usuario.clave=='pass'){
+    var token = jwt.sign({id:usuario.nombre},'superclave',{expiresIn:'2h'});
+    res.send(token);
+  } else {
+    res.sendStatus(401);
+  }
+})
+ ```
 
