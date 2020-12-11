@@ -3,7 +3,7 @@
 
 ## Agregar la ruta
 Agregar la ruta y su componente en AppRoutingModule
-```
+```typescript
 const routes: Routes = [
   { path:"lista", component:ListaProductosComponent}
 ];
@@ -17,7 +17,7 @@ app.component.html debe tener:
 <a [routerLink]="['/lista']">Lista</a>
 ```
 ## Ejemplo en backend
-```
+```typescript
 //Importar la clase necesaria
 import { Router } from '@angular/router';
 //inyectar el router
@@ -25,4 +25,16 @@ constructor(public servicio:ProductosRESTService, public router:Router) {
 //Usar el router
 this.router.navigate(['/lista']);
 /...
+```
+
+## Uso de parametros
+```typescript
+constructor(public servicio:ProductosRESTService, public route:ActivatedRoute) { }
+
+// uso obteniendo el valor de un parametro "id"
+  ngOnInit(): void {
+    this.route.paramMap.subscribe((parametros)=>{ 
+      const idParam:any=parametros.get("id");
+
+      console.log(idParam);
 ```
