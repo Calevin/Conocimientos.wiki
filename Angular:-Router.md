@@ -4,7 +4,14 @@
 ## Urls por Defecto
 ```typescript
 const routes: Routes = [
+  //HOME
   { path:"", redirectTo:"/lista", pathMatch:"full"},
+
+  { path:"error", component:ErrorRutaComponent},
+
+  //OTRAS RUTAS DESPUES AGREGAR EL MANEJO DE OTRAS RUTAS
+
+  { path:"**", redirectTo:"/error", pathMatch:"full"}
 ```
 
 ## Agregar la ruta
