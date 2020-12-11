@@ -44,3 +44,7 @@ const expressJwt = require("express-jwt")
 //Proteger todas las url con 'superclave' excepto el login
 app.use(expressJwt({ secret: 'superclave', algorithms: ['HS256'] }).unless({path:['/login']}));
 ```
+### Typescript
+```
+npm install @auth0/angular-jwt --save
+```
