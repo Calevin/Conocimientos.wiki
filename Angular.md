@@ -308,4 +308,6 @@ promesa.then((mensaje)=>{
 ### Links
 https://platzi.com/desarrollo-angular/
 
+https://ed.team/especialidades/angular
+
 [Curso de Angular (arquitecturajava)](https://cursos.arquitecturajava.com/courses/enrolled/632582)
