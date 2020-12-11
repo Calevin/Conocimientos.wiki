@@ -12,7 +12,17 @@ app.component.html debe tener:
 ```
 <router-outlet></router-outlet>
 ```
-Ejemplo via boton
+## Ejemplo via boton
 ```
 <a [routerLink]="['/lista']">Lista</a>
+```
+## Ejemplo en backend
+```
+//Importar la clase necesaria
+import { Router } from '@angular/router';
+//inyectar el router
+constructor(public servicio:ProductosRESTService, public router:Router) { 
+//Usar el router
+this.router.navigate(['/lista']);
+/...
 ```
