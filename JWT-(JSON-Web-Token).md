@@ -22,7 +22,8 @@
  ```
 npm install --save jsonwebtoken express-jwt
  ```
- ```javascript
+2) Crear request para login
+```javascript
 const jwt =  require("jsonwebtoken")
 //...
 app.post('/login',(req, res) => {
@@ -35,4 +36,9 @@ app.post('/login',(req, res) => {
   }
 })
  ```
-
+3) agregar uso de jwt en express
+```javascript
+const expressJwt = require("express-jwt")
+//Proteger todas las url con 'superclave' excepto el login
+app.use(expressJwt({secret:'superclave'}).unless({path:['/login']}));
+```
