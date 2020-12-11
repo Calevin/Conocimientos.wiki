@@ -117,11 +117,14 @@ export class MiAppComponent {
 
 
 ## Pipe
- Los pipes son pipes LOL, como todo pipe pueden concatenarse
+ Los pipes son pipes, como todo pipe pueden concatenarse
 
 ```
-<p>Fecha de nacimiento {{ fecha | date}}</p>
-<p>Fecha de nacimiento {{ fecha | date | lowercase}}</p>
+<p>Nombre Mayusculas {{ nombre | uppercase }}</p>
+<p>Nombre Mayusculas Cortado {{ nombre | uppercase | slice:1:4 }}</p>
+<p>Fecha de nacimiento {{ fecha | date }}</p>
+<p>Fecha de nacimiento Minusculas {{ fecha | date | lowercase}}</p>
+<p>Importe {{ importe | number : '1.2-2'}}</p>
 ```
 
 ## Directivas
