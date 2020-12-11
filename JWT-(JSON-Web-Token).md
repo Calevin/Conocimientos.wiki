@@ -8,10 +8,14 @@
 ## HMAC
  JWT usa Hashed Message Authentication Code, requiere una clave para obtener el mismo hash
 
-## Creación
+## Creación y uso
 1) Petición: -> /login (con user/pass) 
 2) Respuesta: <- (Token Autenticación)
 
 **Siguientes peticiones usan el (Token Autenticación) para autenticarse**
 
-3) Petición: -> /productos (con Token Autenticación)
+3) Petición: -> /productos (con Token Autenticación adjunto)
+4) Token se valida contra el **Filtro jwt** para ver si es valido o no, si es valido da acceso
+
+
+
