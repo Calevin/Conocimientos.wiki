@@ -258,6 +258,8 @@ ng generate service cursos
 })
 export class CursosService {
 ```
+ La propiedad providedIn: root esta indicando que el modulo se inyecte a nivel raíz, o sea esta disponible para todos los modulos de la app.
+ Va a ser una sola instancia (singleton).
 
 ## Buenas practicas en Angular
 [Style Guide](https://angular.io/guide/styleguide)
