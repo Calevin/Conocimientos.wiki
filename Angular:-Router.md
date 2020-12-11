@@ -24,7 +24,8 @@ import { Router } from '@angular/router';
 constructor(public servicio:ProductosRESTService, public router:Router) { 
 //Usar el router
 this.router.navigate(['/lista']);
-/...
+// se pueden pasar parametro
+this.router.navigate(['/formularioEdicion', producto.categoria]);
 ```
 
 ## Uso de parametros
