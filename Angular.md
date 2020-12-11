@@ -157,6 +157,11 @@ export class MiAppComponent {
 <li *ngFor="let elemento of elementos">{{elemento.nombre}}</li>
 </ul>
 ```
+#### ng.container
+ No ocupa espacio en el DOM, permite tomar decisiones
+```
+<ng-container *ngIf="condicion"/>
+```
 
 ## Propiedad @input
  En caso de una anidacion de componentes, el @Input (un decorador) permite pasar datos del componente padre al componente hijo
