@@ -5,7 +5,8 @@
 Agregar la ruta y su componente en AppRoutingModule
 ```typescript
 const routes: Routes = [
-  { path:"lista", component:ListaProductosComponent}
+  { path:"lista", component:ListaProductosComponent},
+  { path:"formularioEdicion/:categoria", component:FormularioProductosEdicionComponent }
 ];
 ```
 app.component.html debe tener:
