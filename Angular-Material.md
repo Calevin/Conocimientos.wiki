@@ -1,5 +1,21 @@
 # Angular Material
 ## Instalacion
 ```
-npm install --save @angular/material @angular/cdk @angular/animations
+npm install --save @angular/material @angular/cdk
+```
+Animaciones
+```
+npm install --save  @angular/animations
+```
+ Gestos
+```
+npm install --save hammerjs
+```
+
+ En app-module.ts
+```
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+//... se agrega de manera global
+  imports: [
+    BrowserAnimationsModule
 ```
