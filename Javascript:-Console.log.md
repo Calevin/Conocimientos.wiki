@@ -77,3 +77,20 @@ values(persona1)
 ```
 copy(persona1)
 ```
+
+### Monitor
+ teniendo:
+```javascript
+function imprimirMensaje(msj){
+    console.log('la impresion', msj);
+}
+```
+ En la consola puedo hacer
+```
+monitor(imprimirMensaje)
+```
+ y cuando sea llamada mostrara
+```
+function imprimirMensaje called with arguments: en pulsar 1
+```
+
