@@ -93,4 +93,11 @@ monitor(imprimirMensaje)
 ```
 function imprimirMensaje called with arguments: en pulsar 1
 ```
-
+ Se puede hacer lo mismo usando el shortcut de dolar cero y poniendo el evento a monitorear
+```
+monitorEvents($0, 'click')
+```
+ El resultado seria
+```
+click MouseEvent {isTrusted: true, screenX: //RESTO DE INFO...
+```
