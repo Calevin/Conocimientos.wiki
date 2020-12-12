@@ -50,3 +50,13 @@ funcionEficiente();
 console.timeEnd();
 
 ```
+
+### Shortcuts
+ La consola del navegador tambien permite el ingreso de datos
+
+Dolar cero: permite acceder al ultimo nodo seleccionado con el inspector
+```
+$0
+console.log($0)
+console.dir($0)
+```
