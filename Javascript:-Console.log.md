@@ -38,3 +38,15 @@ console.groupCollapsed("segundo grupo");
 console.log("esto va a estar agrupado y colapsado");
 console.groupEnd();
 ```
+
+### Usando timers
+```javascript
+console.time();
+funcionIneficiente();
+console.timeEnd();
+
+console.time();
+funcionEficiente();
+console.timeEnd();
+
+```
