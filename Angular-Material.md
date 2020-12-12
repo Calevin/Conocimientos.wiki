@@ -72,3 +72,10 @@ ng generate @angular/material:table tabla
 ```
 ng generate module material
 ```
+ mover modulos al nuevo modulo: material.module.ts
+```typescript
+import { MatButtonModule } from '@angular/material/button';
+//...
+  imports: [
+    MatButtonModule
+```
