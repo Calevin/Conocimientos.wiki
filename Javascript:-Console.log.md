@@ -60,3 +60,4 @@ $0
 console.log($0)
 console.dir($0)
 ```
+Dolar uno y sucesivos: se selecciona el nodo siguiente (hacia arriba)
