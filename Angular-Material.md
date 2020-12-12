@@ -59,6 +59,11 @@ ng add @angular/material
 --elegir animationes
 ```
 ### Generar componente
+ Un dashboard
 ```
 ng generate @angular/material:dashboard tablero
+```
+ Una tabla
+```
+ng generate @angular/material:table tabla
 ```
