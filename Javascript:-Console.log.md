@@ -1,0 +1,29 @@
+# Javascript: Console.log
+### Imprimiendo objetos
+```javascript
+// usar %o tambien se puede usar %O
+var personaConsola= { nombre: "sebastian", edad: 33};
+console.log("ver persona: %o", personaConsola);
+```
+### Imprimiendo usando estilos
+```javascript
+// usar %c
+console.log(" %c Usando Estilos", "font-size:20px;color:red");
+```
+### Imprimiendo tablas
+```javascript
+//IMPRIMIENDO USANDO ESTILOS
+let persona1={nombre:"PersonaA ", apellido:"Apellido1", "edad": 10};
+let persona2={nombre:"PersonaB ", apellido:"Apellido2", "edad": 11};
+let persona3={nombre:"PersonaC ", apellido:"Apellido3", "edad": 12};
+let persona4={nombre:"PersonaD ", apellido:"Apellido4", "edad": 13};
+
+let listaPersona=[persona1, persona2, persona3, persona4];
+//mostrar todo
+console.table(listaPersona);
+//Elegir atributos
+console.table(listaPersona,["nombre", "edad"]);
+//Util para comparar objetos
+console.table([persona1, persona4]);
+
+```
