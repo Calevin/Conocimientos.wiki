@@ -27,3 +27,14 @@ console.table(listaPersona,["nombre", "edad"]);
 console.table([persona1, persona4]);
 
 ```
+
+### Usar agrupamiento
+```javascript
+console.group("primer grupo");
+console.log("esto va a estar agrupado");
+console.groupEnd();
+
+console.groupCollapsed("segundo grupo");
+console.log("esto va a estar agrupado y colapsado");
+console.groupEnd();
+```
