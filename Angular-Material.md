@@ -1,1 +1,5 @@
 # Angular Material
+## Instalacion
+```
+npm install --save @angular/material @angular/cdk @angular/animations
+```
