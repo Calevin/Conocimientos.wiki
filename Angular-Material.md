@@ -10,6 +10,9 @@ npm install --save  @angular/animations
  Soporte de gestos tactiles
 ```
 npm install --save hammerjs
+
+//requiere ser importando en el main.ts
+// import 'hammerjs';
 ```
 
  En app-module.ts
