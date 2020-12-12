@@ -1,5 +1,14 @@
 ## Angular CLI
-crear proyecto
+### Dry Run
+```
+//muestro resultado de comando
+--dry-run
+```
+### No genera archivo spec
+```
+--skip-tests
+```
+### Crear proyecto
 ```
 ng new hello-world-app
 //moverse al proyecto
