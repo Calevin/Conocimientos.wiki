@@ -63,8 +63,13 @@ console.dir($0)
 Dolar uno y sucesivos: se selecciona el nodo siguiente (hacia arriba)
 
 El input de la consola tambien permite el uso de keys y values
+```html
+<script type="text/javascript">
+    let persona1={nombre:"PersonaA ", apellido:"Apellido1", "edad": 10};
+</script>
 ```
-let persona1={nombre:"PersonaA ", apellido:"Apellido1", "edad": 10};
+ En la consola ingresar
+```
 keys(persona1);
 values(persona1);
 ```
