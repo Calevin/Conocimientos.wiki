@@ -70,6 +70,10 @@ El input de la consola tambien permite el uso de keys y values
 ```
  En la consola ingresar
 ```
-keys(persona1);
-values(persona1);
+keys(persona1)
+values(persona1)
+```
+ Uso de copy permite copiar al portapapeles
+```
+copy(persona1)
 ```
