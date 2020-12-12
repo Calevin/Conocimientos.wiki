@@ -7,7 +7,7 @@ Animaciones
 ```
 npm install --save  @angular/animations
 ```
- Gestos
+ Soporte de gestos tactiles
 ```
 npm install --save hammerjs
 ```
