@@ -61,3 +61,10 @@ console.log($0)
 console.dir($0)
 ```
 Dolar uno y sucesivos: se selecciona el nodo siguiente (hacia arriba)
+
+El input de la consola tambien permite el uso de keys y values
+```
+let persona1={nombre:"PersonaA ", apellido:"Apellido1", "edad": 10};
+keys(persona1);
+values(persona1);
+```
