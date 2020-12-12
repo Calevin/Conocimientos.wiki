@@ -23,20 +23,22 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
     BrowserAnimationsModule
 ```
 
-## Agregar un tema
+## Uso Manual 
+### Agregar un tema
  En styles.css
 ```css
 @import "@angular/material/prebuilt-themes/indigo-pink.css";
 ```
 
-## Agregar iconos
+### Agregar iconos y fuente
  en index.html
 ```html
 <head>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
 ```
 
-## Usar componente
+### Usar componente
 1) importarlo en el app-module
 ```typescript
 import { MatButtonModule } from '@angular/material/button';
@@ -47,4 +49,12 @@ import { MatButtonModule } from '@angular/material/button';
 2) usarlo
 ```html
 <button mat-raised-button color="primary">Primario</button>
+```
+
+## Uso integrado al angular cli
+```
+ng add @angular/material
+--elegir tema
+--elegir soporte a hammerjs
+--elegir animationes
 ```
