@@ -67,3 +67,8 @@ ng generate @angular/material:dashboard tablero
 ```
 ng generate @angular/material:table tabla
 ```
+
+## Uso de modulo especifo para imports de angular
+```
+ng generate module material
+```
