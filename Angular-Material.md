@@ -82,3 +82,11 @@ import { MatButtonModule } from '@angular/material/button';
   exports: [
     MatButtonModule,
 ```
+
+## Layout
+ Para organizar componentes
+### Taps
+ Son pestañas, son vistas separadas, una sola es visible a la vez
+
+
+
