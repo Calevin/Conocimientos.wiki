@@ -54,3 +54,10 @@ constructor(public servicio:ProductosRESTService, public route:ActivatedRoute) {
 
       console.log(idParam);
 ```
+
+## Guards
+ Guards es una extensión del router que permite controlar el acceso al mismo
+
+
+
+
