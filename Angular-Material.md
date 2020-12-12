@@ -1,5 +1,5 @@
 # Angular Material
-## Instalacion
+## Instalación
 ```
 npm install --save @angular/material @angular/cdk
 ```
@@ -21,4 +21,17 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 //... se agrega de manera global
   imports: [
     BrowserAnimationsModule
+```
+
+## Agregar un tema
+ En styles.css
+```css
+@import "@angular/material/prebuilt-themes/indigo-pink.css";
+```
+
+## Agregar iconos}
+ en index.html
+```html
+<head>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
 ```
