@@ -58,3 +58,7 @@ ng add @angular/material
 --elegir soporte a hammerjs
 --elegir animationes
 ```
+### Generar componente
+```
+ng generate @angular/material:dashboard tablero
+```
