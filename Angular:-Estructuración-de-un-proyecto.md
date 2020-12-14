@@ -66,6 +66,11 @@ const routes: Routes = [
 * public.component.html
 * public.component.ts
 * public.module.ts
+```
+@NgModule({
+  declarations: [
+    LoginComponent
+```
 #### public/home
 #### public/home/components
 #### public/home/containers
