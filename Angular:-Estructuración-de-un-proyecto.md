@@ -1,4 +1,5 @@
 # Angular: Estructuración de un proyecto
+https://github.com/OpenWebinarsNet/angular-project-structure
 ## Guia
 La carpeta containers contiene las vistas completas, la pantalla home, la pantalla del listado, es decir, los componentes a los que llevan las rutas y esas vistas, van a estar integradas por distintos componentes, los almacenados en la carpeta components, pensados para ser reutilizables en lugar de integrados directamente en una vista. Esto te añade un plus de modularidad en el proyecto.
 
