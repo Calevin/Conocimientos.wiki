@@ -5,8 +5,17 @@ ng new proyecto
 ```
 ## proyecto/src/app/
 ### admin (en el routing dar acceso para admins)
+* admin-routing.module.ts
+* admin.component.html
+* admin.component.ts
+* admin.module.ts
+#### admin/dashboard
+#### admin/users
+* users-routing.module.ts
+* users.module.ts
+####
 ### core
-#### intranet (en el routing dar  acceso para usuarios logeados)
+### intranet (en el routing dar  acceso para usuarios logeados)
 #### models
 * user.ts 
 #### shared
@@ -19,11 +28,21 @@ ng new proyecto
  Componentes compartidos
 
 ### public (en el routing dar  acceso publico)
+ Con los siguientes archivos separo la vista de la parte publica del resto
 * public-routing.module.ts
 * public.component.html
 * public.component.ts
 * public.module.ts
 #### public/home
+#### public/home/components
+#### public/home/containers
+
 #### public/login 
+* login.module.ts
+* login.service.ts
+#### public/login/components
+
+#### public/login/containers 
+
 
 
