@@ -63,10 +63,24 @@ const routes: Routes = [
 ### public (en el routing dar  acceso publico)
  Con los siguientes archivos separo la vista de la parte publica del resto
 * public-routing.module.ts
+```typescript
+const routes: Routes = [
+  //la ruta raiz del modulo
+  { path:"", component: PublicComponent,
+    children: [
+        { path:"", redirectTo:"login", pathMatch:"full"},
+        { path: "login", loadChildren: () => import('./login/login.module').then(m => m.LoginModule)},
+    ]
+  },
+];
+```
 * public.component.html
+```html
+<router-outlet></router-outlet>
+```
 * public.component.ts
 * public.module.ts
-```
+```typescript
 @NgModule({
   declarations: [
     PublicComponent
@@ -80,7 +94,9 @@ const routes: Routes = [
 * login.service.ts
 #### public/login/components
 
-#### public/login/containers 
+#### public/login/containers
+ Todos los containers del sector login
+#### public/login/containers/login  
 * login.component.html
 * login.component.ts
 
