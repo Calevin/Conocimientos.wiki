@@ -87,6 +87,21 @@ import { MatButtonModule } from '@angular/material/button';
  Para organizar componentes
 ### Taps
  Son pestañas, son vistas separadas, una sola es visible a la vez
+```html
+<mat-tab-group>
+    <mat-tab label="Primero">Primero</mat-tab>
+    <mat-tab label="Segundo">Segundo</mat-tab>
+    <mat-tab label="Tercero">Tercero</mat-tab>
+</mat-tab-group>
+```
 
+### Cards
+ Contenedores estilizados
+* Titulo: mat-card-title
+* Subtitulo: mat-card-subtitle
+* Imagen
+* Contenido
+* Acciones
 
-
+```
+```
