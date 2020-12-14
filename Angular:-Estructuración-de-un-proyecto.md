@@ -6,9 +6,21 @@ ng new proyecto
 ## proyecto/app-routing.module.ts
 ```typescript
 const routes: Routes = [
-  { path:"", redirectTo:"public/login", pathMatch:"full"},
+  { path:"", redirectTo:"public/login"},
 
-  { path:"login", component:LoginComponent },
+  { path: "public", 
+  // lazy loading
+  loadChildren: () => import('./public/public.module').then(m => m.PublicModule)
+  },
+
+  { path: "admin", 
+  loadChildren: () => import('./admin/admin.module').then(m => m.AdminModule)
+  },
+
+  { path: "intranet", 
+  loadChildren: () => import('./intranet/intranet.module').then(m => m.IntranetModule)
+  }
+]
 ```
 ---
 ## proyecto/src/app/
