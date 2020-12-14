@@ -3,6 +3,14 @@
 ```
 ng new proyecto
 ```
+## proyecto/app-routing.module.ts
+```typescript
+const routes: Routes = [
+  { path:"", redirectTo:"public/login", pathMatch:"full"},
+
+  { path:"login", component:LoginComponent },
+```
+---
 ## proyecto/src/app/
 ### admin (en el routing dar acceso para admins)
 * admin-routing.module.ts
@@ -20,6 +28,9 @@ ng new proyecto
 * user-list.component.html
 * user-list.component.ts
 #### admin/users/containers/user-detail
+* user-detail.component.html
+* user-detail.component.ts
+
 ---
 ### core
 ---
@@ -53,7 +64,8 @@ ng new proyecto
 #### public/login/components
 
 #### public/login/containers 
-
+* login.component.html
+* login.component.ts
 
 
 
