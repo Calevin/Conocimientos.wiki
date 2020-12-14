@@ -1,4 +1,19 @@
-
+## Orden de contenido en un archivo 
+ Ejemplo de orden en un archivo
+```
+---- imports
+...................
+...................
+---- decorador
+...................
+...................
+---- clase
+    **** declaración de variables
+    **** contructor
+    **** implementación de interfaces (ngOnInit, ngOnChanges,...)
+    **** métodos publicos
+    **** métodos privados
+```
 ## Componentes:
 
 La descripción siempre separada por “-“
