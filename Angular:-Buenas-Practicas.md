@@ -14,40 +14,31 @@
     **** métodos publicos
     **** métodos privados
 ```
+## Naming
+La descripción siempre separada por “-“
 ## Componentes:
 
-La descripción siempre separada por “-“
-
-“descripción”.component.ts
-“descripcion”.component.html
-“descripcion”.component.css
+* “descripción”.component.ts
+* “descripcion”.component.html
+* “descripcion”.component.css
 
 ## Módulos:
 
-La descripción siempre separada por “-“
-
-“descripción”.module.ts
+* “descripción”.module.ts
 
 ## Directivas:
 
-La descripción siempre separada por “-“
-
-“descripción”.directive.ts
+* “descripción”.directive.ts
 
 ## Pipes:
 
-La descripción siempre separada por “-“
-
-“descripción”.pipe.ts
+* “descripción”.pipe.ts
 
 ## Routing
 
-La descripción siempre separada por “-“
-
-“descripción”-routing.module.ts
+* “descripción”-routing.module.ts
 
 ## Modelos:
+ Las entidades
 
-La descripción siempre separada por “-“
-
-“descripción”.model.ts
+* “descripción”.model.ts
