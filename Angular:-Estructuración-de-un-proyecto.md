@@ -69,7 +69,7 @@ const routes: Routes = [
 ```
 @NgModule({
   declarations: [
-    LoginComponent
+    PublicComponent
 ```
 #### public/home
 #### public/home/components
