@@ -13,11 +13,21 @@ ng new proyecto
 #### admin/users
 * users-routing.module.ts
 * users.module.ts
-####
+
+#### admin/users/components
+#### admin/users/containers
+#### admin/users/containers/user-list
+* user-list.component.html
+* user-list.component.ts
+#### admin/users/containers/user-detail
+---
 ### core
+---
 ### intranet (en el routing dar  acceso para usuarios logeados)
+---
 #### models
 * user.ts 
+---
 #### shared
  Aca deberian importarse la mayoría de módulos, y no directamente en app.module
 * shared.module.ts
@@ -26,7 +36,7 @@ ng new proyecto
  Servicios de autenticación
 #### shared/components
  Componentes compartidos
-
+---
 ### public (en el routing dar  acceso publico)
  Con los siguientes archivos separo la vista de la parte publica del resto
 * public-routing.module.ts
@@ -43,6 +53,7 @@ ng new proyecto
 #### public/login/components
 
 #### public/login/containers 
+
 
 
 
