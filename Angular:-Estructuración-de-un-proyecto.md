@@ -52,9 +52,17 @@ const routes: Routes = [
 * user.ts 
 ---
 #### shared
- Aca deberian importarse la mayoría de módulos, y no directamente en app.module
+ Aca deberian importarse la mayoría de módulos, y no directamente en app.module, y el shared se importa en todos lados
 * shared.module.ts
-
+```typescript
+@NgModule({
+  imports: [
+    AppRoutingModule,
+    FormsModule,
+    HttpClientModule,
+    MiMaterialModule
+  ],
+```
 #### shared/auth
  Servicios de autenticación
 #### shared/components
@@ -90,6 +98,14 @@ const routes: Routes = [
 #### public/home/containers
 
 #### public/login 
+* login-routing.module.ts
+```typescript
+const routes: Routes = [
+  //la ruta raiz del modulo
+  { path:"", redirectTo:"login", pathMatch:"full"}
+  { path:"login", component: LoginComponent }
+];
+```
 * login.module.ts
 * login.service.ts
 #### public/login/components
