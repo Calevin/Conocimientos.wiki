@@ -1,3 +1,27 @@
+## Estructuras de carpetas
+Cuatro carpetas principales para estructurar nuestro código:
+```
+....components
+    ....login
+        ....components
+        ....layout
+    ....weather
+        ...components
+        ....layout
+....core
+    ....authorization
+    ....cache
+    ....functions
+    ....localization
+....services
+    ....weather-service
+....ui-controls
+    ....dialogs
+    ....directives
+    ....form-controls
+    ....material
+    ....pipes
+```
 ## Orden de contenido en un archivo 
  Ejemplo de orden en un archivo
 ```
