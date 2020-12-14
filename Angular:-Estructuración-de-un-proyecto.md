@@ -21,6 +21,13 @@ const routes: Routes = [
   loadChildren: () => import('./intranet/intranet.module').then(m => m.IntranetModule)
   }
 ]
+
+
+@NgModule({
+  imports: [RouterModule.forRoot(routes)], // IMPORTANTE ACA VA forRoot
+  exports: [RouterModule]
+})
+export class AppRoutingModule { }
 ```
 ---
 ## proyecto/src/app/
@@ -81,6 +88,12 @@ const routes: Routes = [
     ]
   },
 ];
+
+@NgModule({
+  imports: [RouterModule.forChild(routes)], //IMPORTANTE ACA VA forChild
+  exports: [RouterModule]
+})
+export class PublicRoutingModule { }
 ```
 * public.component.html
 ```html
