@@ -3,6 +3,7 @@ https://github.com/OpenWebinarsNet/Angular-buenas-practicas
 Cuatro principales carpetas para estructurar nuestro código:
 ```
 // VISTAS DEL PROYECTO
+// POR EJEMPLO UNA APP CON 2 LAYOUTS/MODULOS DISTINTOS:
 ....components
     ....login
         ....components
@@ -11,14 +12,14 @@ Cuatro principales carpetas para estructurar nuestro código:
         ...components
         ....layout
 
-//
+// FUNCIONALIDAD "GENERICA" (SE PODRIAN LLEVAR A OTRA APP SIN PROBLEMAS)
 ....core
     ....authorization
     ....cache
     ....functions
     ....localization
 
-// SERVICIOS
+// SERVICIOS (MODULO GLOBAL INYECTABLE)
 ....services
     ....weather-service
 
