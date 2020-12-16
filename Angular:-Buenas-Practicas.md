@@ -20,6 +20,11 @@ Cuatro principales carpetas para estructurar nuestro código:
             ....login.module.ts
 
         ....layout
+            ....container
+                ....login-container.component.css
+                ....login-container.component.html
+                ....login-container.component.ts
+        ....login-layout.module.ts
 
 //EJEMPLO 1: WEATHER
     ....weather
