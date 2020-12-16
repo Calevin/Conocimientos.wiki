@@ -21,7 +21,12 @@ Cuatro principales carpetas para estructurar nuestro código:
 
 // SERVICIOS (MODULO GLOBAL INYECTABLE)
 ....services
+
+// SERVICIO EJEMPLO
     ....weather-service
+// MODELO DE DICHO SERVICIO
+// NO SE VAN A USAR EN OTRO LUGAR 
+//LA LOGICA ESTARIA EN EL BACK
         ....models
             ....forecast.model.ts
             ....weather.model.ts
@@ -30,10 +35,23 @@ Cuatro principales carpetas para estructurar nuestro código:
 
 // CONTROLES GENERICOS (SE PODRIAN LLEVAR A OTRA APP SIN PROBLEMAS)
 ....ui-controls
+// DIALOGOS
     ....dialogs
+
+// DIRECTIVAS
     ....directives
+        ....menu-dropdown
+        ....dropdown.directive.ts
+        ....dropdowntoggle.directive.ts
+    ....directives.module.ts
+
+// CONTROLES DE FORMULARIO
     ....form-controls
+
+// COSAS DE MATERIAL
     ....material
+
+// PIPES RE-UTILIZABLES
     ....pipes
 ```
 
