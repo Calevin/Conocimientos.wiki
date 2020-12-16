@@ -23,6 +23,10 @@ Cuatro principales carpetas para estructurar nuestro código:
 ....services
     ....weather-service
         ....models
+            ....forecast.model.ts
+            ....weather.model.ts
+        ....weather-service.module.ts
+
 
 // CONTROLES GENERICOS (SE PODRIAN LLEVAR A OTRA APP SIN PROBLEMAS)
 ....ui-controls
