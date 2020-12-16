@@ -22,6 +22,7 @@ Cuatro principales carpetas para estructurar nuestro código:
 // SERVICIOS (MODULO GLOBAL INYECTABLE)
 ....services
     ....weather-service
+        ....models
 
 // CONTROLES GENERICOS (SE PODRIAN LLEVAR A OTRA APP SIN PROBLEMAS)
 ....ui-controls
