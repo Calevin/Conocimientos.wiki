@@ -1,7 +1,8 @@
 https://github.com/OpenWebinarsNet/Angular-buenas-practicas
 ## Estructuras de carpetas
-Cuatro carpetas principales para estructurar nuestro código:
+Cuatro principales carpetas para estructurar nuestro código:
 ```
+// VISTAS DEL PROYECTO
 ....components
     ....login
         ....components
@@ -9,13 +10,19 @@ Cuatro carpetas principales para estructurar nuestro código:
     ....weather
         ...components
         ....layout
+
+//
 ....core
     ....authorization
     ....cache
     ....functions
     ....localization
+
+// SERVICIOS
 ....services
     ....weather-service
+
+// CONTROLES GENERICOS (SE PODRIAN LLEVAR A OTRA APP SIN PROBLEMAS)
 ....ui-controls
     ....dialogs
     ....directives
@@ -23,6 +30,7 @@ Cuatro carpetas principales para estructurar nuestro código:
     ....material
     ....pipes
 ```
+
 ## Orden de contenido en un archivo 
  Ejemplo de orden en un archivo
 ```
