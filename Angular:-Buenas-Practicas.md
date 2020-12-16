@@ -5,9 +5,23 @@ Cuatro principales carpetas para estructurar nuestro código:
 // VISTAS DEL PROYECTO
 // POR EJEMPLO UNA APP CON 2 LAYOUTS/MODULOS DISTINTOS:
 ....components
+
+//EJEMPLO 1: LOGIN
     ....login
+
         ....components
+
+            ....login-card
+                ....login-card.component.css
+                ....login-card.component.html
+                ....login-card.component.ts
+
+            ....login-routing.module.ts
+            ....login.module.ts
+
         ....layout
+
+//EJEMPLO 1: WEATHER
     ....weather
         ...components
         ....layout
