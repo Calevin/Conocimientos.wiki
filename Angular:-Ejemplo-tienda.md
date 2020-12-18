@@ -48,3 +48,7 @@ ng generate module shared/material --module shared --dry-run
 ```
 ng generate component shared/componentes/login --skip-tests --dry-run
 ```
+## Crear interface Usuario (y la carperta modelos)
+```
+ng generate interface shared/modelos/usuario --dry-run
+```
