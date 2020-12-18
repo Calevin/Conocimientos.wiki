@@ -8,3 +8,26 @@ cd .\curso-tienda\
 
 ng add @angular/material
 ```
+
+## Arquitectura
+```
+app
+    ..../app.module.ts              Modulo principal
+    ..../app-routing.module.ts      Rutas
+    ..../app.component.ts|html|css  Componente principal 
+
+    ..../shared:                    Carpeta cosas compartidas
+        ..../shared.module.ts       Modulo compartido
+
+        ..../material               Carpeta cosas de Material
+        ..../material.module.ts          Modulo de Material
+
+        ..../componentes:           Carpeta que aloja los componentes
+            ..../login              Ejemplo elemento Login
+                ..../login.component.ts|html|css
+            ..../toolbar            Ejemplo elemento toolbar
+
+        ..../models                 Elementos del modelo (son compartidos)
+            ..../usuario.ts
+
+    ..../productos.module:          Modulo para productos```
