@@ -12,3 +12,6 @@ Crear archivo db.json
 ```
 json-server db.jon
 ```
+
+## Archivo ejemplo:
+https://raw.githubusercontent.com/luixaviles/edteam-especialidad-angular/master/workshop-tienda-online/db.json
