@@ -34,10 +34,17 @@ app
     ..../productos.module.ts|html|css
 ```
 
-## Primeros pasos
+## Crear modulo shared
 ```
 //--module app lo asocia en el app.module.ts
 ng generate module shared --module app --dry-run
-
+```
+## Crear modulo material
+```
+//--module shared lo asocia en el shared.module.ts
 ng generate module shared/material --module shared --dry-run
+```
+## Crear componente login (y carpeta componentes)
+```
+ng generate component shared/componentes/login --skip-tests --dry-run
 ```
