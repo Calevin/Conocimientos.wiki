@@ -57,8 +57,16 @@ ng generate component shared/componentes/login --skip-tests --dry-run
 ```
 ng generate interface shared/modelos/usuario --dry-run
 ```
-## Crear componente Productos
+## Crear modulo Productos
 ```
 ng generate module productos --routing --module app --dry-run
 ```
 
+## Crear componente Productos
+```
+ng generate component productos --skip-tests --dry-run
+```
+## Crear componente Productos Lista
+```
+ng generate component productos/productos-lista --skip-tests --dry-run
+```
