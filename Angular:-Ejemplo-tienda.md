@@ -30,4 +30,6 @@ app
         ..../models                 Elementos del modelo (son compartidos)
             ..../usuario.ts
 
-    ..../productos.module:          Modulo para productos```
+    ..../productos                  Ejemplo carpeta para Modulo productos
+    ..../productos.module.ts|html|css
+```
