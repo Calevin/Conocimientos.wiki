@@ -33,3 +33,9 @@ app
     ..../productos                  Ejemplo carpeta para Modulo productos
     ..../productos.module.ts|html|css
 ```
+
+## Primeros pasos
+```
+//--module app lo asocia en el app.module.ts
+ng generate module shared --module app --dry-run
+```
