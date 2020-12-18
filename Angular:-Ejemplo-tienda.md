@@ -38,4 +38,6 @@ app
 ```
 //--module app lo asocia en el app.module.ts
 ng generate module shared --module app --dry-run
+
+ng generate module shared/material --module shared --dry-run
 ```
