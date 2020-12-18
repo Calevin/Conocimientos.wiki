@@ -31,7 +31,12 @@ app
             ..../usuario.ts
 
     ..../productos                  Ejemplo carpeta para Modulo productos
-    ..../productos.module.ts|html|css
+    ..../productos.module.ts
+    ..../productos-routing.module.ts
+    ..../productos.component.ts|html|css
+        ..../producto-lista
+        ..../productos-lista.component.ts|html|css
+
 ```
 
 ## Crear modulo shared
