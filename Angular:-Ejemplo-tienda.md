@@ -87,5 +87,8 @@ ng generate service productos/shared/servicios/producto --skip-tests
 ```
 ng generate component productos/productos-agregar --skip-tests --dry-run
 ```
-
+## Crear componente Toolbar
+```
+ng generate component shared/componentes/toolbar --skip-tests --dry-run
+```
 
