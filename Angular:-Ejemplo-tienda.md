@@ -34,9 +34,11 @@ app
     ..../productos.module.ts
     ..../productos-routing.module.ts
     ..../productos.component.ts|html|css
-        ..../producto-lista
+
+        ..../producto-lista         Funcionalidad listar de producto
         ..../productos-lista.component.ts|html|css
-        ..../producto-agregar
+
+        ..../producto-agregar       Funcionalidad agregar de producto
         ..../producto-agregar.component.ts|html|css
 ```
 
