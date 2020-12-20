@@ -36,7 +36,8 @@ app
     ..../productos.component.ts|html|css
         ..../producto-lista
         ..../productos-lista.component.ts|html|css
-
+        ..../producto-agregar
+        ..../producto-agregar.component.ts|html|css
 ```
 
 ## Crear modulo shared
