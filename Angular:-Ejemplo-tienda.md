@@ -1,3 +1,5 @@
+## Repo el curso
+https://github.com/luixaviles/edteam-especialidad-angular/tree/master/workshop-tienda-online
 
 ## Empezando
 
