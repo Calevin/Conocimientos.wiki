@@ -79,6 +79,9 @@ ng generate interface productos/shared/entidades/producto --dry-run
 ```
 ng generate service productos/shared/servicios/producto --skip-tests
 ```
-
+## Crear componente Producto Agregar
+```
+ng generate component productos/productos-agregar --skip-tests --dry-run
+```
 
 
