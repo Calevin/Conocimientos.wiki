@@ -105,3 +105,11 @@ ng generate component productos/productos-editar --skip-tests --dry-run
 ```
 ng generate component productos/productos-borrar --skip-tests --dry-run
 ```
+## Crear componente Dialogo Confirmacion
+```
+ng generate component shared/componentes/dialogo-confirmacion --skip-tests --dry-run
+```
+## Crear interface Modelo paraDialogo Confirmacion
+```
+ng generate interface shared/modelos/dialogo-confirmacion-modelo --dry-run
+```
