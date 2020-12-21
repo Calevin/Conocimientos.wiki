@@ -46,7 +46,7 @@ app
         ..../producto-editar       Funcionalidad editar de producto
         ..../producto-editar.component.ts|html|css
 
-        ..../producto-borrar       Funcionalidad borrar de producto
+        ..../producto-borrar       Funcionalidad borrar de producto (si fuera necesario)
         ..../producto-borrar.component.ts|html|css
 ```
 
