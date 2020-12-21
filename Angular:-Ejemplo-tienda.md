@@ -46,6 +46,8 @@ app
         ..../producto-editar       Funcionalidad editar de producto
         ..../producto-editar.component.ts|html|css
 
+        ..../producto-borrar       Funcionalidad borrar de producto
+        ..../producto-borrar.component.ts|html|css
 ```
 
 ## Crear modulo shared
@@ -99,4 +101,7 @@ ng generate component shared/componentes/toolbar --skip-tests --dry-run
 ```
 ng generate component productos/productos-editar --skip-tests --dry-run
 ```
-
+## Crear componente Producto Borrar
+```
+ng generate component productos/productos-borrar --skip-tests --dry-run
+```
