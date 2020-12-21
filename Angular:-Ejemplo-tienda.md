@@ -113,3 +113,7 @@ ng generate component shared/componentes/dialogo-confirmacion --skip-tests --dry
 ```
 ng generate interface shared/modelos/dialogo-confirmacion-modelo --dry-run
 ```
+## Crear servicio Producto
+```
+ng generate service productos/shared/servicios/indicador-progreso --skip-tests
+```
