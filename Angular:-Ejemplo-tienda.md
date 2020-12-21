@@ -42,6 +42,10 @@ app
 
         ..../producto-agregar       Funcionalidad agregar de producto
         ..../producto-agregar.component.ts|html|css
+
+        ..../producto-editar       Funcionalidad editar de producto
+        ..../producto-editar.component.ts|html|css
+
 ```
 
 ## Crear modulo shared
@@ -90,5 +94,9 @@ ng generate component productos/productos-agregar --skip-tests --dry-run
 ## Crear componente Toolbar
 ```
 ng generate component shared/componentes/toolbar --skip-tests --dry-run
+```
+## Crear componente Producto Agregar
+```
+ng generate component productos/productos-editar --skip-tests --dry-run
 ```
 
