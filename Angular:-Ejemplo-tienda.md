@@ -48,6 +48,10 @@ app
 
         ..../producto-borrar       Funcionalidad borrar de producto (si fuera necesario)
         ..../producto-borrar.component.ts|html|css
+
+        ..../shared:                    Carpeta cosas compartidas
+            ..../componentes
+                ..../producto-formulario
 ```
 
 ## Crear modulo shared
@@ -124,4 +128,8 @@ ng generate service shared/servicios/indicador-progreso-interceptor --skip-tests
 ## Crear componente indicador de progreso
 ```
 ng generate component shared/componentes/indicador-progreso --skip-tests --dry-run
+```
+## Crear componente formulario compartido (unificado)
+```
+ng generate component shared/componentes/producto-formulario --skip-tests --dry-run 
 ```
