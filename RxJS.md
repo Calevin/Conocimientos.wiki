@@ -11,3 +11,22 @@
 
 *NOTA:* Subject es lo mas parecido a un EventMitter (que es un EventMitter?)
 
+## Diferencias con JavaScript (vanilla / plain)
+### Javasctript
+```javascript
+var button = document.getElementById('boton');
+
+button.addEventListener('click', () => {
+    console.log('se hizo click');
+});
+```
+### RxJS
+```javascript
+var buttonRx = document.getElementById('boton');
+
+fromEvent(buttonRx, 'click').subscribe(
+    () => {
+        console.log('se hizo click');
+    }
+)
+```
