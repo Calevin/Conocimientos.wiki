@@ -1,1 +1,13 @@
-## 
+ Es un administrador de eventos asíncronos
+
+## Conceptos
+* Observable: Representación ("una idea") de una colección de valores o eventos futuros
+* Observer: Colección de devoluciones de llamadas. Sabe como escuchar los valores entregados por el Observable 
+* Subscription: Representación de la ejecución del observable
+* Operators: Funciones puras (tipo programación funcional) que se aplica al flujo de datos
+* Subject: Una forma de difundir (o multidifundir) un valor, es el que emite el evento, las suscripciones reciben los datos del subject
+* Schedulers: Despachador centralizado, maneja la concurrencia y el envió de datos
+
+
+*NOTA:* Subject es lo mas parecido a un EventMitter (que es un EventMitter?)
+
