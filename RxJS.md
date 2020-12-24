@@ -24,9 +24,11 @@ button.addEventListener('click', () => {
  
 ```javascript
 var buttonRx = document.getElementById('botonRx');
-
 // fromEvent Observable propio de RxJS
-fromEvent(buttonRx, 'click').subscribe(
+var eventoClick = fromEvent(buttonRx, 'click');
+
+// Lo siguiente puede pasar a futuro:
+fromEvent.subscribe(
     () => {
         console.log('se hizo click');
     }
