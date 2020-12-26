@@ -36,3 +36,23 @@ fromEvent.subscribe(
 ```
 
 ## Observable
+
+### Ciclo de vida:
+* Creación
+* Subscripción
+* Ejecución
+* Cancelación
+
+### Creacion
+```
+import { Observable } from 'rxjs';
+
+var miObservable = Observable.create(function subscribe(observer) {
+  var intervalo = 1000;
+ 
+  var id = setInterval( () => {
+    // next = enviar el valor siguiente;
+    observer.next('Aprendiendo RXJS');     
+  }, intervalo);
+});
+```
