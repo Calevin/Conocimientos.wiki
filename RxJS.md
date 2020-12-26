@@ -36,6 +36,10 @@ fromEvent.subscribe(
 ```
 
 ## Observable
+### Funciones
+* next: Recibe un valor futuro
+* error: Recibe un error
+* complete: "Mata" el objeto
 
 ### Ciclo de vida:
 * Creación
