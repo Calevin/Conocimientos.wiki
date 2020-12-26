@@ -1,4 +1,6 @@
  Es un administrador de eventos asíncronos
+## Links
+[RxJS Marbles](https://rxmarbles.com/)
 
 ## Conceptos
 * Observable: Representación ("una idea") de una colección de valores o eventos futuros
