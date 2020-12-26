@@ -34,3 +34,5 @@ fromEvent.subscribe(
     }
 )
 ```
+
+## Observable
