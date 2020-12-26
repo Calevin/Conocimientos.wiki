@@ -79,3 +79,69 @@ var miObservable = Observable.create(function subscribe(observer) {
   }, intervalo);
 });
 ```
+## Ejemplo
+```typescript
+import { combineLatest, of } from 'rxjs'; 
+import { map, tap, switchMap, filter } from 'rxjs/operators';
+
+const gets = [
+  { id: 1, txt: 'uno'},
+  { id: 2, txt: 'dos'},
+  { id: 3, txt: 'tres'},
+  { id: 4, txt: 'cuatro', otra: 'cosa'}
+];
+
+const allDataObs = [];
+
+gets.forEach( obsData => {
+  // of genera un observable de lo que se mande por parametro
+  allDataObs.push(of(obsData)); 
+});
+
+function mergeAllObservables(listaObs){
+  // Los 3 puntos itera todos lo datos del array, simil forEach
+  // combineLatest es un observable que se subscribe a otros  observables para combinarlos
+  console.log('antes del combine ', ...listaObs);
+  return combineLatest(...listaObs)
+  // el Pipe permite crear observables a partir de operaciones existentes
+  // los operators son observables:
+  // * con funcionalidad exclusiva
+  // * permiten generar funcionalidad por fuera de la suscripcion
+  // * se susbriben y destruyen por si mismos
+          .pipe(
+            // peak de java, sirve para ver el dato sin modificarlo
+            tap(x => console.log('tap ', x)),
+            // switchMap permite generar distintos tipos de datos con un "map"
+            switchMap(allData => {
+              const combined = [];
+              // se combierte en unico array
+              combined.push([].concat(...allData));
+              return of(combined[0]);
+            }),
+            map( j => {
+              j.push({ id: 5, txt: 'cinco'})
+              return j;
+            }),
+            tap(d => {
+              console.log('tap 2 ', d);
+              console.log('data.length ', d.length );
+              }),
+            filter( data => data.length < 1),
+            tap(d => console.log('tap 3 ', d))
+          )
+}
+
+const obs = mergeAllObservables(allDataObs);
+
+obs.subscribe(
+  x => console.log('subscribe ', x)
+);
+
+/*
+const source = of('World').pipe(
+  map(x => `Hello ${x}!`)
+);
+
+source.subscribe( coso => console.log('consola ', coso));
+*/
+```
