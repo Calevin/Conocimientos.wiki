@@ -1,6 +1,7 @@
  Es un administrador de eventos asíncronos
 ## Links
 [RxJS Marbles](https://rxmarbles.com/)
+[RxJS Api List](https://rxjs-dev.firebaseapp.com/api)
 
 ## Conceptos
 * Observable: Representación ("una idea") de una colección de valores o eventos futuros
