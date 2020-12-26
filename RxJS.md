@@ -39,7 +39,22 @@ fromEvent.subscribe(
 ### Funciones
 * next: Recibe un valor futuro
 * error: Recibe un error
-* complete: "Mata" el objeto
+* complete: "Mata" el objeto (no recibe valor)
+```javascript
+const miObs = new Observable.create({
+  next:(nuevoValor) => {
+    if(!isNan(nuevoValor)) {
+      return nuevoValor * 100;
+    }
+  },
+  error:(err) => {
+    console.log(err);
+  },
+  complete:( ) => {
+    // LIBERAR RECURSOS O ETC...
+  },
+})
+```
 
 ### Ciclo de vida:
 * Creación
@@ -48,7 +63,7 @@ fromEvent.subscribe(
 * Cancelación
 
 ### Creacion
-```
+```javascript
 import { Observable } from 'rxjs';
 
 var miObservable = Observable.create(function subscribe(observer) {
