@@ -1,3 +1,26 @@
+### Uso
+```Java
+// Creacion de optional vacio
+Optional<String> nombreVacio = Optional.empty();
+
+// Creacion de optional a partir de otro objeto
+String nombre = "Sebastian";
+Optional<String> opNombre = Optional.of(nombre);
+
+// Comprobacion y obtencion
+if(opNombre.isPresent){
+  System.out.println(opNombre.get());
+}
+
+// Comprobacion y obtencion (caso mas semantico)
+opNombre.ifPresent( o => {
+  System.out.println(opNombre.get());
+});
+
+
+
+```
+
 ### Fuentes:
 https://experto.dev/java-8-optional/
 
