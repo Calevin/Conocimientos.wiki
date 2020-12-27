@@ -9,23 +9,23 @@ Calendar.toInstant()
 ```
 Las nuevas clases más importantes:
 
-* **Instant**
+### **Instant**
 
  Es, básicamente, un timestamp numérico. Es una clase útil para realizar logs y usar para frameworks de persistencia.
 
-* **LocalDate**
+### **LocalDate**
 
  Sirve para almacenar una fecha sin hora. Por ejemplo, un cumpleaños como "16-12-1979".
 
-* **LocalTime**
+### **LocalTime**
 
  Sirve para almacenar una hora sin fecha. Por ejemplo, un horario de apertura a las "9:30".
 
-* **LocalDateTime**
+### **LocalDateTime**
  
  Sirve para almacenar una fecha con hora. Por ejemplo, puede almacenar "1979-12-16T12:30".
 
-* **ZonedDateTime**
+### **ZonedDateTime**
 
  Almacena hora y fecha con información de uso horario.
 
