@@ -35,16 +35,42 @@ LocalTime hora = LocalTime.of(hora, minutos);
 ### **LocalDateTime**
  
  Sirve para almacenar una fecha con hora. Por ejemplo, puede almacenar "1979-12-16T12:30".
-```Java
 
+```Java
 // Se compone de un LocalDate + un LocalTime
 LocalDateTime fechaHora = LocalDateTime.of(fecha, hora);
 
+// Restar una hora
+LocalDateTime fechaRestada = fechaHora.minusHours(1);
+// El objeto es inmutable otra forma seria
+fechaHora = fechaHora.minusHours(1);
 ```
 
 ### **ZonedDateTime**
 
  Almacena hora y fecha con información de uso horario.
+
+### Period
+ 
+ Almacena periodos
+```Java
+Period unDia = Period.ofDays(1);
+
+fechaHora = fechaHora.minus(unDia);
+```
+
+### DateTimeFormatter
+```Java
+// FormatStyle.SHORT = formato corto
+DateTimeFormatter formatter = DateTimeFormatter.ofLocalizedDataTime(FormatStyle.SHORT);
+
+System.out.println(formatter.format(fechaHora));
+
+// Formatear a partir de un patron
+DateTimeFormatter formatterPatron = DateTimeFormatter.ofPattern("MM dd yyyy");
+
+System.out.println(formatterPatron.format(fechaHora));
+```
 
 ### Ejemplos:
 ```Java
