@@ -17,7 +17,8 @@ opNombre.ifPresent( o => {
   System.out.println(opNombre.get());
 });
 
-
+// Lanzamiento de exception
+opNombre.orElseThrow( ArithmeticException::new) ); 
 
 ```
 
