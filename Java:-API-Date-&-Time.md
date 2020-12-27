@@ -16,14 +16,31 @@ Las nuevas clases más importantes:
 ### **LocalDate**
 
  Sirve para almacenar una fecha sin hora. Por ejemplo, un cumpleaños como "16-12-1979".
+```Java
+int anio = 2020;
+int dia = 15;
 
+LocalDate fecha = LocalDate.of(anio, Month.NOVEMBER, dia);
+```
 ### **LocalTime**
 
  Sirve para almacenar una hora sin fecha. Por ejemplo, un horario de apertura a las "9:30".
+```Java
+int hora = 12;
+int minutos = 30;
+
+LocalTime hora = LocalTime.of(hora, minutos);
+```
 
 ### **LocalDateTime**
  
  Sirve para almacenar una fecha con hora. Por ejemplo, puede almacenar "1979-12-16T12:30".
+```Java
+
+// Se compone de un LocalDate + un LocalTime
+LocalDateTime fechaHora = LocalDateTime.of(fecha, hora);
+
+```
 
 ### **ZonedDateTime**
 
