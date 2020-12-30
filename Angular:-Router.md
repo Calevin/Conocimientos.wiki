@@ -58,6 +58,24 @@ constructor(public servicio:ProductosRESTService, public route:ActivatedRoute) {
 ## Guards
  Guards es una extensión del router que permite controlar el acceso al mismo
 
-
+## Child
+```typescript
+const routes: Routes = [
+  { path:"", redirectTo:"/lista", pathMatch:"full"},
+  { path:"padre", component:PadreComponent, children: [
+    {
+        path:"hijoUno", component:HijoUnoComponent // ruta: /padre/hijoUno
+    },
+    {
+        path:"hijoDos", component:HijoDosComponent // ruta: /padre/hijoDos
+    }
+    ]
+  }
+];
+```
+ En componente padre (para que se "inyecten" los hijos segun el caso)
+```html
+<router-outlet></router-outlet>
+```
 
 
