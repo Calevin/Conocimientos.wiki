@@ -77,6 +77,7 @@ export class MiAppComponent {
 * ngOnChanges(): Se ejecuta cuando el valor de un input cambia o es asignado por primera vez
 * ngOnInit(): Se ejecuta cuando angular ha desplegado los data property, o cuando el componente ha sido iniciado
 * ngDoCheck(): Se ejecuta cada vez que algún evento se produce 
+* ngAfterViewInit(): Cuando el contenido HTML ya ha sido renderizado
 
 
 ## Data Binding
