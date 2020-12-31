@@ -113,6 +113,28 @@ type Estudiante =  {nombre: string, curso: string};
 
 let objetoEstudiante: Estudiante = <Estudiante>JSON.parse(estudiante2);
 ```
+## Desestructruación
+```typescript
+const avenger = {
+  nombre: 'Steve',
+  clave: 'Capitan America',
+  poder: 'Droga'
+}
+
+// Se extraen las propiedades
+cost { nombre, clave, poder } = avenger;
+
+// en lugar de avenger.nombre
+console.log(nombre);
+
+// se puede usar en parametros
+const funcionExraer = ( { nombre, clave, poder }: any ) => {
+  console.log(nombre);  
+}
+
+extraer(avenger);
+```
+
 ## TypeScript Class Expression
  TS soporte definir los atributos de una clase con sus getters y setters en una linea
 ```typescript
