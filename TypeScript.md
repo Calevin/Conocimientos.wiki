@@ -129,10 +129,26 @@ console.log(nombre);
 
 // se puede usar en parametros
 const funcionExraer = ( { nombre, clave, poder }: any ) => {
-  console.log(nombre);  
+  console.log(nombre);
 }
 
 extraer(avenger);
+
+const avengers: string[] = ['Thor', 'Ironman', 'Spiderman'];
+
+cost [ primero, segundo, tercero ] = avengers;
+
+console.log(primero); // mostraria 'Thor'
+
+// Se puede saltear posiciones
+cost [ , , soloTercero ] = avengers;
+
+console.log(soloTercero ); // mostraria 'Spiderman'
+
+// se puede usar en parametros
+const funcionExraer = ( [ , , soloTercero ]: string[] ) => {
+  console.log(soloTercero );
+}
 ```
 
 ## TypeScript Class Expression
