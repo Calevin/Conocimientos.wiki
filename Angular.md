@@ -72,6 +72,12 @@ export class MiAppComponent {
   title = 'primera app angular';
 }
 ```
+## Ciclo de vida
+* Constructor: Se ejecuta cuando un componente es inicializado (acá solo se realizaría la inyección de dependencia)
+* ngOnChanges(): Se ejecuta cuando el valor de un input cambia o es asignado por primera vez
+* ngOnInit(): Se ejecuta cuando angular ha desplegado los data property, o cuando el componente ha sido iniciado
+* ngDoCheck(): Se ejecuta cada vez que algún evento se produce 
+
 
 ## Data Binding
  Enlaza un Componente con el DOM
