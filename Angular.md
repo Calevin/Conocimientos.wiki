@@ -78,7 +78,7 @@ export class MiAppComponent {
 * ngOnInit(): Se ejecuta cuando angular ha desplegado los data property, o cuando el componente ha sido iniciado
 * ngDoCheck(): Se ejecuta cada vez que algún evento se produce 
 * ngAfterViewInit(): Cuando el contenido HTML ya ha sido renderizado
-
+* ngOnDestroy(): Se ejecuta antes de que angular vaya a eliminar del DOM el componente en el que nos encontramos 
 
 ## Data Binding
  Enlaza un Componente con el DOM
