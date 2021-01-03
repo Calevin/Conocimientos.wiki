@@ -68,6 +68,9 @@ const routes: Routes = [
     },
     {
         path:"hijoDos", component:HijoDosComponent // ruta: /padre/hijoDos
+    },
+    {
+        path:"", redirectTo:"/padre", pathMatch:"full" // cualquier otra cosa re dirige al padre
     }
     ]
   }
