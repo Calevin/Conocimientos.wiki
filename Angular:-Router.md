@@ -54,6 +54,11 @@ constructor(public servicio:ProductosRESTService, public route:ActivatedRoute) {
 
       console.log(idParam);
 ```
+ En caso de necesitar un parametro de una ruta "padre, usar .parent antes del params
+```typescript
+  ngOnInit(): void {
+    this.route.parent.paramMap.subscribe((parametros)=>{ 
+```
 
 ## Guards
  Guards es una extensión del router que permite controlar el acceso al mismo
