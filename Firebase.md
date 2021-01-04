@@ -26,7 +26,9 @@
 ## Consultas en real time
 Las Consultas en real time son la capacidad de obtener la información de nuestra base de datos y actualizarla en nuestra aplicación cada vez que la modificamos desde cualquier sitio. A diferencia de otros servicios, Firebase notifica a nuestras aplicaciones cada vez que cambia la información la información que estamos consumiendo, así mejoramos la performance de nuestra aplicación porque no debemos consultar todo el tiempo a la base de datos.
 
-## Despliegue
+## Hosting
+
+### Despliegue
 ```
 # Instalación:
 npm install -g firebase-tools
@@ -41,3 +43,11 @@ firebase init
 # Desplegar nuestra aplcación
 firebase deploy
 ```
+
+## Redirects, rewrites y headers
+Cuando desplegamos nuestras aplicaciones con Firebase Hosting necesitamos un archivo firebase.json donde podemos configurar la siguiente información:
+
+* public: (obligatorio) indica la carpeta o directorio con nuestros archivos estáticos.
+* ignore: Muchos archivos y carpetas (el directorio node_modules, por ejemplo) los necesitamos para trabajar en entornos de desarrollo, no para desplegar nuestra aplicación, podemos omitirlos y ahorrarnos algo de tiempo al subir las diferentes versiones del proyecto.
+* redirects: Podemos configurar algunas rutas de nuestra aplicación para que apunten a algún sitio web o a otra parte de nuestra aplicación.
+* rewrites: Así como los redirects, podemos configurar algunas rutas o patrones de nuestra aplicación, pero en vez de cambiar la URL, vamos a seleccionar el archivo estático que debe aparecer en estas rutas especiales.
