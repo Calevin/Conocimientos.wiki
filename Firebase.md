@@ -51,3 +51,40 @@ Cuando desplegamos nuestras aplicaciones con Firebase Hosting necesitamos un arc
 * ignore: Muchos archivos y carpetas (el directorio node_modules, por ejemplo) los necesitamos para trabajar en entornos de desarrollo, no para desplegar nuestra aplicación, podemos omitirlos y ahorrarnos algo de tiempo al subir las diferentes versiones del proyecto.
 * redirects: Podemos configurar algunas rutas de nuestra aplicación para que apunten a algún sitio web o a otra parte de nuestra aplicación.
 * rewrites: Así como los redirects, podemos configurar algunas rutas o patrones de nuestra aplicación, pero en vez de cambiar la URL, vamos a seleccionar el archivo estático que debe aparecer en estas rutas especiales.
+
+```json
+{
+  "hosting": {
+    "public": "public", 
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "redirects": [
+      {
+        "source": "/posts",
+        "destination": "/",
+        "type": 301
+      }
+    ],
+    "rewrites": [ 
+      {
+        "source": "/**",
+        "destination": "/index.html"
+      }
+    ],
+    "headers": [ 
+      {
+        "source": "**/*.@(jpg|jpeg|gif|png)", 
+        "headers":[
+          {
+            "key": "Cache-Control",
+            "value": "max-age=7200"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
