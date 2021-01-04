@@ -10,3 +10,15 @@
 * Hosting: El sistema de Google Cloud para almacenar la información de nuestra página web.
 * Cloud Functions: Administración del código de backend necesario para desplegar nuestras aplicaciones a los servidores de Google Cloud.
 * Integraciones: Podemos conectar las funciones de Firebase a otros servicios de Google (Google Ads, Google Marketing Platform, entre otras) o incluso a servicios de terceros como Slack, Data Studio y BigQuery.
+
+## Firestore
+* Firestore es una base de datos NoSQL en formato JSON (guarda la información como documentos)
+* El formato JSON con super poderes, tenemos toda la flexibilidad para utilizar o no los atributos que necesitemos, podemos utilizar otros tipos de estructuras de datos pero al final siempre resulta en JSON
+* Tiene soporte de Google Cloud, es decir, es increíblemente escalable y se multiplica por diferentes regiones para mejorar el performance de nuestras aplicaciones
+* Cross Platform: Soporta y construye herramientas de desarrollo para todas las plataformas (mobile, web y backend)
+* Soporte offline
+* Operaciones por lotes, es decir, multiples updates, deletes y todo este tipo de operaciones al mismo tiempo 
+* Manejo de transacciones 
+* Manejo diferentes tipos de datos: string, number, array, object, boolean, nested objects, null
+* Se pueden crear subcolecciones.
+* Las consultas con el SDK son flexibles, expresivas y eficientes.
