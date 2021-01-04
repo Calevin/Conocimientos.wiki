@@ -22,3 +22,6 @@
 * Manejo diferentes tipos de datos: string, number, array, object, boolean, nested objects, null
 * Se pueden crear subcolecciones.
 * Las consultas con el SDK son flexibles, expresivas y eficientes.
+
+## Consultas en real time
+Las Consultas en real time son la capacidad de obtener la información de nuestra base de datos y actualizarla en nuestra aplicación cada vez que la modificamos desde cualquier sitio. A diferencia de otros servicios, Firebase notifica a nuestras aplicaciones cada vez que cambia la información la información que estamos consumiendo, así mejoramos la performance de nuestra aplicación porque no debemos consultar todo el tiempo a la base de datos.
