@@ -44,7 +44,7 @@ firebase init
 firebase deploy
 ```
 
-## Redirects, rewrites y headers
+### Redirects, rewrites y headers
 Cuando desplegamos nuestras aplicaciones con Firebase Hosting necesitamos un archivo firebase.json donde podemos configurar la siguiente información:
 
 * public: (obligatorio) indica la carpeta o directorio con nuestros archivos estáticos.
