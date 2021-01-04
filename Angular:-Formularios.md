@@ -104,3 +104,23 @@ export class MiComponenteReactivo {
     <input type="text" [formControl]="name">
 </label>
 ```
+
+## Usando el Form Builder
+```typescript
+// IMPORTARLO
+import { FormBuilder, FormGroup, Validators } from '@angular/forms';
+
+// INYECTARLO EN EL CONSTRUCTOR
+ constructor(private fb: FormBuilder) {}
+
+// USARLO:
+ngOnInit() {
+  this.user = this.fb.group({
+    name: ['', [Validators.required, Validators.minLength(2)]],
+      password: ['', Validators.required],
+      passwordRepeat: ['', Validators.required]
+  });
+}
+```
+
+[FormControl y FormGroup](https://codingpotions.com/angular-formularios)
