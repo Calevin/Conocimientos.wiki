@@ -26,5 +26,10 @@ ng build --prod
 ```
 <base href="">
 ```
- Revisar en app-routing.module.ts
+ Revisar en app-routing.module.ts el useHash: true
+```typescript
+@NgModule({
+  imports: [
+    RouterModule.forRoot( routes, { useHash: true } )
+  ], 
 ```
