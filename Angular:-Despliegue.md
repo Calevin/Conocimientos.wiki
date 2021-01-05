@@ -24,5 +24,7 @@ ng build --prod
 ```
  Revisar el index.html en
 ```
-<base href=""
+<base href="">
+```
+ Revisar en app-routing.module.ts
 ```
