@@ -22,3 +22,7 @@ ng build --prod
 ```
 ng build --prod
 ```
+ Revisar el index.html en
+```
+<base href=""
+```
