@@ -16,3 +16,9 @@ ng build --prod
 // en la carpeta dist se puede ver con se cambian los nombres
 // para prevenir que se usen versione cacheadas
 ```
+
+## Despliegue en servidor apache
+ Usar environment.prod.ts
+```
+ng build --prod
+```
