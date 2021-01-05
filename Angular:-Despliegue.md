@@ -8,3 +8,11 @@ ng build
 cd dist
 http-server -o
 ```
+
+## Prod
+ Primero modificar el archivo environment.ts a prod
+```
+ng build --prod
+// en la carpeta dist se puede ver con se cambian los nombres
+// para prevenir que se usen versione cacheadas
+```
