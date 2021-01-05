@@ -1,4 +1,4 @@
-## Generar carpeta dist
+## Pre Prod
 ```
 // crea carpeta dist 
 ng build
