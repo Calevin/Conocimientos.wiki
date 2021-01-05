@@ -339,3 +339,5 @@ https://platzi.com/desarrollo-angular/
 https://ed.team/especialidades/angular
 
 [Curso de Angular (arquitecturajava)](https://cursos.arquitecturajava.com/courses/enrolled/632582)
+
+[Tour of Heroes](https://angular.io/tutorial)
