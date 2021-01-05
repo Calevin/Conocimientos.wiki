@@ -1,4 +1,3 @@
-## Angular CLI
 ### Dry Run
 ```
 //muestro resultado de comando
