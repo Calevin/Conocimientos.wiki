@@ -40,6 +40,14 @@ fromEvent.subscribe(
 ```
 
 ## Observable
+### Comparación con promesas (JS EM6)
+* Trabajan con un flujo continuo de datos
+* Al fallar puedes ejecutar comandos y reintentar 
+* Se puede encadenar operadores adicionales (map, forEach, reduce, filter, etc)
+* Existen otros operadores potentes comos el retry o el replay
+* Pueden ser creados desde otras fuentes, como eventos
+* Son funciones a las cuales podemos suscribirnos en multiples lugares
+
 ### Funciones
 * next: Recibe un valor futuro
 * error: Recibe un error
