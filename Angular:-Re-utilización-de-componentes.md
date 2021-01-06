@@ -5,12 +5,20 @@
 --prop es la variable compartida
 <parent-component>
     <child-component [curso]="elCurso"></child-component>
+    <other-child-component [valor]="15"></other-child-component>
 </parent-component>
 ```
  Ahora la variable curso es capaz de ver la variable curso del componente padre
 ```typescript
+//child-component
 @Input()
 curso: Curso;
+```
+
+```typescript
+//other-child-component
+@Input('valor')
+progreso: number;
 ```
 
 ## Propiedad @Output y eventemitter
