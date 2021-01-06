@@ -24,11 +24,16 @@ progreso: number;
 ## Propiedad @Output y eventemitter
   En caso de una anidacion de componentes, el @Output (un decorador) permite pasar datos del componente hijo al componente padre
 ```html
---prop es la variable compartida
 <parent-component>
     <child-component [curso]="elCurso"
                      (eventoEnHijo)="metodoEnPadre($event)"></child-component>
 </parent-component>
+```
+ en child-component
+```html
+<button type="button" 
+  (click)="editarCurso("curso")>
+</button>
 ```
 child-component
 ```typescript
