@@ -1,5 +1,13 @@
-# Javascript: Promesas
+## Caracteristicas
  Sirven para ejecutar un codigo sin bloquear el hilo de la aplicacion
+
+## Comparación versus observables de RxJs:
+ 
+* Trabajan con un unico flujo de datos
+* Se usan con una unica data asincrona de respuesta
+* No son simple de cancelar
+
+
 
 ## Ejemplo
 ```javascript
