@@ -17,3 +17,9 @@ describe( 'Conjunto de test', () => {
   } 
 }); // Agrupar pruebas
 ```
+
+## Ciclo de vida
+* beforeAll()
+* beforeEach()
+* afterAll()
+* afterEach()
