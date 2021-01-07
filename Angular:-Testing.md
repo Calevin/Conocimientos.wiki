@@ -1,0 +1,4 @@
+## Correr test
+```
+ng test
+```
