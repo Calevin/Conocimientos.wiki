@@ -1,6 +1,9 @@
 ## Correr test
 ```
 ng test
+
+// Para ver cobertura
+ng test --code-coverage
 ```
  Jasmine ejecuta las pruebas en los archivos *.specs.ts
 
