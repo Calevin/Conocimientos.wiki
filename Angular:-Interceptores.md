@@ -27,7 +27,7 @@ export class MiInterceptor implements HttpInterceptor {
    {
       provide: HTTP_INTERCEPTORS,
       useClass: MiInterceptor,
-      multi: true
+      multi: true //para que este pendiente de todas las peticiones
    }
  ],
 ```
