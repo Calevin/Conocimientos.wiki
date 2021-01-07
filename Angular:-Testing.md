@@ -7,9 +7,13 @@ ng test
 ## Esqueleto test
 ```typescript
 
-describe( 'Conjunto de test' ); // Agrupar pruebas
+describe( 'Conjunto de test', () => {
+  it( 'Se espera string', () => {
+    // Se ejecuta metodo a testear
+    const retorno = funcionAtestear( 'mensaje');
 
-it( 'Test especifico' ) // Una prueba
-
-it( 'Otro test especifico' ) // Otra prueba
+    // Comprobacion
+    expect( typeof retorno ).toBe('string');
+  } 
+}); // Agrupar pruebas
 ```
