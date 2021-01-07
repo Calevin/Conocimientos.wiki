@@ -14,7 +14,16 @@ export class MiInterceptor implements HttpInterceptor {
   
   intercept(req: HttpRequest<any>, next: HttpHandler): Observable<HttpEvent<any>> {
         console.log('Paso por el interceptor');
-        return next.handle( req );
+
+        const headers = new HttpHeaders({
+          'token-usuario': 'ABCDEFGHIJK'
+        });
+
+        const reqClone = req.clone({
+          headers
+        });
+
+        return next.handle( reqClone );
   }
 }
 ```
