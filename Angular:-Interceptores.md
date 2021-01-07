@@ -23,7 +23,15 @@ export class MiInterceptor implements HttpInterceptor {
           headers
         });
 
-        return next.handle( reqClone );
+        return next.handle( reqClone )
+          .pipe(
+            catchError (this.manejarError ) // catchError es un operatros de RxJs
+          );
+  }
+
+  manejarError ( error: HttpErrorResponse ) {
+    console.log( 'ERROR');
+    return throwError( 'Error personalizado' );
   }
 }
 ```
