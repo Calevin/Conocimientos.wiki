@@ -45,3 +45,21 @@ describe( 'Conjunto de test', () => {
  // Se puede comprobar que un metodo haya sido llamado
  expect( espia ).toHaveBeenCalled();
 ```
+
+### Spy simular retorno
+ Con returnValue del spyOn se puede simular un retorno
+```typescript
+    it('Se agrega medico', () => {
+        expect( componente.medicos.length ).toEqual(0);
+
+        const medico = 'medAgregado';
+
+        const espia = spyOn( servicio, 'agregarMedico' )
+                        .and.returnValue( from( [ medico ]));
+
+        componente.agregarMedico(); // Aca se llama al metodo agregarMedico del servicio
+
+        expect( espia ).toHaveBeenCalled();
+        expect( componente.medicos.length ).toBeGreaterThan(0);
+    });
+```
