@@ -30,8 +30,10 @@ describe( 'Conjunto de test', () => {
 ## Spies
  Ejemplo de simular la respuesta de un metodo que retorna un array de string
 ```typescript
-  const medicos =  ['med1', 'med2', 'med3']
-  spyOn( servicio, 'getMedicos' ).and.callFake( () => {
+  const medicos =  ['med1', 'med2', 'med3'];
+
+  // guardo el spy en una variable para comprobar que se llamo
+  const espia = spyOn( servicio, 'getMedicos' ).and.callFake( () => {
     return medicos;
 });
 
@@ -40,4 +42,6 @@ describe( 'Conjunto de test', () => {
  // comprobacion
  expect( coso.medicos.length ).toBeGreaterThan(0);
 
+ // Se puede comprobar que un metodo haya sido llamado
+ expect( espia ).toHaveBeenCalled();
 ```
