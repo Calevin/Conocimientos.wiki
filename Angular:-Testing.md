@@ -79,3 +79,19 @@ describe( 'Conjunto de test', () => {
         expect( componente.mensajeError ).toBe(miError);
     });    
 ```
+### Spy simular confirmacion del usuario
+
+```typescript
+    it('Borrar simulando confirmacion', () => {
+        // Aca se simula que el usuario puse aceptar en el confirm
+        spyOn( window, 'confirm' ).and.returnValue(true);
+
+        const espia = spyOn( servicio, 'borrarMedico' )
+                        .and.returnValue( EMPTY );
+
+        componente.borrarMedico('1');
+
+        expect( espia ).toHaveBeenCalledWith('1');
+        
+    });
+```
