@@ -63,3 +63,19 @@ describe( 'Conjunto de test', () => {
         expect( componente.medicos.length ).toBeGreaterThan(0);
     });
 ```
+
+### Spy simular exception
+```typescript
+    it('Agregar devuelve error', () => {
+
+        const miError = 'Error test';
+
+        const espia = spyOn( servicio, 'agregarMedico' )
+                        .and.returnValue( throwError( miError ) );
+
+        componente.agregarMedico();
+
+        expect( espia ).toHaveBeenCalled();
+        expect( componente.mensajeError ).toBe(miError);
+    });    
+```
