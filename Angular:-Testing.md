@@ -26,3 +26,18 @@ describe( 'Conjunto de test', () => {
 * beforeEach()
 * afterAll()
 * afterEach()
+
+## Spies
+ Ejemplo de simular la respuesta de un metodo que retorna un array de string
+```typescript
+  const medicos =  ['med1', 'med2', 'med3']
+  spyOn( servicio, 'getMedicos' ).and.callFake( () => {
+    return medicos;
+});
+
+ coso.metodo(); //aca adentro se estaria llamando al servicio.getMedicos
+
+ // comprobacion
+ expect( coso.medicos.length ).toBeGreaterThan(0);
+
+```
