@@ -94,4 +94,17 @@ describe( 'Conjunto de test', () => {
         expect( espia ).toHaveBeenCalledWith('1');
         
     });
+
+    it('Borrar simulando NO confirmacion', () => {
+        // Aca se simula que el usuario puse NO aceptar en el confirm
+        spyOn( window, 'confirm' ).and.returnValue(false);
+
+        const espia = spyOn( servicio, 'borrarMedico' )
+                        .and.returnValue( EMPTY );
+
+        componente.borrarMedico('1');
+        // con el .not confirmamos que no se haya llamado al metodo
+        expect( espia ).not.toHaveBeenCalledWith('1');
+        
+    });
 ```
