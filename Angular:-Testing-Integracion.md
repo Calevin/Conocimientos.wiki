@@ -79,3 +79,52 @@ export class IncrementadorComponent implements OnInit {
 
     });
 ```
+
+## Evaluar contenido input (ejemplo esperar fixture)
+ Componente
+```typescript
+  cambiarValor( valor: number ) {
+
+    if ( this.progreso >= 100 && valor > 0 ) {
+      this.progreso = 100;
+      return;
+    }
+
+    if ( this.progreso <= 0 && valor < 0 ) {
+      this.progreso = 0;
+      return;
+    }
+
+    this.progreso = this.progreso + valor;
+
+    this.cambioValor.emit( this.progreso );
+
+  }
+```
+ HTML
+```html
+    <input #txtProgress 
+        type="number" 
+        class="form-control" 
+        name="progreso" 
+        [(ngModel)]="progreso" 
+        (ngModelChange)="onChanges($event)" 
+        min="1" max="100">
+```
+
+ Prueba
+```typescript
+    it( ' Mostrar input el valor nuevo', () => {
+
+        component.cambiarValor(5);
+
+        fixture.detectChanges(); // dispara la deteccion de cambios
+
+        fixture.whenStable().then( () => {
+            const input = fixture.debugElement.query( By.css('input') ).nativeElement;
+
+            expect( input.value ).toBe( '55' );
+    
+        })
+    });
+```
