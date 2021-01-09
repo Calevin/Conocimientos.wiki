@@ -128,3 +128,45 @@ export class IncrementadorComponent implements OnInit {
         })
     });
 ```
+
+## Confirmar que elementos HTML tengan eventos deseados
+ HTML
+```html
+    <span class="input-group-btn">
+    <button class="btn btn-primary" type="button" (click)="cambiarValor(-5)">
+        <i class="mdi mdi-minus"></i>
+    </button>
+  </span>
+
+    <input #txtProgress 
+        type="number" 
+        class="form-control" 
+        name="progreso" 
+        [(ngModel)]="progreso" 
+        (ngModelChange)="onChanges($event)" 
+        min="1" max="100">
+
+    <span class="input-group-btn">
+      <button class="btn btn-primary" type="button" (click)="cambiarValor(+5)">
+          <i class="mdi mdi-plus"></i>
+      </button>
+    </span>
+```
+ Prueba
+```typescript
+    it( ' Incrementar/Decrementar al hacer click', () => {
+
+        const botones: DebugElement[] = fixture.debugElement.queryAll( By.css('.btn-primary') );
+
+        expect( botones.length ).toBe(2);
+
+        botones[0].triggerEventHandler('click', null); // Se simula el click del primer boton
+
+        expect( component.progreso ).toBe(45);
+
+        botones[1].triggerEventHandler('click', null); // Se simula el click del segundo boton
+
+        expect( component.progreso ).toBe(50);
+        
+    });
+```
