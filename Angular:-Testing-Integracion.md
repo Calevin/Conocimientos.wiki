@@ -239,3 +239,20 @@ describe('AppComponent', () => {
   });
 });
 ```
+## Comprobar directiva routerLink
+ HTML
+```html
+<a routerLink="/medicos">Medicos</a>
+```
+ Prueba
+```typescript
+  it('Comprobar ruta medicos', () =>{
+    
+    const fixture = TestBed.createComponent( AppComponent );
+
+    const debugElement: DebugElement[] = fixture.debugElement.queryAll( By.directive( RouterLinkWithHref) );
+    console.log(debugElement[0].attributes );
+    expect( debugElement[0].attributes['routerLink'] ).toBe('/medicos');
+
+  });
+```
