@@ -170,3 +170,37 @@ export class IncrementadorComponent implements OnInit {
         
     });
 ```
+
+## Confirmar que elementos HTML cambian al ejecutar click
+ Prueba
+```typescript
+    it( ' Decrementar cambia leyenda', () => {
+        const botones: DebugElement[] = fixture.debugElement.queryAll( By.css('.btn-primary') );
+
+        expect( botones.length ).toBe(2);
+        
+        botones[0].triggerEventHandler('click', null); // Se simula el click del primer boton
+
+        fixture.detectChanges(); // dispara la deteccion de cambios
+
+        fixture.whenStable().then( () => {
+            const elem: HTMLElement = fixture.debugElement.query( By.css('h3') ).nativeElement;
+            expect( elem.innerHTML ).toContain( '45' );
+        });
+    }); 
+
+    it( ' Incrementar cambia leyenda', () => {
+        const botones: DebugElement[] = fixture.debugElement.queryAll( By.css('.btn-primary') );
+
+        expect( botones.length ).toBe(2);
+        
+        botones[1].triggerEventHandler('click', null); // Se simula el click del segundo boton
+
+        fixture.detectChanges(); // dispara la deteccion de cambios
+
+        fixture.whenStable().then( () => {
+            const elem: HTMLElement = fixture.debugElement.query( By.css('h3') ).nativeElement;
+            expect( elem.innerHTML ).toContain( '55' );
+        });
+    });
+```
