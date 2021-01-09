@@ -50,3 +50,32 @@ describe('Medico Component', () => {
     });
 });
 ```
+
+## Evaluar contenido dentro del html
+
+export class IncrementadorComponent implements OnInit {
+ Componente
+```typescript
+export class IncrementadorComponent implements OnInit {
+
+  @Input('nombre') leyenda: string = 'Leyenda';
+```
+ HTML
+```html
+<h3>
+    {{ leyenda }} - {{ progreso }}
+</h3>
+```
+ Prueba
+```typescript
+    it('Debe mostrar la leyenda', () => {
+        component.leyenda = 'Test';
+
+        fixture.detectChanges(); // dispara la deteccion de cambios
+
+        const elem: HTMLElement = fixture.debugElement.query( By.css('h3') ).nativeElement;
+
+        expect( elem.innerHTML ).toContain( 'Test' );
+
+    });
+```
