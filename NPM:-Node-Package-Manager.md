@@ -53,6 +53,27 @@ Para quedarnos en una sola versión eliminamos el caret.
 ```>```: Versión mayor a la indicada.
 ```>=```: Versión mayor o igual a la indicada.
 
+
+## Scripts
+ Los scripts NPM: Son comandos que podemos establecer para poder ejecutar desde la consola. Estos nos van a dar una serie de salidas según sea el caso.
+ Podemos crear la cantidad de scripts que necesitemos. Estos scripts van a poder correr de forma nativa dentro de nuestra terminal.
+```
+{
+  "name": "MyApp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "mocha --recursive ./tests/",
+    "test:watch": "npm run test -- -w",
+    "start": "nodemon --inspect ./app.js",
+    "build": "rm -rf ./dist/ && gulp build"
+  }
+}```
+
+### Comandos
+```npm run```: Muestra los scripts incluidos en el package.json
+
 ## Link
 https://nodejs.org/es/
 
