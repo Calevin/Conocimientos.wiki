@@ -78,7 +78,7 @@ Para quedarnos en una sola versión eliminamos el caret.
 ```npm run```: Muestra los scripts incluidos en el package.json
 
 ## Soluciones de problemas
-```npm cache clear --force```
+```npm cache clear --force```: limpiar el cache
 
 ```npm cache verify```: Para verificar que verdaderamente se borro podemos usar
 
