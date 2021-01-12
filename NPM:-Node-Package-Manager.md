@@ -1,4 +1,7 @@
-## Comandos
+
+```npm run <comando> --dd```: Correr comando en modo verbose
+
+## Inicializacion
 
 ```npm init```:  Crea el package.json
 
@@ -73,6 +76,11 @@ Para quedarnos en una sola versión eliminamos el caret.
 
 ### Comandos
 ```npm run```: Muestra los scripts incluidos en el package.json
+
+## Soluciones de problemas
+```npm cache clear --force```
+
+```npm cache verify```: Para verificar que verdaderamente se borro podemos usar
 
 ## Link
 https://nodejs.org/es/
