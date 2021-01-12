@@ -78,7 +78,8 @@ Para quedarnos en una sola versión eliminamos el caret.
     "start": "nodemon --inspect ./app.js",
     "build": "rm -rf ./dist/ && gulp build"
   }
-}```
+}
+```
 
 ### Comandos
 ```npm run```: Muestra los scripts incluidos en el package.json
