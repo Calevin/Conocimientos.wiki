@@ -82,6 +82,11 @@ Para quedarnos en una sola versión eliminamos el caret.
 
 ```npm cache verify```: Para verificar que verdaderamente se borro podemos usar
 
+## Rimraf paquete 
+ Paquete que sirve para borrar carpeta node_modules de manera segura
+```npm install -g rimraf```
+
+
 ## Link
 https://nodejs.org/es/
 
