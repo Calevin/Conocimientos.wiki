@@ -56,6 +56,10 @@ Para quedarnos en una sola versión eliminamos el caret.
 ```>```: Versión mayor a la indicada.
 ```>=```: Versión mayor o igual a la indicada.
 
+## Auditoria
+```npm audit```: Revisar las vulnerabilidades
+
+```npm audit fix```: En caso de tener vulnerabilidades
 
 ## Scripts
  Los scripts NPM: Son comandos que podemos establecer para poder ejecutar desde la consola. Estos nos van a dar una serie de salidas según sea el caso.
