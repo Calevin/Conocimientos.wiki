@@ -61,6 +61,8 @@ Para quedarnos en una sola versión eliminamos el caret.
 
 ```npm audit fix```: En caso de tener vulnerabilidades
 
+```npm audit --json```: Para poder generar un documento json, donde está la información un poco más detallada
+
 ## Scripts
  Los scripts NPM: Son comandos que podemos establecer para poder ejecutar desde la consola. Estos nos van a dar una serie de salidas según sea el caso.
  Podemos crear la cantidad de scripts que necesitemos. Estos scripts van a poder correr de forma nativa dentro de nuestra terminal.
