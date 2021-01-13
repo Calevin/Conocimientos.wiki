@@ -31,4 +31,7 @@ console.log('Hola mundo');
 5. Se ejecuta
 6. Se cierra el proceso
 
- 
+### Desventajas del monohilo
+* Si no se manejan bien los errores y uno rompe, ya no continua con los procesos posteriores
+* Hay que estar pendiente de todo el código
+
