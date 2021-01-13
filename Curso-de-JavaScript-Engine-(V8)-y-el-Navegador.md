@@ -10,3 +10,5 @@
 * (2010) Framework
 * (2016) ES6
 
+## ECMAScript
+ Es una especificación estandarizada por Ecma International. Fue creado para estandarizar JavaScript y para ayudar a fomentar múltiples implementaciones independientes. 
