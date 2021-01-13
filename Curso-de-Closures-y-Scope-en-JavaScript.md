@@ -99,21 +99,17 @@ anonima 11
 ### Cómo crear variables privadas con closures
 ```javascript
 const person = () => {
-  let name = 'Name'
-
+  let saveName = "Name";
   return {
-    get name () {
-      return name
+    getName: () => saveName,
+    setName: (name) => {
+      saveName = name;
     },
+  };
+};
 
-    set name (value) {
-      name = value
-    }
-  }
-}
-
-const newPerson = person()
-console.log(newPerson.name)
-newPerson.name = 'Jousmo'
-console.log(newPerson.name)
+const newPerson = person();
+console.log(newPerson.getName());
+newPerson.setName('Edward');
+console.log(newPerson.getName());
 ```
