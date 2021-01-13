@@ -48,3 +48,8 @@ let web = process.env.APELLIDO|| 'Sin apellido';
 console.log('Hola '+ nombre);
 console.log('Mi web es '+ web);
 ```
+
+## Utilidades
+[Demonio para re-compilar código en caliente: nodemon](https://nodemon.io/)
+
+[Similar a nodemon pero para prod: PM2](https://pm2.keymetrics.io/)
