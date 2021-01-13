@@ -29,7 +29,8 @@ Este motor fue desarrollado por Google para Google Chrome y su primera versión 
 * V8.NET
 * Electron desktop application framework
 
-### Profundizando
+### Paso a paso
+
 * Una vez el motor recibe un archivo JS genera un Global enviroment
 * En el Global enviroment se genera un Global object llamado **window**
 * También se genera una variable **this**, **this** depende del contexto, en el entorno global **this** es igual al objeto global (a window)
@@ -38,6 +39,12 @@ Este motor fue desarrollado por Google para Google Chrome y su primera versión 
 * Una vez se tiene el AST, el motor lo pasa al interpreter para retornar bytecode
 * Si en la interpretación del AST ve mucho código que se repite y que se puede optimizar entra el profiler (Monitor), optimiza el código y lo regresa compilado como bytecode. **En este paso se da el hoisting**
 
+### Hoisting
+
+* Si llamamos una variable antes de ser declarada, el compiler crea la variable en la memory heap y la inicializa como undefined
+* En el caso de las funciones es distinto, primero mandamos a llamar a las funciones antes de ejecutarlas.
+* El hoisting a veces funciona pero no tenemos control de las variables que se van a cambiar
+* Si llamamos a una constante (const) antes de inicializar retorna un error de tipo: Uncaught ReferenceError, que corresponde a variables que son referenciadas pero no pudieron ser capturadas
 
 ### Links
 [Evolución de la web](http://www.evolutionoftheweb.com/?hl=es)
