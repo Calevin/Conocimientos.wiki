@@ -35,3 +35,16 @@ console.log('Hola mundo');
 * Si no se manejan bien los errores y uno rompe, ya no continua con los procesos posteriores
 * Hay que estar pendiente de todo el código
 
+## Variables de entorno
+ Ejemplo ejecución 
+```
+NOMBRE=Sebas APELLIDO=Barreto node conceptos/entorno.js
+```
+ Codigo
+```javascript
+let nombre = process.env.NOMBRE || 'Sin nombre';
+let web = process.env.APELLIDO|| 'Sin apellido';
+
+console.log('Hola '+ nombre);
+console.log('Mi web es '+ web);
+```
