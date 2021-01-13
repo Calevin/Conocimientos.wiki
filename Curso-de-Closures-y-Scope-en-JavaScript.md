@@ -67,19 +67,31 @@ El ámbito léxico es cuando las funciones se ejecutan utilizando la cadena del 
 Esto significa que podemos acceder al valor "count" dentro de la función porque es el alcance donde está asignado.
 ```javascript
 const buildCount = i => {
-  let count = i;
-  const displayCount = () => {
-    console.log(count++);
+    console.log('iniciando buildCount');
+
+    let count = i;
+    const displayCount = () => {
+      console.log('anonima', count++);
+    };
+    return displayCount;
   };
-  return displayCount;
-};
-
-const myCount = buildCount(1);
-myCount(); // 1
-myCount(); // 2
-myCount(); // 3
-
-const myOtherCount = buildCount(10);
-myOtherCount(); // 10
-myOtherCount(); // 11
+  
+  const myCount = buildCount(1);
+  myCount(); // 1
+  myCount(); // 2
+  myCount(); // 3
+  
+  const myOtherCount = buildCount(10);
+  myOtherCount(); // 10
+  myOtherCount(); // 11
+```
+ Resultado:
+```
+iniciando buildCount
+anonima 1
+anonima 2
+anonima 3
+iniciando buildCount
+anonima 10
+anonima 11
 ```
