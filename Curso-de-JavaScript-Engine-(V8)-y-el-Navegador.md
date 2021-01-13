@@ -61,6 +61,10 @@ _Los valores primitivos son almacenados en algo llamado Call Stack_
 * Una vez que se van ejecutando las tareas se van retirando de la pila
 * Al ejecutar todas las tareas se retira el Global object.
 
+_Se puede ver en las Chrome Dev Tools_
+[Video de Sasha](https://www.youtube.com/watch?v=ygA5U7Wgsg8&feature=youtu.be)
+
+
 
 ### Links
 [Evolución de la web](http://www.evolutionoftheweb.com/?hl=es)
