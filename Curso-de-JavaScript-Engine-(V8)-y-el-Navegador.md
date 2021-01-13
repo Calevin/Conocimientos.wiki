@@ -23,6 +23,12 @@ V8 es un motor open-source escrito en C++ para compilar JavaScript y WebAssembly
 
 Este motor fue desarrollado por Google para Google Chrome y su primera versión vio la luz en 2008 junto con la primera versión del navegador.
 
+ Es usado por: 
+* Chrome (y otros navegadores basados en Chromiun como Brave, Opera, Vivaldi and Microsoft Edge) 
+* Node.js runtime environment
+* V8.NET
+* Electron desktop application framework
+
 ### Links
 [Evolución de la web](http://www.evolutionoftheweb.com/?hl=es)
 [JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-the-javascript-engine-4cdf)
