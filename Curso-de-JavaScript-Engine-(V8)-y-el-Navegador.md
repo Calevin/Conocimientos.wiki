@@ -14,7 +14,7 @@
  Es una especificación estandarizada por Ecma International. Fue creado para estandarizar JavaScript y para ayudar a fomentar múltiples implementaciones independientes. 
 
 ## JavaScript Engine
- Es el motor de JS (corre en el navegador) su función es interpretar el código JavaScript y convertirlo a Machine Code para que la máquina pueda entenderlo.
+ Es el motor de JS (corre en el navegador) su función es **interpretar** el código JavaScript y **compilarlo** a Machine Code para que la máquina pueda entenderlo.
 
  El proceso se hace mediante **Just in time compiler**: compilación en tiempo real.
 
