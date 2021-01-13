@@ -27,11 +27,11 @@ fetchData(API, (error1, data1) => {
         // si hubo error, lo retornamos
         if(error3) return console.error(error3);
         
-        // mostramos los resultados :) 
+        // mostramos los resultados
         console.log('RESULTADOS:');
-        console.log(data1.info.count);
-        console.log(data2.name);
-        console.log(data3.dimension);
+        console.log('COUNT: ', data1.info.count);
+        console.log('NAME: ', data2.name);
+        console.log('DIMENSION: ', data3.dimension);
       });
     });
   });
