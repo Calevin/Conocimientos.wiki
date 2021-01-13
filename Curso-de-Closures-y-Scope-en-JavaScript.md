@@ -1,13 +1,13 @@
 ## Tipos de declaraciones
+**Si se asigna una variable dentro de una función sin las palabras reservadas será una variable global.**
+
+**Es una mala práctica crear una variable sin las palabras reservadas: var, let y const.**
+
 ### Var
-Con ```var``` podemos re-declarar una variable pero es una mala práctica. Mientras que con con ```let``` y ```const``` no podemos.
+Con ```var``` podemos re-declarar una variable por lo que es una mala práctica su uso.
 
 ### Let
 El uso de let controla que no se pueda re-declarar una variable del mismo block scope pero si permite reasignar un valor.
-
-**Si se asigna una variable dentro de una función sin las palabras reservadas será una variable global.**
-
-_Es una mala práctica crear una variable sin las palabras reservadas: var, let y const._
 
 ### Const
 
