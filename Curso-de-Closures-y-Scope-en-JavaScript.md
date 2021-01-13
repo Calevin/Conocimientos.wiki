@@ -37,5 +37,25 @@ Otro ejemplo sería declarar un objeto literal con const. Podemos añadir nuevas
  Se refiere a que una función puede acceder a una función o variable fuera de ella. Cada nivel interno puede acceder a sus niveles externos hasta poder alcanzarlas. El interprete de JavaScript busca la definición de la variable de adentro para afuera, hasta que la encuentra. Si esta definida varias veces, usa la que este mas cerca. 
 
 ## Closure
+```javascript
+const moneyBox = () => {
+    let saveCoins = 0;
+    const countCoins = (coins) => {
+        saveCoins += coins;
+        console.log(`MoneyBox: ${saveCoins}`);
+    }
+
+    return countCoins;
+};
+
+let myMoneyBox = moneyBox();
+
+myMoneyBox(4);
+
+myMoneyBox(6);
+
+myMoneyBox(10);
+```
+
  **Closure es la combinación de una función y el ámbito léxico donde ha sido declarada dicha función (el Closure recuerda en el ámbito que a sido creado)**
  Una clausura permite acceder al ámbito de una función exterior desde una función interior. En JavaScript, las clausuras se crean cada vez que una función es creada.
