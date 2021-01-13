@@ -1,0 +1,12 @@
+## Cronologia
+
+* (1995) Mocha
+* (1995) LiveScript
+* (1995) JavaScript
+* (1995) JScript (Microsoft)
+* (1997) ECMA
+* (2008) V8
+* (2009) Node.js
+* (2010) Framework
+* (2016) ES6
+
