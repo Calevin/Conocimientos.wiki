@@ -1,4 +1,4 @@
-## Cronologia
+### Cronologia
 
 * (1995) Mocha
 * (1995) LiveScript
@@ -10,13 +10,18 @@
 * (2010) Framework
 * (2016) ES6
 
-## ECMAScript
+### ECMAScript
  Es una especificación estandarizada por Ecma International. Fue creado para estandarizar JavaScript y para ayudar a fomentar múltiples implementaciones independientes. 
 
-## JavaScript Engine
+### JavaScript Engine
  Es el motor de JS (corre en el navegador) su función es **interpretar** el código JavaScript y **compilarlo** a Machine Code para que la máquina pueda entenderlo.
 
  El proceso se hace mediante **Just in time compiler**: compilación en tiempo real.
+
+### V8, el JavaScript Engine de Chrome
+V8 es un motor open-source escrito en C++ para compilar JavaScript y WebAssembly en código máquina. Esto quiere decir que traduce JavasScript a un código puramente digital capaz de ser interpretado por la CPU donde se ejecuta.
+
+Este motor fue desarrollado por Google para Google Chrome y su primera versión vio la luz en 2008 junto con la primera versión del navegador.
 
 ### Links
 [Evolución de la web](http://www.evolutionoftheweb.com/?hl=es)
