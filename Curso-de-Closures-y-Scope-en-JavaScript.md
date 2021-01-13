@@ -59,3 +59,27 @@ myMoneyBox(10);
 
  **Closure es la combinación de una función y el ámbito léxico donde ha sido declarada dicha función (el Closure recuerda en el ámbito que a sido creado)**
  Una clausura permite acceder al ámbito de una función exterior desde una función interior. En JavaScript, las clausuras se crean cada vez que una función es creada.
+
+## Ámbito léxico en closures
+
+El ámbito léxico es cuando las funciones se ejecutan utilizando la cadena del alcance donde estaban vigente en su momento.
+
+Esto significa que podemos acceder al valor "count" dentro de la función porque es el alcance donde está asignado.
+```javascript
+const buildCount = i => {
+  let count = i;
+  const displayCount = () => {
+    console.log(count++);
+  };
+  return displayCount;
+};
+
+const myCount = buildCount(1);
+myCount(); // 1
+myCount(); // 2
+myCount(); // 3
+
+const myOtherCount = buildCount(10);
+myOtherCount(); // 10
+myOtherCount(); // 11
+```
