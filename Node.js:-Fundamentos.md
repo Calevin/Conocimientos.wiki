@@ -69,4 +69,7 @@ pm2 status
 
 // Ver logs
 pm2 log
+
+// Stopear (puede recibir el ID del proceso o el nombre del archivo)
+pm2 stop
 ```
