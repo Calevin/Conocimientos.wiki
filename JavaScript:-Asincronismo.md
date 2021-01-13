@@ -7,7 +7,7 @@ _Consider a classic use of JavaScript handling a click event in the web browser.
 
 https://blog.weatherops.com/making-use-of-inversion-of-control-in-javascript
 
-## Comparando callback vs promesas
+## Comparando callback vs promesas vs async/await
  Usando **Callbacks** (se anidan 3 fetchData, callbacks hell)
 ```javascript
 // primera llamada: buscamos la lista de personajes
