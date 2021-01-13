@@ -46,6 +46,14 @@ Este motor fue desarrollado por Google para Google Chrome y su primera versión 
 * El hoisting a veces funciona pero no tenemos control de las variables que se van a cambiar
 * Si llamamos a una constante (const) antes de inicializar retorna un error de tipo: Uncaught ReferenceError, que corresponde a variables que son referenciadas pero no pudieron ser capturadas
 
+### Memory Heap
+ Donde se van a almacenar los valores de las variables y las funciones.
+
+### Call Stack
+ Los valores primitivos son almacenados en algo llamado Call Stack.
+
+
+
 ### Links
 [Evolución de la web](http://www.evolutionoftheweb.com/?hl=es)
 [JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-the-javascript-engine-4cdf)
