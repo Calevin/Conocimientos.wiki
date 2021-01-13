@@ -29,6 +29,16 @@ Este motor fue desarrollado por Google para Google Chrome y su primera versión 
 * V8.NET
 * Electron desktop application framework
 
+### Profundizando
+* Una vez el motor recibe un archivo JS genera un Global enviroment
+* En el Global enviroment se genera un Global object llamado **window**
+* También se genera una variable **this**, **this** depende del contexto, en el entorno global **this** es igual al objeto global (a window)
+* Después de generado el entorno global, comienza a correr nuestro código en el contexto de ejecución, a través de un stack de tareas
+* Una vez que el motor comienza a interactuar con el navegador, genera un parseo del documento completo, para encontrar las keywords y las pasa al AST (abstract syntax tree). Ver: [AST Explorer](https://astexplorer.net/)
+* Una vez se tiene el AST, el motor lo pasa al interpreter para retornar bytecode
+* Si en la interpretación del AST ve mucho código que se repite y que se puede optimizar entra el profiler (Monitor), optimiza el código y lo regresa compilado como bytecode. **En este paso se da el hoisting**
+
+
 ### Links
 [Evolución de la web](http://www.evolutionoftheweb.com/?hl=es)
 [JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-the-javascript-engine-4cdf)
