@@ -19,3 +19,9 @@ _Es una mala práctica crear una variable sin las palabras reservadas: var, let 
 | function scope    | SI    | SI  | SI  |
 | block scope       | SI    | SI  | NO  |
 | puede reasignarse | NO    | SI  | SI  |
+
+### El Local Scope
+ Se refiere a la variable o función que esta dentro de un bloque o función especifica. Solo se pueden acceder a ellas (ejecutar o llamar) dentro del entrono en donde conviven.
+
+### El ámbito léxico
+ Se refiere a que una función puede acceder a una función o variable fuera de ella. Cada nivel interno puede acceder a sus niveles externos hasta poder alcanzarlas. El interprete de JavaScript busca la definición de la variable de adentro para afuera, hasta que la encuentra. Si esta definida varias veces, usa la que este mas cerca. 
