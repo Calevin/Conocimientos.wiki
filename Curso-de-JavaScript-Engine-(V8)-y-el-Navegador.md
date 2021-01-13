@@ -12,3 +12,8 @@
 
 ## ECMAScript
  Es una especificación estandarizada por Ecma International. Fue creado para estandarizar JavaScript y para ayudar a fomentar múltiples implementaciones independientes. 
+
+### Links
+[Evolución de la web](http://www.evolutionoftheweb.com/?hl=es)
+[JavaScript Visualized](https://dev.to/lydiahallie/javascript-visualized-the-javascript-engine-4cdf)
+
