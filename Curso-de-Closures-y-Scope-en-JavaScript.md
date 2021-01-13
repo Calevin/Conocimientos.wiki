@@ -1,9 +1,5 @@
-## Scope
-
-* Scope: Es el alcance que va a tener una variable dentro del código.
-
-* Global Scope : No están dentro de funciones o bloques, por lo tanto se puede acceder a ellas de manera global.
-
+## Tipos de declaraciones
+### Var
 Con ```var``` podemos re-declarar una variable pero es una mala práctica. Mientras que con con ```let``` y ```const``` no podemos.
 
 ### Let
@@ -12,6 +8,20 @@ El uso de let controla que no se pueda re-declarar una variable del mismo block 
 **Si se asigna una variable dentro de una función sin las palabras reservadas será una variable global.**
 
 _Es una mala práctica crear una variable sin las palabras reservadas: var, let y const._
+
+### Const
+
+Las variables declaradas con la palabra reservada const no pueden ser re-declaradas o reasignadas. Pero su valor puede ser mutado.
+
+Por ejemplo: Tenemos un array declarado con const. Podemos agregar o eliminar elementos del arreglo usando métodos como push() o pop().
+
+Otro ejemplo sería declarar un objeto literal con const. Podemos añadir nuevas propiedades o modificar el valor de sus propiedades.
+
+## Scope
+
+* Scope: Es el alcance que va a tener una variable dentro del código.
+
+* Global Scope : No están dentro de funciones o bloques, por lo tanto se puede acceder a ellas de manera global.
 
 | Keyword           | const | let | var |
 |-------------------|-------|-----|-----|
