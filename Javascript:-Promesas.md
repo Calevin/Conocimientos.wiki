@@ -37,3 +37,9 @@ retirarDinero(500)
   .then( montoActual => console.log( montoActual) );
   .catch( err => console.warn( err ) );
 ```
+### Ejecutar varias promesas
+```javascript
+Promise.all([promesaUno(), promesaDos()])
+ .then( response => {
+  console.log('Respuestas (es un arreglo)', response});
+```
