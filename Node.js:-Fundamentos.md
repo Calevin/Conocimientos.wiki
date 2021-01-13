@@ -17,3 +17,18 @@
 * Event Loop: Se encarga de resolver los eventos ultra rápidos que llegan desde el Event Queue. En caso de no poder resolverse rápido, enviá el evento al Thread Pool.
 
 * Thread Pool: Se encarga de gestionar los eventos de forma asíncrona. Una vez terminado lo devuelve al Event Loop. El Event Loop vera si lo pasa a Event Queue o no. **Esta es la diferencia claves de otros lenguajes del lado del servidor, como PHP, Java, etc, que por defecto son sincronos**. Thread Pool levanta un hilo nuevo para cada proceso/evento .
+
+## Monohilo: implicaciones en diseño y seguridad
+ Que pasa al ejecutar un 
+```javascript
+console.log('Hola mundo');
+```
+
+1. Va a abrirse un proceso, ese proceso es un proceso de node
+2. Interpreta todo el archivo
+3. Lo Convierte a código maquina
+4. Prepara todo lo que necesita para ejecutarse
+5. Se ejecuta
+6. Se cierra el proceso
+
+ 
