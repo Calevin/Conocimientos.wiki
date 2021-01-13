@@ -60,7 +60,7 @@ myMoneyBox(10);
  **Closure es la combinación de una función y el ámbito léxico donde ha sido declarada dicha función (el Closure recuerda en el ámbito que a sido creado)**
  Una clausura permite acceder al ámbito de una función exterior desde una función interior. En JavaScript, las clausuras se crean cada vez que una función es creada.
 
-## Ámbito léxico en closures
+### Ámbito léxico en closures
 
 El ámbito léxico es cuando las funciones se ejecutan utilizando la cadena del alcance donde estaban vigente en su momento.
 
@@ -94,4 +94,26 @@ anonima 3
 iniciando buildCount
 anonima 10
 anonima 11
+```
+
+### Cómo crear variables privadas con closures
+```javascript
+const person = () => {
+  let name = 'Name'
+
+  return {
+    get name () {
+      return name
+    },
+
+    set name (value) {
+      name = value
+    }
+  }
+}
+
+const newPerson = person()
+console.log(newPerson.name)
+newPerson.name = 'Jousmo'
+console.log(newPerson.name)
 ```
