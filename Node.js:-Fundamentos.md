@@ -51,5 +51,18 @@ console.log('Mi web es '+ web);
 
 ## Utilidades
 [Demonio para re-compilar código en caliente: nodemon](https://nodemon.io/)
+```
+nodemon codigo.js
+```
 
+### PM2
 [Similar a nodemon pero para prod: PM2](https://pm2.keymetrics.io/)
+```
+npm install pm2 -g
+
+pm2 start
+
+pm2 status
+
+pm2 log
+```
