@@ -58,11 +58,15 @@ nodemon codigo.js
 ### PM2
 [Similar a nodemon pero para prod: PM2](https://pm2.keymetrics.io/)
 ```
+// Instalacion
 npm install pm2 -g
 
+// Levantar app
 pm2 start
 
+// Para ver que tenemos corriendo
 pm2 status
 
+// Ver logs
 pm2 log
 ```
