@@ -73,3 +73,8 @@ pm2 log
 // Stopear (puede recibir el ID del proceso o el nombre del archivo)
 pm2 stop
 ```
+
+## Debugger
+```
+node --inspect modulos/mi-http.js
+```
