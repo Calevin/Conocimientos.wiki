@@ -86,62 +86,6 @@ function borrar(ruta, cb) {
 // veces: 1
 ```
 
-## Errores (try / catch)
- Cuando se genera un error, node propaga el error hacia arriba, hasta que esta es caputado. si el error no se captura node se detiene.
-```javascript
-const badfunction = () => 5 + z;
-try {
-    badfunction()
-} catch (error) {
-    console.log('bad function ha fallado')
-    console.error(error.message)
-}
-console.log('continuamos...')
-```
- Asíncrono
-```javascript
-function serompeASYNC(callback) {
-
-    setTimeout(function () {
-        try {
-            return z+3;
-        } catch (error) {
-            console.log('error funcion asincrona');
-
-            // "RETORNO"
-            callback(error);
-        }
-    },1000);
-}
-
-serompeASYNC( function (error) {
-   console.log('Manejo Error', error.message);
-} );
-```
-
-### Procesos hijo
- En node podemos crear procesos hijos (Child Process) que ejecuten cualquier acción de nuestro sistema operativo, como si nos encontráramos en la linea de comandos.
-
-Podemos llamar a exec para ejecuciones sencillas:
-```javascript
-const { exec } = require('child_process')
-
-exec('ls -la', (err, stdout) => {
-    (err) ?
-    console.log(err) :
-    console.log(stdout)
-})
-```
-
-Podemos llamar a spawn para obtener el proceso: La ventaja de este enfoque es que obtienes mayor control del proceso, y del estado en el que se encuentra
-```javascript
-const { spawn } = require('child_process')
-const myprocess = spawn('ls')
-
-process.stdout.on("data", data => console.log(data.toString()));
-process.on("exit", () => console.log("process end"));
-```
-
 ### HTTP
  Node nos ofrece el modulo HTTP el cual nos permite principalmente crear un servidor en nuestro computador.
 En este modulo encontraremos todo lo necesario que necesitamos para crear un sistema de rutas, que responderá cada ruta, los header que podrá mandar, etc.
@@ -217,54 +161,6 @@ const SIZE = 1024;
 function kb(bytes) { return bytes / SIZE }
 function mb(bytes) { return kb(bytes) / SIZE }
 function gb(bytes) { return mb(bytes) / SIZE }
-```
-
-## Process
-[Documentacion Process events](https://nodejs.org/dist/latest-v12.x/docs/api/process.html)
-
-El objecto process es una instancia de EventEmitter; podemos suscribirnos a el para escuchar eventos de node.
-
-### UncaughtException
- Permite capturar cualquier error que no fue caputurado previamente. Esto evita que Node cierre todos los hijos al encontrar un error no manejado.
-```javascript
-process.on('uncaughtException', (error, origen) => console.log(error, origen));
-```
-
-### unhandleRejection
- Como el anterior pero para promesas que no se catcheados
-
-### exit
- Se ejecuta cuando node detiene el eventloop y cierra su proceso principal.
-```javascript
-process.on('exit', () => console.log('Adios'));
-```
-
-### beforeExit
-```javascript
-process.on('beforeExit', () => console.log('El proceso va a terminar'));
-```
-
-### Args
-Algo muy interesante que también se puede hacer con process es tomar argumentos que le pases al ejecutar el programa. Por ejemplo si ejecutás:
-```
-node process.js "Sebastian Ezequiel" Barreto 33
-```
-
-Al invocar en mi código a process.argv, este almacenará un array cuyo dos primeros valores siempre serán:
-
-1. La ruta absoluta donde está instalado Node en tu sistema.
-2. La ruta absoluta del archivo que estamos ejecutando con Node.
-3. Y el resto de los índices se irán ocupando con los valores que le pasamos en orden. En el ejemplo que di serían:
-
-* “Sebastian Ezequiel”
-* “Barreto ”
-* “33”
-```javascript
-const [, , nombres, apellido, edad] = process.argv;
-
-console.log(nombres);   //Imprimirá "Sebastian Ezequiel”"
-console.log(apellido);  //Imprimirá "Barreto "
-console.log(edad);      //Imprimirá "33"
 ```
 
 ## Require e Import
@@ -398,23 +294,3 @@ for (let i = 0; i< abc.length; i++){
 console.log(abc);
 console.log(abc.toString())
 ```
-
-### Streams
-Las Streams son colecciones de datos, como matrices o cadenas. La diferencia es que las transmisiones pueden no estar disponibles de una vez y no tienen que caber en la memoria. Esto hace que las transmisiones sean realmente poderosas cuando se trabaja con grandes cantidades de datos, o datos que provienen de una fuente externa o un fragmento a la vez.
-
-Los streams son puntos de lectura de Buffers, con estos podemos declarar que acciones ejecutar cuando se recibe un buffer. Existen tres tipos de streams, stream de lectura, de escritura y de lectura y escritura.
-```javascript
-const fs = require('fs');
-const server = require('http').createServer();
-
-server.on('request', (req, res) => {
-  const src = fs.createReadStream('./big.file');
-  src.pipe(res);
-});
-
-server.listen(8000);
-```
-Cuando un cliente solicita ese archivo grande, lo transmitimos un fragmento a la vez, lo que significa que no lo almacenamos en la memoria intermedia.
-
-[Understanding Streams in Node.js](https://nodesource.com/blog/understanding-streams-in-nodejs)
-[Qué son los Streams en NodeJS, cómo podemos usar streams para comunicar un flujo de información de un lugar a otro.](https://desarrolloweb.com/articulos/streams-nodejs.html)
