@@ -98,3 +98,23 @@ try {
 }
 console.log('continuamos...')
 ```
+ Asincrono
+```javascript
+function serompeASYNC(callback) {
+
+    setTimeout(function () {
+        try {
+            return z+3;
+        } catch (error) {
+            console.log('error funcion asincrona');
+
+            // "RETORNO"
+            callback(error);
+        }
+    },1000);
+}
+
+serompeASYNC( function (error) {
+   console.log('Manejo Error', error.message);
+} );
+```
