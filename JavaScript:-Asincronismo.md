@@ -1,11 +1,26 @@
 ## Callback
- Es una función que al crearla le pasamos como parámetro otra función 
+ Una funcion callback es una función que es pasada como argumento a otra funcion, para ser llamada(called back) en otro momento.
+La función que recibe como argumento otras funciones es denominada funcion de orden superior (higher-order function), esta contiene la logica correspondiente para ejecutar adecuadamente la funcion callback.
+
+En el siguiente codigo
+```javascript
+// setTimeout es una higher-order function y console.log es una callback function 
+setTimeout(function(){
+	console.log('Hello');
+}, 
+```
 
  Es un tipo de Inversion de Control
 
 _Consider a classic use of JavaScript handling a click event in the web browser. By using Inversion of Control, the program can delegate some responsibility to the browser. Instead of having to check if a click event has happened periodically, a piece of JavaScript code can be given to the browser to run after the event occurs. This coding is usually referred to as a callback function. Notice that the developer does not have a firm idea of what order the code will run in before it is executed. The order is dependent on when the user clicks on an element on the page._
 
 https://blog.weatherops.com/making-use-of-inversion-of-control-in-javascript
+
+## Callback Hell
+Los callback Hell se dan cuando empiezo a pasar una función como parámetro que a su vez llama a otra función como parámetro, y así hasta n.
+Una estrategia para trabajar con estas estructuras lógicas tan monolíticas es usar estructuras de control y funciones recursivas.
+
+Las funciones recursivas se llaman así mismas y mediante la estructura de control le digo cuantas veces voy a necesitar llamar la función así misma
 
 ## Comparando callback vs promesas vs async/await
  Usando **Callbacks** (se anidan 3 fetchData, callbacks hell)
