@@ -141,3 +141,34 @@ const myprocess = spawn('ls')
 process.stdout.on("data", data => console.log(data.toString()));
 process.on("exit", () => console.log("process end"));
 ```
+
+### HTTP
+ Node nos ofrece el modulo HTTP el cual nos permite principalmente crear un servidor en nuestro computador.
+En este modulo encontraremos todo lo necesario que necesitamos para crear un sistema de rutas, que responderá cada ruta, los header que podrá mandar, etc.
+Uno de los métodos principales de este modulo es createServer, el cual nos permitirá abrir un puerto para crear el servidor.
+
+```javascript
+const http = require('http');
+
+http.createServer(router).listen(3000);
+
+function router(req, res) {
+    console.info('Nueva Petición');
+    console.log(req.url);
+    res.writeHead(200, {'Content-Type': 'text/plain'});
+    //escribir respuesta al usuario
+    //res.write('esto es un mensaje para ver que hace en http');
+    res.write('Ruta => '+ req.url);
+    switch (req.url) {
+        case '/hola':
+            res.write('\n\rHola desde la ruta'+ req.url);
+            res.end();
+            break;
+        default:
+            res.write('\n\rError 404');
+            res.end();
+
+    }
+}
+console.info('escuchando 3000');
+```
