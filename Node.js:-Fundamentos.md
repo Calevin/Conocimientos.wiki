@@ -206,3 +206,5 @@ Cuando un cliente solicita ese archivo grande, lo transmitimos un fragmento a la
 node --inspect modulos/mi-http.js
 ```
  Abrir en chrome una pestaña con```chrome://inspect ```, abajo en Target aparece para seleccionar el modulo, hacer click en "inspect"
+
+ También se puede abrir una carpeta con Sources -> "Add folder to workspace" y encontrar el archivo que se esta inspeccionando.
