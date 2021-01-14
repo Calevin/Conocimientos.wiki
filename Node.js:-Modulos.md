@@ -60,4 +60,28 @@ function borrar(ruta, cb) {
 // │    0    │  1  │ 'Y' │
 // │    1    │ 'Z' │  2  │
 // └─────────┴─────┴─────┘
+
+// console.group();
+// EJEMPLO 1
+ console.group('despedida');
+ 	console.log('adios');
+ 	console.group();
+ 		console.log('Carlos');
+ 	console.groupEnd();
+ console.groupEnd();
+
+// despedida
+// adios
+//   Carlos 
+
+// Count
+ console.count('veces');
+ console.count('veces');
+ console.count('veces');
+ console.countReset('veces');
+ console.count('veces');
+// veces: 1
+// veces: 2
+// veces: 3
+// veces: 1
 ```
