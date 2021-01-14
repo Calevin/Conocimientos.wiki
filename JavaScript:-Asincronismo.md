@@ -193,7 +193,8 @@ asincrona(function (err, dato) {
         console.error('Tenemos un error');
         console.error(err);
         return false;
-        // throw err; // NO VA A FUNCIONAR
+        // throw err; // los throw no funcionan con callbacks asincronos
+
     }
 
     console.log('todo ha ido bien, mi data es', dato);
