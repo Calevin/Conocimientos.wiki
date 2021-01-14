@@ -415,3 +415,5 @@ server.on('request', (req, res) => {
 server.listen(8000);
 ```
 Cuando un cliente solicita ese archivo grande, lo transmitimos un fragmento a la vez, lo que significa que no lo almacenamos en la memoria intermedia.
+
+[Understanding Streams in Node.js](https://nodesource.com/blog/understanding-streams-in-nodejs)
