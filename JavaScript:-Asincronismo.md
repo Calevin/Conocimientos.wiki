@@ -200,3 +200,4 @@ asincrona(function (err, dato) {
     console.log('todo ha ido bien, mi data es', dato);
 })
 ```
+[Documentacion Error-first callbacks](https://nodejs.org/api/errors.html#errors_error_first_callbacks)
