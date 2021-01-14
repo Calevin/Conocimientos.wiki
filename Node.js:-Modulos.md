@@ -358,16 +358,56 @@ sharp('imagen.png').resize(80, 80).toFile('imagen_80x80.png');
 ```
 ## Datos en memoria
 ### Buffers
-Los buffer son conjuntos de datos en crudo, datos binarios, que podemos tratar en NodeJS para realizar diversos tipos de acciones
-```javascript
-let buffer = Buffer.from('Hola');
+Un buffer es un espacio de memoria (en la memoria ram), en el que se almacenan datos de manera temporal.
 
-let abc = Buffer.alloc(26);
+Es la forma mas cruda en la que se pueden almacenar los datos. (Se guardan en bytes y no se especifica el tipo de dato)
+
+En la consola, los datos se muestran en formato hexadecimal.
+
+Para crear un buffer, con 4 espacios por ejemplo, podemos hacerlo con la siguiente sintaxis.
+```javascript
+// Creacion de un bufer básico</h3>
+let buffer = Buffer.alloc(4);
+console.log(buffer); 
+// Output:
+// <Buffer 00 00 00 00>
+```
+Otras formas de crear un buffer</h3>
+```javascript
+// Datos en un arreglo
+let buffer2 = Buffer.from([1,2,3]);
+console.log(buffer2);
+```
+Datos de tipo string
+```javascript
+let buffer3 = Buffer.from('Hola');
+console.log(buffer3);
+console.log(buffer3.toString());
+```
+Guardar el abecedario en un buffer
+```javascript
+let abc =  Buffer.alloc(26);
 console.log(abc);
 
-for (let i = 0; i < 26; i++) {
-    abc[i] = i + 97;
+for (let i = 0; i< abc.length; i++){
+  abc[i] = i + 97;
 }
 
-console.log(abc.toString());
+console.log(abc);
+console.log(abc.toString())
 ```
+
+### Streams
+Las Streams son colecciones de datos, como matrices o cadenas. La diferencia es que las transmisiones pueden no estar disponibles de una vez y no tienen que caber en la memoria. Esto hace que las transmisiones sean realmente poderosas cuando se trabaja con grandes cantidades de datos, o datos que provienen de una fuente externa o un fragmento a la vez.
+```javascript
+const fs = require('fs');
+const server = require('http').createServer();
+
+server.on('request', (req, res) => {
+  const src = fs.createReadStream('./big.file');
+  src.pipe(res);
+});
+
+server.listen(8000);
+```
+Cuando un cliente solicita ese archivo grande, lo transmitimos un fragmento a la vez, lo que significa que no lo almacenamos en la memoria intermedia.
