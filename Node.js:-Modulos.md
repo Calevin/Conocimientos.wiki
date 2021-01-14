@@ -203,7 +203,7 @@ console.log(os.cpus());
 // Muestran todos los errores de sistema.
 console.log(os.constants); 
 
-// Acceder a espacios de memoria es muy útil para saber si hay memoria suficiente para realizar una operación.
+// Acceder a espacios de memoria es muy útil para saber si hay memoria suficiente.
 // Ver bytes libres
 console.log(os.freemem()); 
 // console.log(kb(os.freemem()));
@@ -217,4 +217,17 @@ const SIZE = 1024;
 function kb(bytes) { return bytes / SIZE }
 function mb(bytes) { return kb(bytes) / SIZE }
 function gb(bytes) { return mb(bytes) / SIZE }
+```
+
+## Process
+El objecto process es una instancia de EventEmitter; podemos suscribirnos a el para escuchar eventos de node.
+
+UncaughtException: Permite capturar cualquier error que no fue caputurado previamente. Esto evita que Node cierre todos los hijos al encontrar un error no manejado.
+```javascript
+process.on('uncaughtException', (error, origen) => console.log(error, origen));
+```
+
+exit: Se ejecuta cuando node detiene el eventloop y cierra su proceso principal.
+```javascript
+process.on('exit', () => console.log('Adios'));
 ```
