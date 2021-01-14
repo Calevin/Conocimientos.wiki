@@ -268,7 +268,7 @@ console.log(edad);      //Imprimirá "33"
 ```
 
 ## Require e Import
- Exports
+ Exports, archivo modulo.js
 ```javascript
 function saludar() {
     console.log('Hola mundo!!');
@@ -287,4 +287,24 @@ const { saludar, propiedad } = require('./mi-modulo');
 // Ejecutar una función del modulo
 saludar();
 console.log(propiedad );
+```
+
+### Version ES6
+ Exports, archivo modulo.mjs
+```javascript
+function saludar() {
+    console.log('Hola mundo!!');
+}
+
+export default {
+    saludar,
+    prop1: "Soy un modulo experimental",
+};
+```
+ Import
+```javascript
+import modulo from './modulo.mjs'
+
+console.log(modulo.prop1);
+modulo.saludar();
 ```
