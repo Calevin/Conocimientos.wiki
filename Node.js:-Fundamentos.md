@@ -75,6 +75,8 @@ pm2 stop
 ```
 
 ## Debugger
+ Ejecutar
 ```
 node --inspect modulos/mi-http.js
 ```
+ Abrir en chrome una pestaña con```chrome://inspect ```, abajo en Target aparece para seleccionar el modulo, hacer click en "inspect"
