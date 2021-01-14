@@ -1,11 +1,57 @@
 ## Globals
 Los modulos globales son módulos del core.
+
+[Node.js Documentation](https://nodejs.org/api/globals.html)
+
+### Variables globales
 ```javascript
 // Seteando variables globales
  global.test = 'Ejemplo';
  console.log(test);
  console.log(global.test);
 ```
-[Node.js Documentation](https://nodejs.org/api/globals.html)
 
 ### File system
+```javascript
+const fs = require('fs');
+
+function leer(ruta, cb) {
+    fs.readFile(ruta, (err, data) => {
+        if(err){
+            console.error('No he podido escribirlo', err);
+        } else {
+            cb(data.toString());
+        }
+    });
+}
+
+function escribir(ruta, contenido, cb) {
+    fs.writeFile(ruta, contenido, function (err) {
+        if (err) {
+            console.error('No he podido escribirlo', err);
+        } else {
+            console.log('Se ha escrito correctamente');
+        }
+
+    });
+}
+
+function borrar(ruta, cb) {
+    fs.unlink(ruta, cb);
+}
+```
+
+### Console
+```javascript
+// Console
+ console.log('LOG')
+ console.info('INFO')
+ console.warn('WARN')
+ console.error('ERROR')
+
+// console.table()
+ console.table([
+     { a: 1, b: 'Y' }
+    , { a: 'Z', b: 2 }
+]);
+```
