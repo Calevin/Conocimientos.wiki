@@ -98,7 +98,7 @@ try {
 }
 console.log('continuamos...')
 ```
- Asincrono
+ Asíncrono
 ```javascript
 function serompeASYNC(callback) {
 
@@ -117,4 +117,27 @@ function serompeASYNC(callback) {
 serompeASYNC( function (error) {
    console.log('Manejo Error', error.message);
 } );
+```
+
+### Procesos hijo
+ En node podemos crear procesos hijos (Child Process) que ejecuten cualquier acción de nuestro sistema operativo, como si nos encontráramos en la linea de comandos.
+
+Podemos llamar a exec para ejecuciones sencillas:
+```javascript
+const { exec } = require('child_process')
+
+exec('ls -la', (err, stdout) => {
+    (err) ?
+    console.log(err) :
+    console.log(stdout)
+})
+```
+
+Podemos llamar a spawn para obtener el proceso: La ventaja de este enfoque es que obtienes mayor control del proceso, y del estado en el que se encuentra
+```javascript
+const { spawn } = require('child_process')
+const myprocess = spawn('ls')
+
+process.stdout.on("data", data => console.log(data.toString()));
+process.on("exit", () => console.log("process end"));
 ```
