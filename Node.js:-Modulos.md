@@ -417,3 +417,4 @@ server.listen(8000);
 Cuando un cliente solicita ese archivo grande, lo transmitimos un fragmento a la vez, lo que significa que no lo almacenamos en la memoria intermedia.
 
 [Understanding Streams in Node.js](https://nodesource.com/blog/understanding-streams-in-nodejs)
+[Qué son los Streams en NodeJS, cómo podemos usar streams para comunicar un flujo de información de un lugar a otro.](https://desarrolloweb.com/articulos/streams-nodejs.html)
