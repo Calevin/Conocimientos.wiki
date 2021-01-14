@@ -356,3 +356,18 @@ const sharp = require('sharp')
 // La siguiente reducira una imagen de 120x120 o cualquier tamaño a 80x80 y lo guardara en una imagen mas pequeña sin eliminr la original.
 sharp('imagen.png').resize(80, 80).toFile('imagen_80x80.png');
 ```
+## Datos en memoria
+### Buffers
+Los buffer son conjuntos de datos en crudo, datos binarios, que podemos tratar en NodeJS para realizar diversos tipos de acciones
+```javascript
+let buffer = Buffer.from('Hola');
+
+let abc = Buffer.alloc(26);
+console.log(abc);
+
+for (let i = 0; i < 26; i++) {
+    abc[i] = i + 97;
+}
+
+console.log(abc.toString());
+```
