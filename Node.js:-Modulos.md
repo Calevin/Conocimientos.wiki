@@ -220,6 +220,8 @@ function gb(bytes) { return mb(bytes) / SIZE }
 ```
 
 ## Process
+[Documentacion Process events](https://nodejs.org/dist/latest-v12.x/docs/api/process.html)
+
 El objecto process es una instancia de EventEmitter; podemos suscribirnos a el para escuchar eventos de node.
 
 ### UncaughtException
