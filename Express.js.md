@@ -1,5 +1,5 @@
-# Node
-## Express.js
+# Express.js
+## Instalacion
  Es un framework MVC
 ```
 //generar package.json
