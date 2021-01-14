@@ -172,3 +172,30 @@ poco intuitivo lo cual nos hará no comprender claramente su estructura.
 * Try/catch: Podemos utilizar try/catch para el manejo de errores con lo cual podemos manejar una sintaxis clara para el manejo de los errores.
 ### Desventajas
 * Polyfill: Como las promesas, Async/Await aún no tienen toda la compatibilidad con los navegadores viejos, por lo cual necesitamos transpilar nuestro código para utilizarlos en cualquier navegador.
+
+## Error First Callbacks
+ Error First Callbacks es un patrón que define que en un callback el primer parámetro siempre es el error
+```javascript
+function asincrona(callback) {
+    setTimeout(function() {
+        try {
+            let a = 3 + z;
+            callback(null, a);
+        } catch (e) {
+            callback(e);
+        }
+    }, 1000);
+}
+
+// Llamada a la funcion
+asincrona(function (err, dato) {
+    if (err) {
+        console.error('Tenemos un error');
+        console.error(err);
+        return false;
+        // throw err; // NO VA A FUNCIONAR
+    }
+
+    console.log('todo ha ido bien, mi data es', dato);
+})
+```
