@@ -179,6 +179,27 @@ console.log(apellido);  //Imprimirá "Barreto "
 console.log(edad);      //Imprimirá "33"
 ```
 
+### Streams
+Las Streams son colecciones de datos, como matrices o cadenas. La diferencia es que las transmisiones pueden no estar disponibles de una vez y no tienen que caber en la memoria. Esto hace que las transmisiones sean realmente poderosas cuando se trabaja con grandes cantidades de datos, o datos que provienen de una fuente externa o un fragmento a la vez.
+
+Los streams son puntos de lectura de Buffers, con estos podemos declarar que acciones ejecutar cuando se recibe un buffer. Existen tres tipos de streams, stream de lectura, de escritura y de lectura y escritura.
+```javascript
+const fs = require('fs');
+const server = require('http').createServer();
+
+server.on('request', (req, res) => {
+  const src = fs.createReadStream('./big.file');
+  src.pipe(res);
+});
+
+server.listen(8000);
+```
+Cuando un cliente solicita ese archivo grande, lo transmitimos un fragmento a la vez, lo que significa que no lo almacenamos en la memoria intermedia.
+
+[Understanding Streams in Node.js](https://nodesource.com/blog/understanding-streams-in-nodejs)
+
+[Qué son los Streams en NodeJS, cómo podemos usar streams para comunicar un flujo de información de un lugar a otro.](https://desarrolloweb.com/articulos/streams-nodejs.html)
+
 ## Debugger
  Ejecutar
 ```
