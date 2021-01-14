@@ -222,12 +222,31 @@ function gb(bytes) { return mb(bytes) / SIZE }
 ## Process
 El objecto process es una instancia de EventEmitter; podemos suscribirnos a el para escuchar eventos de node.
 
-UncaughtException: Permite capturar cualquier error que no fue caputurado previamente. Esto evita que Node cierre todos los hijos al encontrar un error no manejado.
+### UncaughtException
+ Permite capturar cualquier error que no fue caputurado previamente. Esto evita que Node cierre todos los hijos al encontrar un error no manejado.
 ```javascript
 process.on('uncaughtException', (error, origen) => console.log(error, origen));
 ```
 
-exit: Se ejecuta cuando node detiene el eventloop y cierra su proceso principal.
+### exit
+ Se ejecuta cuando node detiene el eventloop y cierra su proceso principal.
 ```javascript
 process.on('exit', () => console.log('Adios'));
 ```
+
+### Args
+Algo muy interesante que también se puede hacer con process es tomar argumentos que le pases al ejecutar el programa. Por ejemplo si ejecutás:
+```
+node process.js "Sebastian Barreto" bsas 33
+```
+
+Al invocar en mi código a process.argv, este almacenará un array cuyo dos primeros valores siempre serán:
+
+1. La ruta absoluta donde está instalado Node en tu sistema.
+2. La ruta absoluta del archivo que estamos ejecutando con Node.
+3. Y el resto de los índices se irán ocupando con los valores que le pasamos en orden. En el ejemplo que di serían:
+
+* “Sebastian Barret”
+* “bsas”
+* “33”
+
