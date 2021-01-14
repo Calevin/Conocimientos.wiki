@@ -266,3 +266,25 @@ console.log(nombres);   //Imprimirá "Sebastian Ezequiel”"
 console.log(apellido);  //Imprimirá "Barreto "
 console.log(edad);      //Imprimirá "33"
 ```
+
+## Require e Import
+ Exports
+```javascript
+function saludar() {
+    console.log('Hola mundo!!');
+}
+
+module.exports = {
+    saludar,
+    propiedad: 'Hola que tal'
+};
+
+```
+ Require
+```javascript
+// Traer modulo
+const { saludar, propiedad } = require('./mi-modulo');
+// Ejecutar una función del modulo
+saludar();
+console.log(propiedad );
+```
