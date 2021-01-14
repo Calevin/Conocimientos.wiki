@@ -239,6 +239,11 @@ process.on('uncaughtException', (error, origen) => console.log(error, origen));
 process.on('exit', () => console.log('Adios'));
 ```
 
+### beforeExit
+```javascript
+process.on('beforeExit', () => console.log('El proceso va a terminar'));
+```
+
 ### Args
 Algo muy interesante que también se puede hacer con process es tomar argumentos que le pases al ejecutar el programa. Por ejemplo si ejecutás:
 ```
