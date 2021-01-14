@@ -228,6 +228,9 @@ El objecto process es una instancia de EventEmitter; podemos suscribirnos a el p
 process.on('uncaughtException', (error, origen) => console.log(error, origen));
 ```
 
+### unhandleRejection
+ Como el anterior pero para promesas que no se catcheados
+
 ### exit
  Se ejecuta cuando node detiene el eventloop y cierra su proceso principal.
 ```javascript
