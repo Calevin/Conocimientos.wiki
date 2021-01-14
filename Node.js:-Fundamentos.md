@@ -74,6 +74,111 @@ pm2 log
 pm2 stop
 ```
 
+## Errores (try / catch)
+ Cuando se genera un error, node propaga el error hacia arriba, hasta que esta es caputado. si el error no se captura node se detiene.
+```javascript
+const badfunction = () => 5 + z;
+try {
+    badfunction()
+} catch (error) {
+    console.log('bad function ha fallado')
+    console.error(error.message)
+}
+console.log('continuamos...')
+```
+ Asíncrono
+```javascript
+function serompeASYNC(callback) {
+
+    setTimeout(function () {
+        try {
+            return z+3;
+        } catch (error) {
+            console.log('error funcion asincrona');
+
+            // "RETORNO"
+            callback(error);
+        }
+    },1000);
+}
+
+serompeASYNC( function (error) {
+   console.log('Manejo Error', error.message);
+} );
+```
+
+### Procesos hijo
+ En node podemos crear procesos hijos (Child Process) que ejecuten cualquier acción de nuestro sistema operativo, como si nos encontráramos en la linea de comandos.
+
+Podemos llamar a exec para ejecuciones sencillas:
+```javascript
+const { exec } = require('child_process')
+
+exec('ls -la', (err, stdout) => {
+    (err) ?
+    console.log(err) :
+    console.log(stdout)
+})
+```
+
+Podemos llamar a spawn para obtener el proceso: La ventaja de este enfoque es que obtienes mayor control del proceso, y del estado en el que se encuentra
+```javascript
+const { spawn } = require('child_process')
+const myprocess = spawn('ls')
+
+process.stdout.on("data", data => console.log(data.toString()));
+process.on("exit", () => console.log("process end"));
+```
+
+
+## Process
+[Documentacion Process events](https://nodejs.org/dist/latest-v12.x/docs/api/process.html)
+
+El objecto process es una instancia de EventEmitter; podemos suscribirnos a el para escuchar eventos de node.
+
+### UncaughtException
+ Permite capturar cualquier error que no fue caputurado previamente. Esto evita que Node cierre todos los hijos al encontrar un error no manejado.
+```javascript
+process.on('uncaughtException', (error, origen) => console.log(error, origen));
+```
+
+### unhandleRejection
+ Como el anterior pero para promesas que no se catcheados
+
+### exit
+ Se ejecuta cuando node detiene el eventloop y cierra su proceso principal.
+```javascript
+process.on('exit', () => console.log('Adios'));
+```
+
+### beforeExit
+```javascript
+process.on('beforeExit', () => console.log('El proceso va a terminar'));
+```
+
+### Args
+Algo muy interesante que también se puede hacer con process es tomar argumentos que le pases al ejecutar el programa. Por ejemplo si ejecutás:
+```
+node process.js "Sebastian Ezequiel" Barreto 33
+```
+
+Al invocar en mi código a process.argv, este almacenará un array cuyo dos primeros valores siempre serán:
+
+1. La ruta absoluta donde está instalado Node en tu sistema.
+2. La ruta absoluta del archivo que estamos ejecutando con Node.
+3. Y el resto de los índices se irán ocupando con los valores que le pasamos en orden. En el ejemplo que di serían:
+
+* “Sebastian Ezequiel”
+* “Barreto ”
+* “33”
+```javascript
+const [, , nombres, apellido, edad] = process.argv;
+
+console.log(nombres);   //Imprimirá "Sebastian Ezequiel”"
+console.log(apellido);  //Imprimirá "Barreto "
+console.log(edad);      //Imprimirá "33"
+```
+
 ## Debugger
  Ejecutar
 ```
