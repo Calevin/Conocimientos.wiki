@@ -159,6 +159,9 @@ En otras palabras es el resultado del analisis de la sintaxis de un compilador
 [Ejemplo](https://astexplorer.net/#/gist/4ced61592ead530d5f91a3a361556675/c4efced70031074bf5b21f216c85a6a3dc6946a5)
 
 ## Cómo funciona el JavaScript Engine
+
+[avaScript Visualized: the JavaScript Engine](https://dev.to/lydiahallie/javascript-visualized-the-javascript-engine-4cdf)
+
 Una vez tenemos el AST ahora hay que convertirlo a Bytecode.
 
 Bytecode es como el código assembler pero en lugar de operar en el procesador opera en la máquina virtual V8 del navegador.
