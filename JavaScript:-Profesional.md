@@ -15,7 +15,23 @@ Tanto con async como defer podemos hacer llamados asíncronos pero tiene sus dif
 
 ## Scope
 El Scope o ámbito es lo que define el tiempo de vida de una variable, en que partes de nuestro código pueden ser usadas.
+```javascript
+       function printNumbers() {
+         var i;
+         for (i = 0; i < 10; i++) {
+           function eventuallyPrintNumber(n) {
+             setTimeout(function() {
+               console.log('eventually: ', n);
+             }, 100);
+           }
+           let n = i;
+           console.log('i: ', i);
+           eventuallyPrintNumber(n);
+         }
+       }
 
+       printNumbers();
+```
 ### Global Scope
 Variables disponibles de forma global se usa la palabra var, son accesibles por todos los scripts que se cargan en la página. Aquí hay mucho riesgo de sobreescritura.
 
