@@ -299,7 +299,7 @@ Métodos:
 
 
 Tambien el yield podemos usarlo para delegar el siguiente next() a otro generador usando yield*, ejemplo:
-```
+```javascript
 function* generator(){
 	yield 1
 	yield* anotherGenerator() //delega a la funcion anotherGenerator()
@@ -319,4 +319,24 @@ gen.next().value // 5
 gen.next().value // 10
 gen.next().value // 15
 gen.next().value // 2
+```
+
+## Fetch - Cómo cancelar peticiones
+La peticiones AJAX permitieron en su tiempo hacer peticiones asíncronas al servidor sin tener que detener la carga de la página. Hoy en día se utiliza la función fetch para esto.
+
+Con fetch tenemos algo llamado AbortController que nos permite enviar una señal a una petición en plena ejecución para detenerla.
+```javascript
+loadButton.onclick = async function() {
+ 
+  // Declaramos la variable antes para después tener acceso a ella
+  // en el botón de cancelar petición fetch
+  controller = new AbortController();
+  try {
+    const response = await fetch(url, { signal: controller.signal });
+...
+stopButton.onclick = function() {
+// Si deseamos detener tenemos que llamar al abort controller.container
+// El abort envía una señal al fetch y hace que la petición se cancele
+  controller.abort();
+};
 ```
