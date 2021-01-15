@@ -110,10 +110,10 @@ En otras palabras es el resultado del analisis de la sintaxis de un compilador
 ### Parsing
 El parser es del 15% al 20% del proceso de ejecución por lo que hay que usar parser del código justo en el momento que lo necesitamos y no antes de saber si se va a usar o no.
 
-La mayoría del código JS no se ejecuta, por esto tenemos que empaquetar nuestro código de forma eficiente, a esto se le llama bunding y code splitting, separaremos el código y lo cargaremos cuando sea necesario solamente. Esto se ve mucho en la SPA.
+La mayoría del código JS no se ejecuta, por esto tenemos que empaquetar nuestro código de forma eficiente, a esto se le llama bunding y code splitting, separaremos el código y lo cargaremos cuando sea necesario solamente (esto se ve mucho en la SPA).
 
 Existen distintas forma de parsear, concretamente dos, veamos cómo lo hace el V8.
 
-* Eager Parsing: En este caso se van a encontrar todos los errores de sintaxis y crear el AST (árbol que representa el programa), también se construye los scopes.
+* Eager Parsing: En este caso se van a encontrar todos los errores de sintaxis y se crear el AST (árbol que representa el programa), también se construye los scopes.
 
-* Lazy Parsing: En este caso se retrasa alguna parte del código porque no es necesaria todavia, logrando un x2 de rápido en la lectura, no se crea el AST y los scopes se construyen parcialmente.
+* Lazy Parsing: En este caso se retrasa el análisis de alguna parte del código porque no es necesaria todavía, logrando un x2 de rápido en la lectura, **no** se crea el AST y los scopes se construyen parcialmente.
