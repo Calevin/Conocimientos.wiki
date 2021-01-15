@@ -1,7 +1,7 @@
 ## DOM 
 El **DOM** es la representación que hace el navegador de un documento HTML.
 
-El navegador interpreta el archivo HTML y cuando termina de transformarlo al DOM se dispara el evento DOMContentLoaded lo que significa que todo el documento está disponible para ser manipulado.
+El navegador interpreta el archivo HTML y cuando termina de transformarlo al DOM se dispara el evento **DOMContentLoaded** lo que significa que todo el documento está disponible para ser manipulado.
 
 ## <script>
 Los scripts puede ser externos o embebidos. Todo script que carguemos en nuestra página tiene un llamado y una ejecución.
