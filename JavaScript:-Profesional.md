@@ -185,4 +185,23 @@ Cada máquina virtual tiene sus particularidades, por ejemplo V8 tiene algo llam
 
 Cuando una sentencia función es ejecutada muy frecuentemente, V8 la denomina como una hot function y hace una optimización que consiste en convertirla a machine code para no tener que interpretarla de nuevo y agilizar su ejecución.
 
+## Event Loop
+El Event Loop hace que Javascript parezca ser multihilo a pesar de que corre en un solo proceso.
+
+El Event Loop es un loop que está ejecutando todo el tiempo y pasa periódicamente revisando las queues y el stack moviendo tareas entre estas dos estructuras.
+
+Javascript se organiza usando las siguientes estructuras de datos:
+
+### Stack:
+ Va apilando de forma organizada las diferentes instrucciones que se llaman. Lleva así un rastro de dónde está el programa, en que punto de ejecución nos encontramos.
+
+### Memory Heap:
+ De forma desorganizada se guarda información de las variables y del scope.
+### Schedule Tasks:
+ Aquí se agregan a la cola, las tareas programadas para su ejecución.
+### Task Queue:
+ Aquí se agregan las tares que ya están listas para pasar al stack y ser ejecutadas. El stack debe estar vacío para que esto suceda.
+### MicroTask Queue:
+ Aquí se agregan las promesas. Esta Queue es la que tiene mayor prioridad.
+
 
