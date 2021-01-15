@@ -264,3 +264,28 @@ p.b = undefined;
 console.log(p.a, p.b); // 1, undefined
 console.log('c' in p, p.c); // false, 37
 ```
+
+## Generators
+Los generadores son funciones especiales, pueden pausar su ejecución y luego volver al punto donde se quedaron recordando su scope.
+
+Algunas de sus características:
+
+* Los generadores regresan una función.
+* Empiezan suspendidos y se tiene que llamar next para que ejecuten.
+* Regresan un value y un boolean done que define si ya terminaron.
+* yield es la instrucción que regresa un valor cada vez que llamamos a next y detiene la ejecución del generador.
+```javascript
+function* gen() { 
+  yield 1;
+  yield 2;
+  yield 3;
+}
+
+var g = gen(); // "Generator { }"
+```
+Métodos:
+* next(): Retorna el valor ofecido por la expresión yield
+
+* return(): Retorna el valor dado y finaliza el generador.
+
+* throw(): Lanzá un error al generador
