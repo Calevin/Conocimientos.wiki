@@ -275,13 +275,20 @@ Algunas de sus características:
 * Regresan un value y un boolean done que define si ya terminaron.
 * yield es la instrucción que regresa un valor cada vez que llamamos a next y detiene la ejecución del generador.
 ```javascript
-function* gen() { 
-  yield 1;
-  yield 2;
-  yield 3;
+function* idMaker() {
+    var index = 0;
+
+    while(true) {
+        yield index++;
+    }
 }
 
-var g = gen(); // "Generator { }"
+var gen = idMaker(); // "Generator { }"
+
+console.log(gen.next().value); // 0
+console.log(gen.next().value); // 1
+console.log(gen.next().value); // 2
+
 ```
 Métodos:
 * next(): Retorna el valor ofecido por la expresión yield
