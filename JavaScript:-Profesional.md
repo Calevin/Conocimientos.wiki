@@ -192,16 +192,17 @@ El Event Loop es un loop que está ejecutando todo el tiempo y pasa periódicame
 
 Javascript se organiza usando las siguientes estructuras de datos:
 
-### Stack:
+* Stack:
  Va apilando de forma organizada las diferentes instrucciones que se llaman. Lleva así un rastro de dónde está el programa, en que punto de ejecución nos encontramos.
 
-### Memory Heap:
+* Memory Heap:
  De forma desorganizada se guarda información de las variables y del scope.
-### Schedule Tasks:
- Aquí se agregan a la cola, las tareas programadas para su ejecución.
-### Task Queue:
+
+* Schedule Tasks:
+ Aquí se agregan a la cola, las tareas programadas para su ejecución. (Ejemplo un timeout). De acá pasan al Task Queue
+* Task Queue:
  Aquí se agregan las tares que ya están listas para pasar al stack y ser ejecutadas. El stack debe estar vacío para que esto suceda.
-### MicroTask Queue:
+* MicroTask Queue:
  Aquí se agregan las promesas. Esta Queue es la que tiene mayor prioridad.
 
 
