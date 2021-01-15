@@ -217,3 +217,9 @@ La clase Promise tiene algunos métodos estáticos bastante útiles:
 
 * Promise.all: Da error si una de las promesas es rechazada.
 * Promise.race: Regresa sólo la promesa que se resuelva primero.
+
+Las Promesas tienen 3 estados posibles:
+
+* pendiente (pending): estado inicial, no cumplida o rechazada.
+* cumplida (fulfilled): significa que la operación se completó satisfactoriamente.
+* rechazada (rejected): significa que la operación falló.
