@@ -343,3 +343,22 @@ stopButton.onclick = function() {
   controller.abort();
 };
 ```
+
+## Service Workers
+Sirven para hacer que nuestras aplicaciones funcionen Offline.
+
+Muy usados en las Progressive Web Apps (PWA) los Service Workers son una capa que vive entre el navegador y el Internet.
+
+Parecido a como lo hacen los proxys van a interceptar peticiones para guardar el resultado en cache y la próxima vez que se haga la petición tomar del cache ese resultado.
+
+Están destinados, entre otras cosas, a permitir la creación de experiencias offline efectivas, interceptando peticiones de red y realizando la acción apropiada si la conexión de red está disponible y hay disponibles contenidos actualizados en el servidor. También permitirán el acceso a notificaciones tipo push y APIs de sincronización en segundo plano.
+
+Un service worker observará el siguiente ciclo de vida:
+
+* Descarga
+* Instalación
+* Activación
+
+El service worker se descarga inmediatamente cuando un usuario accede por primera vez a un sitio controlado por el mismo.
+
+Después de esto se descarga cada 24 horas aproximadamente. Se puede descargar con más frecuencia, pero debe ser descargado cada 24 horas para prevenir que una mala programación sea molesta durante mucho tiempo.
