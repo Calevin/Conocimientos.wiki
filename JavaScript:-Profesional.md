@@ -333,6 +333,9 @@ loadButton.onclick = async function() {
   controller = new AbortController();
   try {
     const response = await fetch(url, { signal: controller.signal });
+// ...
+  }
+}
 ...
 stopButton.onclick = function() {
 // Si deseamos detener tenemos que llamar al abort controller.container
