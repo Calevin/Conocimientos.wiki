@@ -155,3 +155,5 @@ Existen distintas forma de parsear, concretamente dos, veamos cómo lo hace el V
 ## Que es Abstract Syntax Tree (AST)
  Es una estructura de datos ampliamente usada por compiladores, debido a su propiedad de representar la estructura del codigo del programa. 
 En otras palabras es el resultado del analisis de la sintaxis de un compilador
+
+[Ejemplo](https://astexplorer.net/#/gist/4ced61592ead530d5f91a3a361556675/c4efced70031074bf5b21f216c85a6a3dc6946a5)
