@@ -223,3 +223,25 @@ Las Promesas tienen 3 estados posibles:
 * pendiente (pending): estado inicial, no cumplida o rechazada.
 * cumplida (fulfilled): significa que la operación se completó satisfactoriamente.
 * rechazada (rejected): significa que la operación falló.
+
+## Getters y setters
+Los getters y setters son funciones que podemos usar en un objeto para tener propiedades virtuales. Se usan los keywords set y get para crear estas propiedades.
+
+Estas propiedades al ser funciones pueden llevar una validación de por medio y ser usadas con el operador de asignación como si fueran una variable más dentro del objeto.
+```javascript
+var person = {
+  firstName: "John",
+  lastName : "Doe",
+  language : "",
+  get lang() {
+    return this.language.toUpperCase();
+  },
+  set lang(value) {
+    this.language = value.toUpperCase();
+  }
+};
+//
+person.lang = "en";
+//
+console.log(person.lang);//EN
+```
