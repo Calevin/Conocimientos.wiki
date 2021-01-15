@@ -103,10 +103,6 @@ El JS Engine recibe el código fuente y lo procesa de la siguiente manera:
 * Lo que se pueda se optimiza a machine code y se reemplaza el código base.
 * Un SyntaxError es lanzado cuando el motor JavaScript encuentra partes que no forman parte de la sintaxis del lenguaje y esto lo logra gracias a que se tiene un AST generado por el parser.
 
-### Que es Abstract Syntax Tree (AST)
- Es una estructura de datos ampliamente usada por compiladores, debido a su propiedad de representar la estructura del codigo del programa. 
-En otras palabras es el resultado del analisis de la sintaxis de un compilador
-
 ### Parsing
 El parser es del 15% al 20% del proceso de ejecución por lo que hay que usar parser del código justo en el momento que lo necesitamos y no antes de saber si se va a usar o no.
 
@@ -117,3 +113,45 @@ Existen distintas forma de parsear, concretamente dos, veamos cómo lo hace el V
 * Eager Parsing: En este caso se van a encontrar todos los errores de sintaxis y se crear el AST (árbol que representa el programa), también se construye los scopes.
 
 * Lazy Parsing: En este caso se retrasa el análisis de alguna parte del código porque no es necesaria todavía, logrando un x2 de rápido en la lectura, **no** se crea el AST y los scopes se construyen parcialmente.
+
+## Token
+ Codigo original
+```
+> var answer = 6 * 7;
+```
+ Tokenizado:
+```
+< [
+	    {
+	        "type": "Keyword",
+	        "value": "var"
+	    },
+	    {
+	        "type": "Identifier",
+	        "value": "answer"
+	    },
+	    {
+	        "type": "Punctuator",
+	        "value": "="
+	    },
+	    {
+	        "type": "Numeric",
+	        "value": "6"
+	    },
+	    {
+	        "type": "Punctuator",
+	        "value": "*"
+	    },
+	    {
+	        "type": "Numeric",
+	        "value": "7"
+	    },
+	    {
+	        "type": "Punctuator",
+	        "value": ";"
+	    }
+	]
+```
+## Que es Abstract Syntax Tree (AST)
+ Es una estructura de datos ampliamente usada por compiladores, debido a su propiedad de representar la estructura del codigo del programa. 
+En otras palabras es el resultado del analisis de la sintaxis de un compilador
