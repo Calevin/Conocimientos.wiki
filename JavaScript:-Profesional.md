@@ -296,3 +296,27 @@ Métodos:
 * return(): Retorna el valor dado y finaliza el generador.
 
 * throw(): Lanzá un error al generador
+
+
+Tambien el yield podemos usarlo para delegar el siguiente next() a otro generador usando yield*, ejemplo:
+```
+function* generator(){
+	yield 1
+	yield* anotherGenerator() //delega a la funcion anotherGenerator()
+	yield 2
+}
+
+function* anotherGenerator(){
+	yield 5
+	yield 10
+	yield 15
+}
+
+const gen = generator()
+
+gen.next().value // 1
+gen.next().value // 5
+gen.next().value // 10
+gen.next().value // 15
+gen.next().value // 2
+```
