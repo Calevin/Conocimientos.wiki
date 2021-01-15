@@ -160,19 +160,7 @@ En otras palabras es el resultado del analisis de la sintaxis de un compilador
 
 ## Cómo funciona el JavaScript Engine
 
-[avaScript Visualized: the JavaScript Engine](https://dev.to/lydiahallie/javascript-visualized-the-javascript-engine-4cdf)
-
-Una vez tenemos el AST ahora hay que convertirlo a Bytecode.
-
-Bytecode es como el código assembler pero en lugar de operar en el procesador opera en la máquina virtual V8 del navegador.
-
-Machine code es el más bajo nivel, es código binario que va directo al procesador.
-
-El profiler se sitúa en medio del bytecode y el optimizador
-
-Cada máquina virtual tiene sus particularidades, por ejemplo V8 tiene algo llamado Hot Functions.
-
-Cuando una sentencia función es ejecutada muy frecuentemente, V8 la denomina como una hot function y hace una optimización que consiste en convertirla a machine code para no tener que interpretarla de nuevo y agilizar su ejecución.
+[JavaScript Visualized: the JavaScript Engine](https://dev.to/lydiahallie/javascript-visualized-the-javascript-engine-4cdf)
 
 Cada navegador tiene su implementación de JavaScript Engine:
 
@@ -180,4 +168,21 @@ Cada navegador tiene su implementación de JavaScript Engine:
 * Firefox: SpiderMonkey
 * Edge: Chackra
 * Safari: JavaScriptCore 
+
+Una vez tenemos el AST ahora hay que convertirlo a Bytecode.
+
+### Bytecode 
+ Es como el código assembler pero en lugar de operar en el procesador opera en la máquina virtual V8 del navegador.
+
+### Machine code 
+ Es el más bajo nivel, es código binario que va directo al procesador.
+
+### El profiler 
+ Se sitúa en medio del bytecode y el optimizador. El profiling toma anotaciones de bytecode y si muchas repeticiones en el código puede hacer optimizaciones. Cuando una función está hot significa que es hora de optimizar esa parte del código, eso sucede, por ejemplo, cuando se llama muchas veces. Allí es donde se pasa a machine code. Cuando una función cambia se quita la optimización y se pasa a bytecode.
+
+### Hot Functions
+Cada máquina virtual tiene sus particularidades, por ejemplo V8 tiene algo llamado Hot Functions.
+
+Cuando una sentencia función es ejecutada muy frecuentemente, V8 la denomina como una hot function y hace una optimización que consiste en convertirla a machine code para no tener que interpretarla de nuevo y agilizar su ejecución.
+
 
