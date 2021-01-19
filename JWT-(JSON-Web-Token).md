@@ -80,7 +80,7 @@ public class JWTUtil {
 ```Java
 package com.calevin.unmarket.web.security;
 
-import com.platzi.market.domain.service.MarketUserDetailsService;
+import com.calevin.unmarket.domain.service.MarketUserDetailsService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.config.annotation.authentication.builders.AuthenticationManagerBuilder;
 import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
