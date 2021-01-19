@@ -6,3 +6,6 @@
  Spring Boot es el proyecto de Spring para crear aplicaciones autocontenidas, nos permite olvídanos completamente de la arquitectura y enfocarnos únicamente en desarrollo, delegando a Spring Boot labores como configuración de dependencias, desplegar nuestros servicios o aplicación a un servidores de aplicaciones para enfocarnos únicamente en crear el mejor código posible.
 
  Para eso Spring Boot utiliza internamente un servidor de aplicaciones embebido o un contenedor de aplicaciones embebido, por defecto Spring Boot utiliza TOMCAT pero podemos hacerlo también con JETTY o con UNDERTOW.
+
+## Crear nuestra aplicación con Spring Initializr
+[Spring Initializr](https://start.spring.io/)
