@@ -44,3 +44,10 @@ public class HolaMundoController {
  La configuración se hace mediante el archivo application.properties
 
 [Lista de propiedades que podemos personalizar.](https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-application-properties.html)
+
+### Profiles
+ Activar un profile, en este caso usaría el archivo application-dev.properties
+```
+spring.profiles.active=dev,hsqldb
+```
+[Profiles](https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-profiles)
