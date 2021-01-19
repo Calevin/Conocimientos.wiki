@@ -5,15 +5,12 @@
 ```
 Authorization: Bearer <token>
 ```
-* Header
-* Payload
-* Signature
 
 ## Partes que lo conforman:
 
-* JOSE (JavaScript Object Signing and Encryption): Define el Algoritmo y el tipo de token
-* Claims (solicitud): Almacena información, por ejemplo: Usuario, Fecha de caducidad
-* Hash: Validador del resto de la información
+* [Header] JOSE (JavaScript Object Signing and Encryption): Define el Algoritmo y el tipo de token
+* [Payload] Claims (solicitud): Almacena información, por ejemplo: Usuario, Fecha de caducidad
+* [Signature] Hash: Validador del resto de la información, agarra las 2 partes previa y las encripta segun el algoritmo seleccionado
 
 ## HMAC
  JWT usa Hashed Message Authentication Code, requiere una clave para obtener el mismo hash
