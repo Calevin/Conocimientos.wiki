@@ -9,3 +9,5 @@
 
 ## Crear nuestra aplicación con Spring Initializr
 [Spring Initializr](https://start.spring.io/)
+
+[Ejemplo usado](https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.4.2.RELEASE&packaging=jar&jvmVersion=11&groupId=com.calevin&artifactId=un-market&name=un-market&description=Proyecto%20para%20crear%20una%20API%20con%20Spring&packageName=com.calevin.un-market&dependencies=web)
