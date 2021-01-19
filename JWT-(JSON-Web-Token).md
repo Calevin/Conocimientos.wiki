@@ -58,14 +58,48 @@ npm install @auth0/angular-jwt --save
 
 ## Java
 ```Java
+package com.calevin.unmarket.domain.service;
+//...
+@Service
+public class MarketUserDetailsService implements UserDetailsService {
+    @Override
+    public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
+        return new User("calevin", "{noop}unapass", new ArrayList<>());
+    }
+}
+```
+
+```Java
 package com.calevin.unmarket.web.security;
+//...
+@EnableWebSecurity
+public class SecurityConfig extends WebSecurityConfigurerAdapter {
 
-import io.jsonwebtoken.Jwts;
-import io.jsonwebtoken.SignatureAlgorithm;
-import org.springframework.security.core.userdetails.UserDetails;
+    @Autowired
+    private MarketUserDetailsService marketUserDetailsService ;
 
-import java.util.Date;
+    @Override
+    protected void configure(AuthenticationManagerBuilder auth) throws Exception {
+        auth.userDetailsService(marketUserDetailsService );
+    }
 
+    @Override
+    protected void configure(HttpSecurity http) throws Exception {
+        http.csrf().disable().authorizeRequests().antMatchers("/**/authenticate").permitAll()
+                .anyRequest().authenticated();
+    }
+
+    @Override
+    @Bean
+    public AuthenticationManager authenticationManagerBean() throws Exception {
+        return super.authenticationManagerBean();
+    }
+}
+```
+
+```Java
+package com.calevin.unmarket.web.security;
+//...
 public class JWTUtil {
     private static final String KEY = "un4k3y";
 
@@ -79,13 +113,7 @@ public class JWTUtil {
 
 ```Java
 package com.calevin.unmarket.web.security;
-
-import com.calevin.unmarket.domain.service.MarketUserDetailsService;
-import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.security.config.annotation.authentication.builders.AuthenticationManagerBuilder;
-import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
-import org.springframework.security.config.annotation.web.configuration.WebSecurityConfigurerAdapter;
-
+//...
 @EnableWebSecurity
 public class SecurityConfig extends WebSecurityConfigurerAdapter {
 
@@ -99,6 +127,8 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 }
 ```
 ```Java
+package com.calevin.unmarket.web.controller;
+//...
 @RestController
 @RequestMapping("/auth")
 public class AuthController {
