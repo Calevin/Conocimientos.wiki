@@ -20,6 +20,15 @@
 * Inicio a fin: prueba todo un proceso del proyecto.
 * Estrés: útil para probar si nuestra aplicación puede soportar grandes cantidades de procesos y peticiones a la vez.
 
+## Partes de un test
+
+1. Se preparan los objetos que vamos a probar.
+2. Llamamos al método que estamos probando.
+3. Comprobamos los resultados.
+
+Podemos reducir la cantidad de código moviendo las partes comunes de preparación a una función que se ejecute antes de cada prueba.
+Con @Before le indicamos a JUnit la función que debe ejecutar antes de cada prueba.
+
 
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
