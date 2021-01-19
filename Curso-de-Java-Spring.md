@@ -39,3 +39,8 @@ public class HolaMundoController {
 }
 ```
  Ruta local de la app: **http://localhost:8080/saludar/holamundo**
+
+## Configurar Spring Boot
+ La configuración se hace mediante el archivo application.properties
+
+[Lista de propiedades que podemos personalizar.](https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-application-properties.html)
