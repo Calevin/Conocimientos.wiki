@@ -24,3 +24,18 @@ git init
 
 git remote add origin https://github.com/Calevin/UnMarketSpringBoot.git
 ```
+
+## Hola Mundo
+ Java
+```Java
+@RestController
+@RequestMapping("/saludar")
+public class HolaMundoController {
+	
+	@GetMapping("/holamundo")
+	public String saludar() {
+		return "HOLA MUNDO SPRING BOOT";
+	}
+}
+```
+ Ruta local de la app: **http://localhost:8080/saludar/holamundo**
