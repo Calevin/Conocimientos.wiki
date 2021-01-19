@@ -1,0 +1,8 @@
+## Conocer qué es una aplicación autocontenida
+ Las arquitecturas modernas nos sugieren tener pequeñas aplicaciones o pequeños servicios que interactúen entre si, en vez de una gran aplicación. 
+
+ Cada aplicación internamente contiene su propio servidor de aplicaciones, con una configuración totalmente independiente una de la otra.
+
+ Spring Boot es el proyecto de Spring para crear aplicaciones autocontenidas, nos permite olvídanos completamente de la arquitectura y enfocarnos únicamente en desarrollo, delegando a Spring Boot labores como configuración de dependencias, desplegar nuestros servicios o aplicación a un servidores de aplicaciones para enfocarnos únicamente en crear el mejor código posible.
+
+ Para eso Spring Boot utiliza internamente un servidor de aplicaciones embebido o un contenedor de aplicaciones embebido, por defecto Spring Boot utiliza TOMCAT pero podemos hacerlo también con JETTY o con UNDERTOW.
