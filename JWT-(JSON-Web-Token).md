@@ -1,5 +1,15 @@
 # JWT (JSON Web Token)
- Partes que lo conforman:
+## Qué es un JWT?
+* Estándar de código abierto basado en JSON para crear tokens de seguridad
+* La autenticación viaja en el header de la petición:
+```
+Authorization: Bearer <token>
+```
+* Header
+* Payload
+* Signature
+
+## Partes que lo conforman:
 
 * JOSE (JavaScript Object Signing and Encryption): Define el Algoritmo y el tipo de token
 * Claims (solicitud): Almacena información, por ejemplo: Usuario, Fecha de caducidad
