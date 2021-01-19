@@ -161,6 +161,5 @@ Se agrega mediante maven el repositorio Spring Boot Starter Data JPA, se copia e
 <dependency>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-data-jpa</artifactId>
-    <version>2.3.4.RELEASE</version>
 </dependency>
 ```
