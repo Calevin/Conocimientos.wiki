@@ -6,3 +6,6 @@
 * En el caso que se desee integrar una nueva base de datos con otros campos, pero que sea para el mismo proyecto, no es necesario cambiar todo el código, simplemente se crea otro traductor que sirva para traducir la nueva tabla al dominio
 * Evita tener campos innecesarios en la API
 * Evitar mezclar idiomas en el dominio
+
+## Links
+[MapStruct ](https://mapstruct.org/)
