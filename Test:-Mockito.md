@@ -11,7 +11,6 @@
     // Clase a probar que usa la interface
     PaymentProcessor paymentProcessor = new PaymentProcessor(paymentGatewayMock);
   }
-
  
   @Test
   public void payment_is_correct(){
@@ -20,7 +19,18 @@
     Mockito.when(paymentGatewayMock.requestPayment(Mockito.any())
         .thenReturn(new PaymentResponse(PaymentResponse.PaymentStatus.OK));
 
-    // Test
+    // Test: Se comprueba que con gateway respondiendo ok la rta es true
     assertTrue(paymentGateway.makePayment(1000));
+  }
+
+  @Test
+  public void payment_is_incorrect(){
+
+    // Definicion comportamiento de retorno
+    Mockito.when(paymentGatewayMock.requestPayment(Mockito.any())
+        .thenReturn(new PaymentResponse(PaymentResponse.PaymentStatus.NOK));
+
+    // Test: Se comprueba que con gateway respondiendo NO ok la rta es false
+    assertFalse(paymentGateway.makePayment(1000));
   }
 ```
