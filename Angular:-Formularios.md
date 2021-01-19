@@ -67,7 +67,22 @@ export class MiComponente {
     } 
 }
 ```
-
+ Ejemplo campo mail con FormControl
+```typescript
+// component.component.ts
+export class Component implements OnInit {
+  emailField: FormControl;
+  constructor() {
+    this.emailField =  new FormControl('', [
+      Validators.required,
+      Validators.maxLength(50),
+      Validators.minLength(4),
+      Validators.email,
+      Validators.pattern(/^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,6}$/)
+    ]);
+  }
+}
+```
 ## Reactive forms
 * El "Objeto Formulario" se crea con typescript y se sincroniza con el DOM
 * Proveen un enfoque basado en modelos de datos para el manejo de entradas de usuario
