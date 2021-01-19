@@ -53,7 +53,19 @@ server.servlet.context-path=/un-market/api
 
 ### Profiles
  Activar un profile, en este caso usaría el archivo application-dev.properties
+
+ application.properties
 ```
 spring.profiles.active=dev,hsqldb
 ```
+application-dev.properties
+```
+server.servlet.context-path=/dev/un-market/api
+```
+ En la consola se ve
+```
+c.calevin.unmarket.UnMarketApplication   : The following profiles are active: dev
+```
+ Ahora el path pasa a ser: **http://localhost:8080/dev/un-market/api/saludar/holamundo**
+
 [Profiles](https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-profiles)
