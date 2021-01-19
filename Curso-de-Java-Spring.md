@@ -122,3 +122,23 @@ La estructura del proyecto será de la siguiente manera:
 3. PERSISTENCIA:
 * Repositorios: Implementan las especificaciones que tiene la capa de DOMINIO.
 * Entities: Mapean y actúan como tablas de la DB.
+
+## ¿Qué es JPA?
+Jpa es una especificación de Java, estándar, para un framework ORM. Quiere decir que son una serie de reglas que Java define para que cualquier framework que quiera interactuar con la BD de Java, tenga que seguir.
+
+Los frameworks mas populares de Java para este fin son:
+
+* Hibernate
+* TopLink
+* EclipseLink
+* ObjectDB
+
+### Anotaciones JPA
+JPA utiliza anotaciones para conectar clases a tablas de la BD y así evitar hacerlo de manera nativa con SQL.
+
+* @Entity: Indica a una clase de java que esta representando una tabla de nuestra BD.
+* @Table: Recibe el nombre de la tabla a la cual esta mapeando la clase.
+* @Column: Se le pone a los atributos de la clase, no es obligatoria, se indica sólo cuando el nombre de la columna es diferente al nombre del atributo de la tabla.
+* @Id y @EmbededID: Es el atributo como clave primaria de la tabla dentro de la clase. @id se utiliza cuando es clave primaria sencilla y * @EmbededID cuando es una clave primaria compuesta.
+* @GeneratedValue: Permite generar automáticamente generar valores para las clases primarias en nuestras clases
+* @OneToMany and @MatyToOne: Para Representar relaciones
