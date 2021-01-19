@@ -157,7 +157,10 @@ También nos provee de auditorías transparentes, por ello, posee un motor de au
 ### Implementación en el proyecto Market
 Se agrega mediante maven el repositorio Spring Boot Starter Data JPA, se copia el group y el name en las dependencias del archivo build.gradle de nuestro proyecto quedando de la siguiente manera.
 ```xml
+<!-- https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-data-jpa -->
 <dependency>
-	<groupId>org.springframework.boot</groupId>
-<artifactId>spring-boot-starter-data-jpa</artifactId></dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-data-jpa</artifactId>
+    <version>2.3.4.RELEASE</version>
+</dependency>
 ```
