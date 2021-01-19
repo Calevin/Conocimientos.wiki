@@ -47,6 +47,8 @@ public class HolaMundoController {
 ```
 server.servlet.context-path=/un-market/api
 ```
+ Ahora el path pasa a ser: **http://localhost:8080/un-market/api/saludar/holamundo**
+
 [Lista de propiedades que podemos personalizar.](https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-application-properties.html)
 
 ### Profiles
