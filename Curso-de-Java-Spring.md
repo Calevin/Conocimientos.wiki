@@ -56,7 +56,7 @@ server.servlet.context-path=/un-market/api
 
  application.properties
 ```
-spring.profiles.active=dev,hsqldb
+spring.profiles.active=dev
 ```
 application-dev.properties
 ```
@@ -161,5 +161,12 @@ Se agrega mediante maven el repositorio Spring Boot Starter Data JPA, se copia e
 <dependency>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-data-jpa</artifactId>
+</dependency>
+```
+ Conector para mysql
+```
+<dependency>
+    <groupId>mysql</groupId>
+    <artifactId>mysql-connector-java</artifactId>
 </dependency>
 ```
