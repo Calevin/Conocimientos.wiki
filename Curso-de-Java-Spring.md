@@ -69,3 +69,42 @@ c.calevin.unmarket.UnMarketApplication   : The following profiles are active: de
  Ahora el path pasa a ser: **http://localhost:8080/dev/un-market/api/saludar/holamundo**
 
 [Profiles](https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-profiles)
+
+## Crear la estructura del proyecto
+
+```
+mkdir -p domain/{dto,repository,service} persistance/{entity,crud} web/controller
+```
+```
+.
+├── pom.xml
+├── src
+│   ├── main
+│   │   ├── java
+│   │   │   └── com
+│   │   │       └── calevin
+│   │   │           └── unmarket
+│   │   │               ├── domain
+│   │   │               │   ├── dto
+│   │   │               │   ├── repository
+│   │   │               │   └── service
+│   │   │               ├── UnMarketApplication.java
+│   │   │               ├── persistance
+│   │   │               │   ├── crud
+│   │   │               │   └── entity
+│   │   │               └── web
+│   │   │                   └── controller
+│   │   └── resources
+│   │       ├── application.properties
+│   │       ├── application.yaml
+│   │       ├── keystore
+│   │       │   └── rtc4j.p12
+│   │       ├── static
+│   │       └── templates
+│   └── test
+│       └── java
+│           └── com
+│               └── calevin
+│                   └── unmarket
+│                       └── UnMarketApplicationTests.java
+```
