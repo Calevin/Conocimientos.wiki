@@ -43,6 +43,10 @@ public class HolaMundoController {
 ## Configurar Spring Boot
  La configuración se hace mediante el archivo application.properties
 
+ Ejemplo modificando el conext path de la app en el archivo: application.properties
+```
+server.servlet.context-path=/un-market/api
+```
 [Lista de propiedades que podemos personalizar.](https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-application-properties.html)
 
 ### Profiles
