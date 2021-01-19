@@ -18,3 +18,9 @@
 * Packaging: jar
 * Java: 11 
 
+## Iniciando
+```
+git init
+
+git remote add origin https://github.com/Calevin/UnMarketSpringBoot.git
+```
