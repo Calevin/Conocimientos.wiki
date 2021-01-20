@@ -33,10 +33,35 @@
 * El interface ApplicationContext es el responsable de construir la Factoria a partir de metadatos, mediante Anotaciones/XML/Codigo Java
 
 ## Bean
-* Definición: @Component .Estereotipos: @Controller, @Repository, @Service
-* Alcance: @Scope("singleton")/@Scope("prototype")
-* Inyección: @Autowired (en constructores/atributos/metodo set) @Qualifier("type-bean") Califica el bean **de un** tipo
-* Ciclo de vida: @PostConstruct/@PreDestroy **EN EL CONSTRUCTOR NO SE HAN RESUELTO LAS DEPENDENCIAS** 
+### Definición: 
+```@Component``` .Estereotipos: 
+* ```@Controller```
+* ```@Repository```
+* ```@Service```
+### Alcance:
+* ```@Scope("singleton")```
+* ```@Scope("prototype")```
+### Inyección: 
+* ```@Autowired```: en constructores/atributos/metodo set
+* ```@Qualifier("type-bean")``` Califica el bean **de un** tipo
+### Ciclo de vida: 
+* EN EL CONSTRUCTOR NO SE HAN RESUELTO LAS DEPENDENCIAS!!
+* ```@PostConstruct```
+* ```@PreDestroy``` **EN EL CONSTRUCTOR NO SE HAN RESUELTO LAS DEPENDENCIAS** 
+
+## Recursos
+ Acceso a ficheros de recursos para configuración de la aplicación
+### Tipos: 
+* properties
+* yaml
+* json...
+### Localización: 
+* ```@PropertySource("classpath:application.properties")``` Valor por defecto
+* ```@PropertySource("file:///C:/Temp/application.properties")``` En la ruta indicada
+* ```@PropertySource("http://server/application.properties")``` En la URL indicada
+### Acceso: 2 Opciones
+* Opcion 1: ```@Value("${prop.name}") private String name;``` 
+* Opcion 2: Se debe pedir la inyección del bean enviroment y consultar la propiedad
 
 
 # LINKS:
