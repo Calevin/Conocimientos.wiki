@@ -32,7 +32,11 @@
 * A los objetos manejados por la Factoria se los denomina **beans**
 * El interface ApplicationContext es el responsable de construir la Factoria a partir de metadatos, mediante Anotaciones/XML/Codigo Java
 
-
+## Bean
+* Definición: Anotación: @Component .Estereotipos: @Controller, @Repository, @Service
+* Alcance: @Scope("singleton")/@Scope("prototype")
+* Inyección: @Autowired (en constructores/atributos/metodo set) @Qualifier("type-bean") Califica el bean **de un** tipo
+* Ciclo de vida: @PostConstruct/@PreDestroy
 
 
 # LINKS:
