@@ -64,6 +64,22 @@
 * Opcion 1: ```@Value("${prop.name}") private String name;``` 
 * Opcion 2: Se debe pedir la inyección del bean enviroment y consultar la propiedad
 
+## Test
+ 4 "niveles":
+
+### Test Unitarios
+* Se pueden realizar mediante JUnit, sin inyección de Spring
+### Test Unitarios con inyección de Spring
+* Se deben incluir las siguientes anotaciones en la clase de Test
+```Java
+@ExtendWith(SpringExtension.class)
+@SpringBootTest
+@TestPropertySource(locations = "classpath:test.properties")
+```
+### Test Unitarios, inyección de mocks 
+* Mock: Es un objeto que imita el comportamiento de otro objeto de una forma controlada y simplificada
+* Se utiliza la inyeccion de Spring para instanciar la clase de prueba e inyectarle el mock
+ 
 
 # LINKS:
 [Repo](https://github.com/miw-upm/betca-spring)
