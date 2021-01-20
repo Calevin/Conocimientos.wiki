@@ -78,8 +78,10 @@
 ```
 ### Test Unitarios, inyección de mocks 
 * Mock: Es un objeto que imita el comportamiento de otro objeto de una forma controlada y simplificada
-* Se utiliza la inyeccion de Spring para instanciar la clase de prueba e inyectarle el mock
- 
+* Se utiliza la inyección de Spring para instanciar la clase de prueba e inyectarle el mock
+
+### Test de Integracion
+* Se utiliza la inyección de Spring para instanciar la clase de prueba y todos sus beans dependientes 
 
 # LINKS:
 [Repo](https://github.com/miw-upm/betca-spring)
