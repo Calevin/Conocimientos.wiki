@@ -1,30 +1,37 @@
-# Spring
+# [Spring](https://spring.io/)
  Fronted esta derivando a framework JS mientras que que se usan tecnologías como Spring para montar el backend en un API Rest.
- 
- Spring se despliega autocontenido:
+
+**Spring se despliega autocontenido**:
 * Desarrollo: con servidor web embebido (Tomcat/Jetty) y con base de datos embebida (H2/Mongodb)
 * Producción: con servidor web embebido (Tomcat/Jetty) y base de datos externa (Oracle/MySQl/etc)
+ 
+ Los servidores de aplicaciones (GlassFish/TemEE/JBoss/WebSphere/WebLogic) se volvieron pesados, costosos, lentos para evolucionar, en cambio Spring es un framework ligero y de código abierto.
+ Esta organizado por módulos independientes, y pueden integrarse con otros frameworks, adopta rápido nuevas tendencias.
 
-## Ventajas
-* Inyección de dependencias: Bajo acoplamiento...
+* Spring Framework: El Spring basico
+* Spring Boot: Resuelve dependencias, hace enbebido el servidor web, la DB, etc
+* Spring Data: Resuelve la capa DAO
+* Spring Security: Seguridad
+* Spring Batch: Procesos en lotes
+* Spring Rest Docs
+* Spring Cloud:
+* Spring Social: Conectarse con redes sociales
+* Spring LDAP:
+* Spring HATEOAS:
+* Spring ...
 
-## Módulos del Core
-### Infraestructura
-* POA: Programación Orientada a Aspectos
+## [Spring Framework](https://spring.io/projects/spring-framework)
+ El nucleo de todo
 
-### Acceso a Datos
-* JDBC
-* ORM
-* Transactions
+## [Spring Boot](https://spring.io/projects/spring-boot)
+* Facilita la creación de aplicaciones, gestionando las dependencias y embebiendo en el JAR final las aplicaciones complementarias necesarias (motor BD, ORM, servidor web, etc...)
+* La mayoría de las aplicaciones Spring Boot necesitan muy poca configuración de Spring
 
-### Contenedor central
-* Beans: 
-* Core:
-* SpEL: Potente lenguaje de expresiones que permite manipular objetos en tiempo de ejecucion
-* Context: Almacen de los beans en memoria
+## Inyección de dependencias
+* Spring framework implementa la DI (Dependency Injection), se hace responsable de crear objetos, configurarlos y ensamblarlos. _Es una gran Factoria._
+* A los objetos manejados por la Factoria se los denomina **beans**
+* El interface ApplicationContext es el responsable de construir la Factoria a partir de metadatos, mediante Anotaciones/XML/Codigo Java
 
-### Web/MVC
-### Test
 
 
 
