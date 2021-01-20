@@ -1,18 +1,13 @@
-## AssertThat
  Aportan claridad
-
-* equalTo
-* hasItem
-* not
-* is
-* greaterThan
-
+ 
+ Ejemplo:
 ```java
 import static org.hamcrest.MatcherAssert.assertThat; 
 import static org.hamcrest.Matchers.*;
 
 assertThat( valorEsperado equalTo ( obj.getValor() ) )
 ```
+
 ### Core
 * anything: always matches, useful if you don’t care what the object under test is
 * describedAs: decorator to adding custom failure description
@@ -30,11 +25,23 @@ assertThat( valorEsperado equalTo ( obj.getValor() ) )
 * notNullValue, nullValue: test for null
 * sameInstance: test object identity
 
+### Beans
+* hasProperty: test JavaBeans properties
+
 ### Collections
 * array: test an array’s elements against an array of matchers
 * hasEntry, hasKey, hasValue: test a map contains an entry, key or value
 * hasItem, hasItems: test a collection contains elements
 * hasItemInArray: test an array contains an element
+
+### Number
+* closeTo: test floating point values are close to a given value
+* greaterThan, greaterThanOrEqualTo, lessThan, lessThanOrEqualTo: test ordering
+
+### Text
+* equalToIgnoringCase: test string equality ignoring case
+* equalToIgnoringWhiteSpace: test string equality ignoring differences in runs of whitespace
+* containsString, endsWith, startsWith: test string matching
 
 ## Links
 [Java Hamcrest tutorial](http://hamcrest.org/JavaHamcrest/tutorial)
