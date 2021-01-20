@@ -31,6 +31,7 @@
 * Spring framework implementa la DI (Dependency Injection), se hace responsable de crear objetos, configurarlos y ensamblarlos. _Es una gran Factoria._
 * A los objetos manejados por la Factoria se los denomina **beans**
 * El interface ApplicationContext es el responsable de construir la Factoria a partir de metadatos, mediante Anotaciones/XML/Codigo Java
+* Spring no puede inyectar a una clase que no sea un bean (toda clase que tenga un @Autowired va a tener el @Component o similar)
 
 ## Bean
 ### Definición: 
@@ -65,4 +66,6 @@
 
 
 # LINKS:
+[Repo](https://github.com/miw-upm/betca-spring)
+
 http://www.jtech.ua.es/j2ee/publico/spring-2012-13/sesion01-apuntes.html
