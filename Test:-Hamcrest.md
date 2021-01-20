@@ -14,3 +14,5 @@ import static org.hamcrest.Matchers.*;
 assertThat( valorEsperado equalTo ( obj.getValor() ) )
 ```
 
+## Links
+[Java Hamcrest tutorial](http://hamcrest.org/JavaHamcrest/tutorial)
