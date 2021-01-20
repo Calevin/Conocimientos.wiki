@@ -43,6 +43,9 @@
 Podemos reducir la cantidad de código moviendo las partes comunes de preparación a una función que se ejecute antes de cada prueba.
 Con @Before le indicamos a JUnit la función que debe ejecutar antes de cada prueba.
 
+## El concepto de Test Double
+ Un Test Double es un duplicado de un objeto
+
 
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
