@@ -1,4 +1,13 @@
-## Ejemplo simular comportarmiento de una interface
+## Maven
+```xml
+<dependency>
+    <groupId>org.mockito</groupId>
+    <artifactId>mockito-core</artifactId>
+    <version>3.7.7</version>
+    <scope>test</scope>
+</dependency>
+```
+## Ejemplo simular comportamiento de una interface
 ```Java
   PaymentGateway paymentGateway;
   PaymentProcessor paymentProcessor;
