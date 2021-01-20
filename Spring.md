@@ -1,10 +1,16 @@
 # Spring
+ Fronted esta derivando a framework JS mientras que que se usan tecnologías como Spring para montar el backend en un API Rest.
+ 
+ Spring se despliega autocontenido:
+* Desarrollo: con servidor web embebido (Tomcat/Jetty) y con base de datos embebida (H2/Mongodb)
+* Producción: con servidor web embebido (Tomcat/Jetty) y base de datos externa (Oracle/MySQl/etc)
+
 ## Ventajas
 * Inyección de dependencias: Bajo acoplamiento...
 
 ## Módulos del Core
 ### Infraestructura
-* POA: Programacion Orientada a Aspectos
+* POA: Programación Orientada a Aspectos
 
 ### Acceso a Datos
 * JDBC
