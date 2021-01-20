@@ -43,8 +43,9 @@
 Podemos reducir la cantidad de código moviendo las partes comunes de preparación a una función que se ejecute antes de cada prueba.
 Con @Before le indicamos a JUnit la función que debe ejecutar antes de cada prueba.
 
-## El concepto de Test Double
- Un Test Double es un duplicado de un objeto
+## Test Double (Stub)
+ Un Test Double es un duplicado de un objeto. Los Test Double mas comunes son los stubs.
+ El stub tiene definido una respuesta especifica para determinado parámetro en un metodo.
 
 
 ### Fuentes:
