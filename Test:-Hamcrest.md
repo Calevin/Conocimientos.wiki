@@ -43,5 +43,15 @@ assertThat( valorEsperado equalTo ( obj.getValor() ) )
 * equalToIgnoringWhiteSpace: test string equality ignoring differences in runs of whitespace
 * containsString, endsWith, startsWith: test string matching
 
+### Sugar
+Hamcrest strives to make your tests as readable as possible. For example, the is matcher is a wrapper that doesn’t add any extra behavior to the underlying matcher. The following assertions are all equivalent:
+
+```java
+assertThat(theBiscuit, equalTo(myBiscuit)); 
+assertThat(theBiscuit, is(equalTo(myBiscuit))); 
+assertThat(theBiscuit, is(myBiscuit));
+```
+
+
 ## Links
 [Java Hamcrest tutorial](http://hamcrest.org/JavaHamcrest/tutorial)
