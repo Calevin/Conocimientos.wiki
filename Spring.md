@@ -56,7 +56,7 @@
 * yaml
 * json...
 ### Localización: 
-* ```@PropertySource("classpath:application.properties")``` Valor por defecto
+* ```@PropertySource("classpath:application.properties")``` Valor por defecto: src/main/resources
 * ```@PropertySource("file:///C:/Temp/application.properties")``` En la ruta indicada
 * ```@PropertySource("http://server/application.properties")``` En la URL indicada
 ### Acceso: 2 Opciones
