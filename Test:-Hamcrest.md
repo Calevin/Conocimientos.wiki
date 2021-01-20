@@ -12,7 +12,9 @@ assertThat( valorEsperado equalTo ( obj.getValor() ) )
 * anything: always matches, useful if you don’t care what the object under test is
 * describedAs: decorator to adding custom failure description
 * is: decorator to improve readability: see “Sugar”, below
-
+```
+assertThat(2.0, is(rta));
+```
 ### Logical
 * allOf: matches if all matchers match, short circuits (like Java &&)
 * anyOf: matches if any matchers match, short circuits (like Java ||)
