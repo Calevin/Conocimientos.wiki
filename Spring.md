@@ -36,7 +36,7 @@
 * Definición: @Component .Estereotipos: @Controller, @Repository, @Service
 * Alcance: @Scope("singleton")/@Scope("prototype")
 * Inyección: @Autowired (en constructores/atributos/metodo set) @Qualifier("type-bean") Califica el bean **de un** tipo
-* Ciclo de vida: @PostConstruct/@PreDestroy
+* Ciclo de vida: @PostConstruct/@PreDestroy **EN EL CONSTRUCTOR NO SE HAN RESUELTO LAS DEPENDENCIAS** 
 
 
 # LINKS:
