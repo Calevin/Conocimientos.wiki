@@ -37,5 +37,8 @@
 ## Spy
  Graba invocaciones
 
+## Mock
+ Sustituyen métodos + Graba invocaciones (combina Stubs y Spy)
+
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
