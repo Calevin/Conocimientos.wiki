@@ -148,3 +148,10 @@ public PeliculaService(PeliculaDao peliculaDao) {...}
 * Si el método setter tiene alguna “lógica especial”, sería adecuado.
 * Para atributos final, usamos el constructor
 
+### @AUTOWIRED NO SATISFECHO
+**Si @Autowired no encuentra ningún bean candidato produce excepción.**
+
+ Podemos modificar este comportamiento para que deje la dependencia sin satisfacer, pero sin excepción:
+* @Autowired(required=false)
+* @Nullable (Spring 5)
+* Optional<?> (Java 8)
