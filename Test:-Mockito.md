@@ -7,7 +7,16 @@
     <scope>test</scope>
 </dependency>
 ```
-## Ejemplo simular comportamiento de una interface
+## Ejemplo simular comportamiento respuesta metodo
+```Java
+// Crear mock
+UnaClase unMock = Mockito.mock(UnaClase.class);
+
+// Definir comportamiento
+Mockito.when(unMock.metodo()).thenReturn(10);
+```Java
+
+## Ejemplos
 ```Java
   PaymentGateway paymentGateway;
   PaymentProcessor paymentProcessor;
