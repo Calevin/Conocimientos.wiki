@@ -94,3 +94,9 @@ saludador3 = appContext.getBean(Saludator.class);
 * Se creará un objeto por cada ServletContext.
 * En la práctica, se trata de un objeto por cada instancia de la aplicación.
 
+## CICLO DE VIDA DE UN BEAN
+* Podemos interactuar mediante callbacks
+* Después de que se instancie/Antes de que se destruya.
+* Interfaces InitializingBean y DisposableBean.
+* También a través de XML.
+
