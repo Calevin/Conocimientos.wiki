@@ -26,19 +26,12 @@
 2. Llamamos al método que estamos probando.
 3. Comprobamos los resultados.
 
-
-## Dummy 
- Es un objeto vacío
-
-## Test Double (Stub)
- Un Test Double es un duplicado de un objeto. Los Test Double mas comunes son los stubs.
- El stub tiene definido una respuesta especifica para determinado parámetro en un metodo.
-
-## Spy
- Graba invocaciones
-
-## Mock
- Sustituyen métodos + Graba invocaciones (combina Stubs y Spy)
+## Tipologías
+* Dummy: Es un objeto vacío
+* Test Double (Stub): Un Test Double es un duplicado de un objeto. Los Test Double mas comunes son los stubs.  El stub tiene definido una respuesta especifica para determinado parámetro en un metodo.
+* Spy: Graba invocaciones
+* Mock: Sustituyen métodos + Graba invocaciones (combina Stubs y Spy)
+* Fake:  Simula Objeto real
 
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
