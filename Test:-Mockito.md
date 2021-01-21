@@ -7,13 +7,23 @@
     <scope>test</scope>
 </dependency>
 ```
-## Ejemplo simular comportamiento respuesta metodo
+## Simular comportamiento respuesta metodo
 ```Java
 // Crear mock
 UnaClase unMock = Mockito.mock(UnaClase.class);
 
 // Definir comportamiento
 Mockito.when(unMock.metodo()).thenReturn(10);
+```Java
+
+## Verificar que un metodo fue llamado
+```Java
+// Crear mock
+UnaClase unMock = Mockito.mock(UnaClase.class);
+
+// Verificar cuantas veces fue llamado con determinado parametro
+int unParametro = 1;
+Mockito.verify(unMock , Mockito.times(1)).unMetodo(unParametro );
 ```Java
 
 ## Ejemplos
