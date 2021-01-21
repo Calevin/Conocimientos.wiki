@@ -7,6 +7,15 @@
     <scope>test</scope>
 </dependency>
 ```
+ Para usar inyección. [VER](https://www.baeldung.com/mockito-junit-5-extension) 
+```xml
+<dependency>
+    <groupId>org.mockito</groupId>
+    <artifactId>mockito-junit-jupiter</artifactId>
+    <version>2.23.0</version>
+    <scope>test</scope>
+</dependency>	
+```
 ## Simular comportamiento respuesta método
  Verificar estado
 ```Java
