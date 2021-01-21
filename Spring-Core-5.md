@@ -209,3 +209,18 @@ public void init() { … }
 @PreDestroy
 public void destroy() { … }
 ```
+## ESCANEO DE COMPONENTES
+* Hasta ahora hemos tenido que declarar en XML todos nuestros beans.
+* Las anotaciones permiten ahorrarnos mucho xml verboso.
+* Aun así, es necesaria la declaración xml.
+* Spring proporciona la posibilidad de detectar candidatos a ser beans gestionados por el contenedor.
+
+## ESCANEO DE COMPONENTES
+* Los candidatos serán clases específicas (incluso según un criterio de búsqueda) y que tengan la metainformación necesaria.
+* Declaramos un paquete base sobre el que hacer el escaneo:
+```xml
+<beans ...>
+  <context:component-scan
+     base-package="com.openwebinars.stereotypes" />
+</beans>
+```
