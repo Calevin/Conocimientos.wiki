@@ -122,6 +122,7 @@ Spring define algunos BeanPostProcessor útiles:
 * Permite evitar NPE
 
 ## @AUTOWIRED
+**@Inject: sería la equivalente al uso de la anotación de Spring @Autowired**
 * Tiene el mismo efecto que la configuración vía XML.
 * Busca un bean adecuado y lo inyecta en la dependencia.
 * Se realiza un autocableado byType
@@ -157,6 +158,7 @@ public PeliculaService(PeliculaDao peliculaDao) {...}
 * Optional<?> (Java 8)
 
 ## USO DE PRIMARY Y @QUALIFIER
+**@Named: sería la equivalente al uso de la anotación de Spring @Qualifier**
 ### PROBLEMAS CUANDO HAY MÁS DE UN BEAN DE UN TIPO
 * @Autowired no funciona correctamente cuando hay más de un candidato de un mismo tipo.
 * Necesitamos un mecanismo que nos permita indicar qué bean es el más adecuado o el seleccionado.
