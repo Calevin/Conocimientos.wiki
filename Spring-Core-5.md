@@ -10,6 +10,10 @@
 ## INVERSIÓN DE CONTROL E INYECCIÓN DE DEPENDENCIAS
 * Principio de diseño (o patrón)
 * El objetivo es conseguir desacoplar objetos.
+* Propuesto por Martin Fowler
+* Idea principal : Dejar que sea otro el que controle el flujo del programa (por ejemplo, un framework)
 
 ### Principio de Hollywood
-```No nos llames. Nosotros te llamaremos a tí.```
+```No nos llames. Nosotros te llamaremos a ti.```
+
+
