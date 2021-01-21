@@ -327,3 +327,24 @@ public class AppConfig {
 }
 ```
 
+### ÁMBITO DE UN @BEAN
+ Podemos definir su ámbito a través de anotaciones.
+* Scope(“singleton”): por defecto
+* Scope(“prototype”)
+* @RequestScope: En un contexto web
+* @SessionScope: En un contexto web
+* @ApplicationScope: En un contexto web
+
+### USO DE @PRIMARY
+* Ante varios beans de un tipo, es el primer candidato (primus inter pares)
+* A nivel de clase (@Component y derivados)
+* A nivel de método (@Bean)
+```java
+@Primary
+@Component
+public class HibernateFooRepository extends FooRepository {
+  public HibernateFooRepository(SessionFactory sessionFactory) {
+  // ...
+  }
+}
+```
