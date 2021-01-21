@@ -8,6 +8,9 @@
   <scope>test</scope>
 </dependency>
 ```
+## Eclipse: 
+1. Go to : Window > Preferences > Java > Editor > Content Assist > Favorites > New Type 
+2. Enter : org.assertj.core.api.Assertions and click OK . Check that you see org.assertj.core.api.Assertions.* in Favorites.
 
 ## Import
 ```java
