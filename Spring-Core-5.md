@@ -37,3 +37,14 @@
 ### ¿CÓMO PUEDO USAR EL CONTENEDOR DE IoC?
 * org.springframework.context.ApplicationContext: Responsable de crear instancias, configurar y ensamblar los beans.
 * Se consigue a través de los metadatos: XML/Anotaciones/Java
+
+```java
+// 1. getBean con ID y casting
+saludador1 = (Saludator) appContext.getBean("saludator");
+
+// 2. getBean con ID y tipo
+saludador2 = appContext.getBean("saludator", Saludator.class);
+
+// 3. getBean con tipo
+saludador3 = appContext.getBean(Saludator.class);
+```
