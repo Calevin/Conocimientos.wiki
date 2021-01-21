@@ -76,3 +76,9 @@ saludador3 = appContext.getBean(Saludator.class);
 ### ÁMBITO PROTOTYPE
 * Se crea una instancia cada vez que se le requiere.
 * Estas instancias se crean en tiempo de ejecución.
+
+### ÁMBITOS WEB
+* Solo disponibles con un contexto web (por ejemplo, XmlWebApplicationContext).
+* En caso de usar otros no web (por ejemplo ClassPathXmlApplicationContext) producirá excepción.
+* Ámbitos: Request, Session, Application, WebSocket.
+
