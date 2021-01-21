@@ -61,3 +61,14 @@ saludador3 = appContext.getBean(Saludator.class);
  Ventajas:
 * Reduce la configuración necesaria
 * Útil durante el desarrollo. Permite requerir objetos sin configurarlo explícitamente.
+
+## ÁMBITO DE UN BEAN
+* Cuando definimos un bean (por ejemplo, en XML) creamos una receta.
+* Esta nos permite crear instancias reales de la clase sobre la que definimos el bean.
+* A partir de esa receta, es posible crear muchas instancias.
+* Podemos configurar el ámbito de un bean a nivel de configuración (sin tener que hacerlo al viejo estilo).
+
+### ÁMBITO SINGLETON
+* Solamente se crea una instancia compartida de esa clase.
+* Toda las referencias que obtengamos a ese bean serán el mismo objeto en memoria.
+* Es el ámbito por defecto.
