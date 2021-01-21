@@ -168,4 +168,7 @@ public PeliculaService(PeliculaDao peliculaDao) {...}
 * Si hay más de un bean primary, se lanza excepción.
 * Valor por defecto primary=false
 
-
+### USO DE @QUALIFIER
+* Nos permite afinar mucho más el autocableado.
+* Podemos seleccionar que bean específico (de entre varios de un tipo) queremos inyectar.
+* Mecanismo extensible.
