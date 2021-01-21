@@ -22,9 +22,9 @@
 
 ## Partes de un test
 
-1. Se preparan los objetos que vamos a probar.
-2. Llamamos al método que estamos probando.
-3. Comprobamos los resultados.
+1. [Given] Se preparan los objetos que vamos a probar.
+2. [When] Llamamos al método que estamos probando.
+3. [Then] Comprobamos los resultados.
 
 ## Tipologías
 * Dummy: Es un objeto vacío
