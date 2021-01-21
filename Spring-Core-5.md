@@ -348,3 +348,14 @@ public class HibernateFooRepository extends FooRepository {
   }
 }
 ```
+```java
+@Configuration
+public class MovieConfiguration {
+ @Bean
+ @Primary
+ public MovieCatalog firstMovieCatalog() { ... }
+ @Bean
+ public MovieCatalog secondMovieCatalog() { ... }
+ // ...
+}
+```
