@@ -48,3 +48,8 @@ saludador2 = appContext.getBean("saludator", Saludator.class);
 // 3. getBean con tipo
 saludador3 = appContext.getBean(Saludator.class);
 ```
+
+### TIPOS DE INYECCIÓN DE DEPENDENCIAS
+* Vía setter (o property)
+* Vía constructor
+* Referencias entre beans
