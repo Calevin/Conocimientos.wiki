@@ -172,3 +172,31 @@ public PeliculaService(PeliculaDao peliculaDao) {...}
 * Nos permite afinar mucho más el autocableado.
 * Podemos seleccionar que bean específico (de entre varios de un tipo) queremos inyectar.
 * Mecanismo extensible.
+
+ El mecanismo más sencillo es usar el nombre del bean.
+```java
+@Autowired
+@Qualifier("catalogoClasicas")
+private CatalogoPeliculas catalogoPeliculas;
+```
+ También podemos usar @Qualifier a nivel de argumento de un método.
+```java
+@Autowired
+public void prepare(@Qualifier("main") MovieCatalog movieCatalog) {
+```
+### EXTENDIENDO @QUALIFIER
+ Podemos crear nuestras propias anotaciones para extender @Qualifier
+```java
+@Target({ElementType.FIELD, ElementType.PARAMETER})
+@Retention(RetentionPolicy.RUNTIME)
+@Qualifier
+public @interface Epoca {
+    String value();
+}
+```
+ Uso
+```java
+@Autowired
+@Epoca("clasicas")
+private CatalogoPeliculas catalogoPeliculas;
+```
