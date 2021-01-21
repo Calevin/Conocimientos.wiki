@@ -6,3 +6,7 @@
 * Modelo-Vista-Controlador (Spring MVC): separa la lógica y los datos de la interfaz y el control de peticiones.
 * Front Controller (Spring MVC): un solo controlador maneja todas las peticiones.
 * Factory (Spring IoC): centralización de la construcción de objetos.
+
+## INVERSIÓN DE CONTROL E INYECCIÓN DE DEPENDENCIAS
+* Principio de diseño (o patrón)
+* El objetivo es conseguir desacoplar objetos.
