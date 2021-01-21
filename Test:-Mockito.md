@@ -37,6 +37,13 @@ int unParametro = 1;
 Mockito.verify(unMock , Mockito.times(1)).unMetodo(unParametro );
 ```
 
+## Mock por inyección 
+```Java
+@ExtendWith(MockitoExtension.class)
+class TestConInyeccion {
+	@Mock UnaClase unMock;
+```
+
 ## Ejemplos
 ```Java
   PaymentGateway paymentGateway;
