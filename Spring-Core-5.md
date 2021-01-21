@@ -100,3 +100,11 @@ saludador3 = appContext.getBean(Saludator.class);
 * Interfaces InitializingBean y DisposableBean.
 * También a través de XML.
 
+## BEANPOSTPROCESSOR
+ Spring permite extender el contenedor de IoC.
+
+ BeanPostProcessor es un interfaz que nos permite gestionar:
+* Instanciación
+* Configuración
+* Inyección de dependencias
+* Podemos definir cuantos procesadores necesitemos.
