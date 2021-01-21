@@ -258,5 +258,13 @@ public class AppConfig {
   }
 }
 ```
-
-
+### INSTANCIACIÓN DEL CONTENEDOR
+ Ahora usamos: AnnotationConfigApplicationContext. Recibe como argumento la/s clase/s que tienen alguna configuración.
+```java
+public static void main(String[] args) {
+ ApplicationContext appContext = new
+ AnnotationConfigApplicationContext(AppConfig.class);
+ Saludator saludator = appContext.getBean(Saludator.class);
+ //…
+}
+```
