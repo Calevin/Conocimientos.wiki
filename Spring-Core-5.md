@@ -302,3 +302,28 @@ public TransferServiceImpl transferService() {
  return new TransferServiceImpl();
 }
 ```
+
+### DECLARACIÓN DE UN BEAN
+ El tipo de retorno puede ser un interfaz o supertipo de la clase instanciada.
+```java
+@Bean
+public TransferService transferService() {
+ return new TransferServiceImpl();
+}
+```
+### DEPENDENCIAS DE UN BEAN
+* Un método @Bean puede recibir cero o más parámetros.
+* Los objetos son dependencias del bean definido.
+* El contenedor inyectará las mismas (al estilo de la inyección por constructor)
+
+El contenedor se encargará de inyectar la dependencia de tipo AccountRepository.
+```java
+@Configuration
+public class AppConfig {
+ @Bean
+ public TransferService transferService(AccountRepository accountRepository) {
+   return new TransferServiceImpl(accountRepository);
+ }
+}
+```
+
