@@ -1,3 +1,19 @@
+## Maven
+```xml
+<dependency>
+	<groupId>org.junit.jupiter</groupId>
+	<artifactId>junit-jupiter-api</artifactId>
+	<version>5.7.0</version>
+	<scope>test</scope>
+</dependency>
+<dependency>
+	<groupId>org.junit.jupiter</groupId>
+	<artifactId>junit-jupiter-engine</artifactId>
+	<version>5.7.0</version>
+	<scope>test</scope>
+</dependency>
+```
+
 ## Ejemplo
 ```java
 	@Test
