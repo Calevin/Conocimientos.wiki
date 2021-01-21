@@ -72,3 +72,7 @@ saludador3 = appContext.getBean(Saludator.class);
 * Solamente se crea una instancia compartida de esa clase.
 * Toda las referencias que obtengamos a ese bean serán el mismo objeto en memoria.
 * Es el ámbito por defecto.
+
+### ÁMBITO PROTOTYPE
+* Se crea una instancia cada vez que se le requiere.
+* Estas instancias se crean en tiempo de ejecución.
