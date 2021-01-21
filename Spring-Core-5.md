@@ -235,3 +235,10 @@ public class PeliculaService {
   //..
 }
 ```
+## ESTEREOTIPOS
+* @Component: Estereotipo básico. Los demás son derivados de él.
+* @Service: orientado a las clases servicio, lógica de negocio, ...
+* @Repository: clases de acceso a datos (DAO)
+* @Controller: clases que sirven para gestionar las peticiones recibidas.
+
+
