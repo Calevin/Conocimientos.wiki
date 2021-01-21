@@ -24,15 +24,28 @@ assertThat(fellowshipOfTheRing).hasSize(9)
                                .doesNotContain(sauron);
 ```
 ### Extracting
- Extracting de un campo
+ Extracción de un campo
 ```java
 assertThat(fellowshipOfTheRing).extracting(TolkienCharacter::getName)
                                .doesNotContain("Sauron", "Elrond");
 ```
- Extracting de múltiples valores
+ Extracción de múltiples valores
 ```java
 assertThat(fellowshipOfTheRing).extracting("name", "age", "race.name")
                                .contains(tuple("Boromir", 37, "Man"),
                                          tuple("Sam", 38, "Hobbit"),
                                          tuple("Legolas", 1000, "Elf"));
 ```
+
+### Filtrado
+```java
+assertThat(fellowshipOfTheRing).filteredOn(character -> character.getName().contains("o"))
+                               .containsOnly(aragorn, frodo, legolas, boromir);
+```
+### Combinando filtrado y extracción
+```java
+assertThat(fellowshipOfTheRing).filteredOn(character -> character.getName().contains("o"))
+                               .containsOnly(aragorn, frodo, legolas, boromir)
+                               .extracting(character -> character.getRace().getName())
+```
+                               .contains("Hobbit", "Elf", "Man");
