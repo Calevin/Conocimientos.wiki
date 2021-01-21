@@ -202,3 +202,10 @@ public @interface Epoca {
 @Epoca("clasicas")
 private CatalogoPeliculas catalogoPeliculas;
 ```
+## USO DE @POSTCONSTRUCT Y @PREDESTROY
+```java
+@PostConstruct
+public void init() { … }
+@PreDestroy
+public void destroy() { … }
+```
