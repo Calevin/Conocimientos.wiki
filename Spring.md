@@ -1,4 +1,6 @@
 # [Spring](https://spring.io/)
+ Spring es un framework de código abierto para la creación de aplicaciones empresariales Java; tiene estructura modular y una gran flexibilidad para implementar diferentes tipos de arquitecturas según las necesidades de la aplicación. 
+
  Fronted esta derivando a framework JS mientras que que se usan tecnologías como Spring para montar el backend en un API Rest.
 
 **Spring se despliega autocontenido**:
