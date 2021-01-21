@@ -1,3 +1,4 @@
+[AssertJ Core](https://assertj.github.io/doc/#assertj-core)
 ## Maven
 ```xml
 <dependency>
@@ -31,6 +32,7 @@ assertThat(frodo.getName()).startsWith("Fro")
 ```
 
 ## Collections
+[Iterable and array assertions](https://assertj.github.io/doc/#assertj-core-group-assertions)
 ```java
 // fellowshipOfTheRing is a List<TolkienCharacter>
 assertThat(fellowshipOfTheRing).hasSize(9)
