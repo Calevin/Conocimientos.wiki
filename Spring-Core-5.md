@@ -249,5 +249,14 @@ public class PeliculaService {
 ### ANOTACIONES CLAVE
 * @Configuration: A nivel de clase indica que una clase va a definir uno o más @Bean
 * @Bean: A nivel de método. Equivalente a <bean … />
+```java
+@Configuration
+public class AppConfig {
+  @Bean
+  public Saludator saludator() {
+    return new Saludator();
+  }
+}
+```
 
 
