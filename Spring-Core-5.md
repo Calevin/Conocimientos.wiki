@@ -108,3 +108,9 @@ saludador3 = appContext.getBean(Saludator.class);
 * Configuración
 * Inyección de dependencias
 * Podemos definir cuantos procesadores necesitemos.
+
+Spring define algunos BeanPostProcessor útiles:
+* AutowiredAnnotationBeanPostProcessor
+* RequiredAnnotationBeanPostProcessor
+* CommonAnnotationBeanPostProcessor
+* PersistenceAnnotationBeanPostProcessor
