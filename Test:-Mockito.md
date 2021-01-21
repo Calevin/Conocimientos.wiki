@@ -7,7 +7,8 @@
     <scope>test</scope>
 </dependency>
 ```
-## Simular comportamiento respuesta metodo
+## Simular comportamiento respuesta método
+ Verificar estado
 ```Java
 // Crear mock
 UnaClase unMock = Mockito.mock(UnaClase.class);
@@ -16,7 +17,8 @@ UnaClase unMock = Mockito.mock(UnaClase.class);
 Mockito.when(unMock.metodo()).thenReturn(10);
 ```
 
-## Verificar que un metodo fue llamado
+## Verificar que un método fue llamado
+ Verificar comportamiento
 ```Java
 // Crear mock
 UnaClase unMock = Mockito.mock(UnaClase.class);
