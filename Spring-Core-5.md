@@ -1,0 +1,8 @@
+## ¿QUÉ PATRONES DE DISEÑO USAREMOS CON SPRING?
+* Inyección de dependencias
+* Singleton (Ámbitos de bean): restringe la creación de objetos de un tipo a uno solo
+* Prototype Ámbitos de bean: permite la creación de nuevos objetos duplicándolos.
+*  Proxy (AOP): proporciona un sustituto o representante de un objeto, para controlar el acceso a este
+* Modelo-Vista-Controlador (Spring MVC): separa la lógica y los datos de la interfaz y el control de peticiones.
+* Front Controller (Spring MVC): un solo controlador maneja todas las peticiones.
+* Factory (Spring IoC): centralización de la construcción de objetos.
