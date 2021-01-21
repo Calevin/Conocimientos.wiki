@@ -77,8 +77,20 @@ saludador3 = appContext.getBean(Saludator.class);
 * Se crea una instancia cada vez que se le requiere.
 * Estas instancias se crean en tiempo de ejecución.
 
-### ÁMBITOS WEB
+## ÁMBITOS WEB
 * Solo disponibles con un contexto web (por ejemplo, XmlWebApplicationContext).
 * En caso de usar otros no web (por ejemplo ClassPathXmlApplicationContext) producirá excepción.
 * Ámbitos: Request, Session, Application, WebSocket.
+
+### ÁMBITO REQUEST
+* Se creará un objeto por cada petición HTTP.
+* Cuando la petición termina de procesarse, se descarta el objeto.
+
+### ÁMBITO SESSION
+* Se creará un objeto por cada sesión HTTP que se cree.
+* Cuando la sesión se destruye, se descarta el objeto.
+
+### ÁMBITO APPLICATION
+* Se creará un objeto por cada ServletContext.
+* En la práctica, se trata de un objeto por cada instancia de la aplicación.
 
