@@ -30,3 +30,7 @@
 
 ### BEANS
  Se trata de un objeto (cualquiera) gestionado por nuestro contenedor de inversión de control.
+
+### ¿CÓMO PUEDO USAR EL CONTENEDOR DE IoC?
+* org.springframework.context.ApplicationContext: Responsable de crear instancias, configurar y ensamblar los beans.
+* Se consigue a través de los metadatos: XML/Anotaciones/Java
