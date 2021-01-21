@@ -241,7 +241,13 @@ public class PeliculaService {
 * @Repository: clases de acceso a datos (DAO)
 * @Controller: clases que sirven para gestionar las peticiones recibidas.
 
-# JAVACONFIG
+## JAVACONFIG
 * Spring soporta la configuración vía código Java.
 * Nos permite prescindir por completo de XML.
 * Podemos combinar el uso de JavaConfig con las anotaciones trabajadas en el bloque anterior.
+
+### ANOTACIONES CLAVE
+* @Configuration: A nivel de clase indica que una clase va a definir uno o más @Bean
+* @Bean: A nivel de método. Equivalente a <bean … />
+
+
