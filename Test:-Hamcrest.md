@@ -1,6 +1,15 @@
- Aportan claridad
- 
- Ejemplo:
+## Maven
+
+```xml
+<dependency>
+    <groupId>org.hamcrest</groupId>
+    <artifactId>hamcrest</artifactId>
+    <version>2.2</version>
+    <scope>test</scope>
+</dependency>
+```
+
+## Ejemplo:
 ```java
 import static org.hamcrest.MatcherAssert.assertThat; 
 import static org.hamcrest.Matchers.*;
