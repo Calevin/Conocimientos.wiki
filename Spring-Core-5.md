@@ -53,3 +53,11 @@ saludador3 = appContext.getBean(Saludator.class);
 * Vía setter (o property)
 * Vía constructor
 * Referencias entre beans
+
+### INYECCIÓN AUTOMÁTICA
+* Spring permite la inyección automática entre beans que se necesitan.
+* Busca candidatos dentro del contexto.
+
+ Ventajas:
+* Reduce la configuración necesaria
+* Útil durante el desarrollo. Permite requerir objetos sin configurarlo explícitamente.
