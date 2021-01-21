@@ -359,3 +359,23 @@ public class MovieConfiguration {
  // ...
 }
 ```
+
+## INYECCIÓN DE VALORES: @VALUE
+ ¿Cómo podemos inyectar valores de tipo primitivo (por ejemplo, String)? con @Value
+* Uso de ficheros de properties
+* Variables de entorno
+* Valores por defecto
+* En realidad, podemos inyectar valores en otros tipos: wrapper, List, ...
+```
+mensaje=Hola a todos desde un fichero de propiedades!
+```
+```java
+@Component
+public class Saludator {
+  @Value("${mensaje}")
+  private String mensaje;
+  public String saludo() {
+    return mensaje;
+  }
+}
+```
