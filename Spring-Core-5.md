@@ -16,4 +16,14 @@
 ### Principio de Hollywood
 ```No nos llames. Nosotros te llamaremos a ti.```
 
+## INYECCIÓN DE DEPENDENCIAS
+* Es una forma de inversión de control.
 
+## LA BASE DEL IoC CONTAINER
+ Paquetes:
+* org.springframework.beans
+* org.springframework.context
+
+ Los elementos más básicos:
+* BeanFactory: lo elemental para poder manejar cualquier bean objeto.
+* ApplicationContext: superset del anterior. Añade AOP, manejo de recursos, internacionalización, contextos específicos, etc...
