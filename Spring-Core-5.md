@@ -120,3 +120,27 @@ Spring define algunos BeanPostProcessor útiles:
 * No indica cómo cómo debe realizarse la inyección: Explícita, Autowired, etc..
 * Si no se satisface, produce una excepción.
 * Permite evitar NPE
+
+## @AUTOWIRED
+* Tiene el mismo efecto que la configuración vía XML.
+* Busca un bean adecuado y lo inyecta en la dependencia.
+* Se realiza un autocableado byType
+
+### ¿DÓNDE PUEDO USAR @AUTOWIRED?
+* Método setter
+```java
+@Autowired
+public void setPeliculaDao(PeliculaDao peliculaDao) {...}
+```
+* Definición de la propiedad
+```java
+@Autowired
+private PeliculaDao peliculaDao;
+```
+* Constructor
+```java
+@Autowired
+public PeliculaService(PeliculaDao peliculaDao) {...}
+```
+
+
