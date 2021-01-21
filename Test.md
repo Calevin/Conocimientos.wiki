@@ -26,27 +26,16 @@
 2. Llamamos al método que estamos probando.
 3. Comprobamos los resultados.
 
-```java
-	@Test
-	void testSumar() {
-		// Arrange (preparacion)
-		Calculadora calc = new Calculadora();
-		
-		// act (ejecutar)
-		double rta = calc.sumar(1, 2);
-		
-		// assert (confirmacion)
-		assertEquals(3, rta);
-	}
-```
 
-Podemos reducir la cantidad de código moviendo las partes comunes de preparación a una función que se ejecute antes de cada prueba.
-Con @Before le indicamos a JUnit la función que debe ejecutar antes de cada prueba.
+## Dummy 
+ Es un objeto vacío
 
 ## Test Double (Stub)
  Un Test Double es un duplicado de un objeto. Los Test Double mas comunes son los stubs.
  El stub tiene definido una respuesta especifica para determinado parámetro en un metodo.
 
+## Spy
+ Graba invocaciones
 
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
