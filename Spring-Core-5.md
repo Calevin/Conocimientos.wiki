@@ -142,5 +142,9 @@ private PeliculaDao peliculaDao;
 @Autowired
 public PeliculaService(PeliculaDao peliculaDao) {...}
 ```
-
+### USO DE @AUTOWIRED
+* Se pueden mezclar los 3 tipos de uso de autowired.
+* En la propiedad es muy cómodo.
+* Si el método setter tiene alguna “lógica especial”, sería adecuado.
+* Para atributos final, usamos el constructor
 
