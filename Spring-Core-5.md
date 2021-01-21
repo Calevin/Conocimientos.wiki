@@ -27,3 +27,6 @@
  Los elementos más básicos:
 * BeanFactory: lo elemental para poder manejar cualquier bean objeto.
 * ApplicationContext: superset del anterior. Añade AOP, manejo de recursos, internacionalización, contextos específicos, etc...
+
+### BEANS
+ Se trata de un objeto (cualquiera) gestionado por nuestro contenedor de inversión de control.
