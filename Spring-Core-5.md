@@ -224,3 +224,14 @@ public void destroy() { … }
      base-package="com.openwebinars.stereotypes" />
 </beans>
 ```
+
+## ESCANEO DE COMPONENTES
+* Los candidatos estarán anotados con algún estereotipo. El más básico es @Component.
+```java
+@Component
+public class PeliculaService {
+  @Autowired
+  private PeliculaDao peliculaDao;
+  //..
+}
+```
