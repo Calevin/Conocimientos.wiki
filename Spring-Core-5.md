@@ -161,6 +161,11 @@ public PeliculaService(PeliculaDao peliculaDao) {...}
 * @Autowired no funciona correctamente cuando hay más de un candidato de un mismo tipo.
 * Necesitamos un mecanismo que nos permita indicar qué bean es el más adecuado o el seleccionado.
 
-
+### PROPIEDAD PRIMARY
+* A nivel XML
+* Permite indicar un bean primus inter pares
+* Si hay más de un bean de un tipo, y uno de ellos marcado como primary, @Autowired inyectará dicho bean.
+* Si hay más de un bean primary, se lanza excepción.
+* Valor por defecto primary=false
 
 
