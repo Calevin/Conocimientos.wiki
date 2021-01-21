@@ -10,3 +10,6 @@
 ## INVERSIÓN DE CONTROL E INYECCIÓN DE DEPENDENCIAS
 * Principio de diseño (o patrón)
 * El objetivo es conseguir desacoplar objetos.
+
+### Principio de Hollywood
+```No nos llames. Nosotros te llamaremos a tí.```
