@@ -1,3 +1,14 @@
+## Maven
+```xml
+<dependency>
+  <groupId>org.assertj</groupId>
+  <artifactId>assertj-core</artifactId>
+  <!-- use 2.9.1 for Java 7 projects -->
+  <version>3.18.1</version>
+  <scope>test</scope>
+</dependency>
+```
+
 ## Import
 ```java
 import static org.assertj.core.api.Assertions.*;
