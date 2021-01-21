@@ -114,3 +114,9 @@ Spring define algunos BeanPostProcessor útiles:
 * RequiredAnnotationBeanPostProcessor
 * CommonAnnotationBeanPostProcessor
 * PersistenceAnnotationBeanPostProcessor
+
+## @REQUIRED
+* Nos permite indicar que una propiedad debe ser necesariamente inyectada.
+* No indica cómo cómo debe realizarse la inyección: Explícita, Autowired, etc..
+* Si no se satisface, produce una excepción.
+* Permite evitar NPE
