@@ -29,7 +29,10 @@
 * ApplicationContext: superset del anterior. Añade AOP, manejo de recursos, internacionalización, contextos específicos, etc...
 
 ### BEANS
- Se trata de un objeto (cualquiera) gestionado por nuestro contenedor de inversión de control.
+* Un objeto (cualquiera) gestionado por nuestro contenedor de inversión de control.
+* Se crean con los metadatos que nosotros proporcionamos (por ejemplo, xml).
+* Debemos darle un id único dentro del contenedor.
+* También debemos indicar la clase sobre la que definimos el bean.
 
 ### ¿CÓMO PUEDO USAR EL CONTENEDOR DE IoC?
 * org.springframework.context.ApplicationContext: Responsable de crear instancias, configurar y ensamblar los beans.
