@@ -268,3 +268,37 @@ public static void main(String[] args) {
  //…
 }
 ```
+# INSTANCIACIÓN DEL CONTENEDOR
+ Podemos usar el constructor vacío y registrar las clases.
+```java
+public static void main(String[] args) {
+ AnnotationConfigApplicationContext ctx =
+ new AnnotationConfigApplicationContext();
+ ctx.register(AppConfig.class, OtherConfig.class);
+ ctx.register(AdditionalConfig.class);
+ ctx.refresh();
+ MyService myService = ctx.getBean(MyService.class);
+ myService.doStuff();
+}
+```
+## USO DE @BEAN
+@BEAN
+* Anotación a nivel de método
+* Define un bean <bean … />
+* En clases: @Configuration: preferible. @Component (y derivados): lite mode
+* Atributos: name, init-method, destroy-mehtod, autowiring (Con este enfoque, seguramente esto se configure vía anotaciones)
+
+### DECLARACIÓN DE UN BEAN
+* Un método anotado @Bean
+* El tipo de retorno es el tipo del bean
+* El nombre por defecto es el nombre del método.
+```xml
+<bean id="transferService"
+ class="com.acme.TransferServiceImpl"/>
+```
+```java
+@Bean
+public TransferServiceImpl transferService() {
+ return new TransferServiceImpl();
+}
+```
