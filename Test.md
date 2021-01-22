@@ -109,5 +109,23 @@ Uno de los métodos utilizados es el de pruebas de caja negra, caja blanca o caj
 
 Normalmente son pruebas ya realizadas en los sistem test (Un subconjunto) pero realizadas por otras personas
 
+### Objetivos:
+* Ganar confianza en el producto
+* Conseguir el OK para el paso a producción
+* Conseguir la aceptación del cliente de que lo que se ha diseñado y aprobado en las fases anteriores es realmente lo que el cliente pedía
+* Asegurar que el producto sigue los estándares de mercado (Lo pruebas diferentes perfiles)
+* Comparar el producto con otros similares del mercado 
+
+### Tipos de pruebas de Aceptación
+* UAT (User Acceptance Testing): Prueba el producto en termino de requisitos
+* BAT (Business Acceptance Testing): Evaluar el producto en termino de negocios según la visión del cliente 
+* CAT (Contract Acceptance Testing): Un contrato que debe cumplirse una vez el producto es entregado
+* RAT (Regulations/Compliance Acceptance Testing): Evalúa el producto en el ámbito legal del país donde será desplegado
+* OAT (Operational Acceptance Testing): Como se debe comportar el sistemas para recuperarse de una caida, etc...
+* Beta Testing
+
+
+
+
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
