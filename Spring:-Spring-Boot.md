@@ -58,5 +58,9 @@ Esto añade múltiples ficheros .jar así como diferentes elementos de configura
 
 ### AUTOCONFIGURACIÓN CON SPRING BOOT
 * Se obtiene gracias a @SpringBootApplication (o @EnableAutoconfiguration).
-* Configura nuestra aplicación en función de las dependencias jar que encuentre en el classpath.
-* Si añadimos la dependencia de H2 sin configuración, autoconfigura una base de datos en memoria. 
+* Configura nuestra aplicación en función de las dependencias jar que encuentre en el classpath. (Si añadimos la dependencia de H2 sin configuración, autoconfigura una base de datos en memoria.)
+
+### CÓMO VER LA CONFIGURACIÓN POR DEFECTO DE UN PROYECTO
+```
+$ mvnw --debug spring-boot:run
+```
