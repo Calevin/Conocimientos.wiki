@@ -42,3 +42,12 @@ Esto añade múltiples ficheros .jar así como diferentes elementos de configura
 | thymeleaf |  Thymeleaf como motor de plantillas |
 | test      |  Test con JUnit, Hamcrest y Mockito |
 | actuator  |  Funciones de monitorización y  administración para producción |
+
+## ESTRUCTURA DEL CÓDIGO CON SPRING BOOT
+* Spring Boot no nos obliga estructurar el código de una forma específica
+* Sí podemos seguir una serie de buenas prácticas. 
+### UBICACIÓN DE LA CLASE MAIN
+* Será habitual que tengamos una clase principal, anotada con @SpringBootApplication.
+* Esta clase debería estar en el paquete raíz, ya que delimita el paquete (y subpaquetes) donde se escaneará automáticamente para buscar componentes. 
+
+
