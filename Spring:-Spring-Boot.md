@@ -33,3 +33,12 @@ Esto añade múltiples ficheros .jar así como diferentes elementos de configura
 ### AÑADIR STARTERs DURANTE EL DESARROLLO DEL PROYECTO
 * Si los queremos añadir más adelante, debe ser directamente en el pom.xml
 * Fácilmente localizables en [mvnrepository](https://mvnrepository.com/search?q=spring-boot-starter).
+
+### STARTERs MÁS USUALES
+| Nombre    | Descrcipción                        |
+|-----------|-------------------------------------|
+| web       |  Aplicaciones web, API RESTful, MVC |
+| data-jpa  |  Spring Data Jpa con Hibernate      |
+| thymeleaf |  Thymeleaf como motor de plantillas |
+| test      |  Test con JUnit, Hamcrest y Mockito |
+| actuator  |  Funciones de monitorización y  administración para producción |
