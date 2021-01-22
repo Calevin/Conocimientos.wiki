@@ -42,5 +42,22 @@
 * Mock: Sustituyen métodos + Graba invocaciones (combina Stubs y Spy)
 * Fake:  Simula Objeto real
 
+## Test Unitarios
+* Test que prueba la unidad más básica de código 
+* Es la prueba que se realiza sobre la unidad más básica de nuestro código, métodos, funciones, clases, interfaces,...
+* Las pruebas unitarias son el método por el cual validamos que cada unidad desarrollada está lista para uso.
+
+### Objetivo
+Los test unitarios validan el correcto funcionamiento de la unidad más pequeña de código que utiliza nuestro software, por lo tanto lo que estamos consiguiendo es asegurar que para un conjunto de valores de entrada, nuestra función, método o clase devuelve el valor esperado.
+
+### Ventajas
+* Los defectos aparecen temprano
+* Ayudan a mantener el código 
+* Reduce el coste de solución
+* Facilita la tarea de depuración
+### Desventajas
+* Los despliegues son mas costosos y mas lentos sin crecen desmedidamente
+
+
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
