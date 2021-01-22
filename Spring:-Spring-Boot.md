@@ -22,3 +22,9 @@ $ java -jar myproject-0.0.1-SNAPSHOT.jar
 * Descriptores de dependencia fáciles de usar.
 * Ventanilla única para agregar a un proyecto las tecnologías de Spring y otras relacionadas.
 * Nos libera de añadir dependencias concreta una a una. 
+
+### EJEMPLO DE STARTER
+Si nuestro proyecto va a ser una aplicación web que accede a una base de datos relacional, tan solo tenemos que añadir:
+* spring-boot-starter-data-jpa
+* spring-boot-starter-web
+Esto añade múltiples ficheros .jar así como diferentes elementos de configuración. 
