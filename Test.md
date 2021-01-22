@@ -85,7 +85,7 @@ Uno de los métodos utilizados es el de pruebas de caja negra, caja blanca o caj
 * No es necesario tener ningún conocimiento de cómo se ha desarrollado el código.
 * Reduce los errores post-despliegue
 * Valoración de la experiencia de usuario
-* Multidisciplinar
+* Multidisciplinar ( de seguridad, de carga, de infraestructura)
 * Testing de navegación (Exploratory Testing)
 * Entornos para reproducir incidencias
 * Probamos Arquitectura y Requisitos 
