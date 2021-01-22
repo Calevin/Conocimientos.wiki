@@ -51,8 +51,12 @@ Esto añade múltiples ficheros .jar así como diferentes elementos de configura
 * Esta clase debería estar en el paquete raíz, ya que delimita el paquete (y subpaquetes) donde se escaneará automáticamente para buscar componentes. 
 * Si la clase Application está anotada con @SpringBootApplication, y creamos una componente que esté en un paquete fuera de esta jerarquía, no será detectado por el escaneo automático. ¡CUIDADO! Es un error muy frecuente. 
 
-### AUTOCONFIGURACIÓN Y USO DE @SPRINGBOOTAPPLICATION
+## AUTOCONFIGURACIÓN Y USO DE @SPRINGBOOTAPPLICATION
 * Múltiples elementos de configuración.
 * Clases anotadas con @Configuration.
 * Uso de properties. 
 
+### AUTOCONFIGURACIÓN CON SPRING BOOT
+* Se obtiene gracias a @SpringBootApplication (o @EnableAutoconfiguration).
+* Configura nuestra aplicación en función de las dependencias jar que encuentre en el classpath.
+* Si añadimos la dependencia de H2 sin configuración, autoconfigura una base de datos en memoria. 
