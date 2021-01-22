@@ -29,6 +29,29 @@
 * Inicio a fin: prueba todo un proceso del proyecto.
 * Estrés: útil para probar si nuestra aplicación puede soportar grandes cantidades de procesos y peticiones a la vez.
 
+## FUNCIONALES
+* Lo que el sistema hace
+* La funcionalidad pueden estar descrita en:
+1. Requerimientos
+2. Especificaciones funcionales
+3. Casos de uso
+4. No estar documentadas
+* Pruebas de Caja Negra
+* Pruebas de Seguridad 
+Ejemplos: unitarias, de integracion, de sistemas...
+
+## NO FUNCIONALES
+* Cómo responde el sistema
+* Estrés, Escalabilidad, Carga, …
+* Pueden hacer referencia a estándares de calidad, ISO 9126.
+* Consideran el “comportamiento externo” del sistema
+Ejemplos: de Rendimiento, de Carga, de Estres, de Volumen, de Seguridad, de Compatibilidad, de Usabilidad...
+## REGRESIVAS (despues de un cambio)
+* Funcionales/No funcionales
+* Retesting
+* Otros componentes
+* Certeza de los componentes afectados
+
 ## Partes de un test
 
 1. [Given] Se preparan los objetos que vamos a probar.
