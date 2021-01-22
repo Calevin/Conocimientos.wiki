@@ -1,17 +1,11 @@
 ## ISTQB los 7 principios del testing 
-### 1) El testing muestra la existencia de defectos, no la ausencia de los mismos 
-### 2) Probar todos los escenarios posibles es imposible
- Importancia de priorizar bien
-### 3) El testing temprano ahorra tiempo y dinero
- Mientras mas avanzado en el desarrollo se encuentra un error resulta mas costoso
-### 4) Los defectos se agrupan 
- Los mas probable es que alrededor de un error encontrado existan mas errores
-### 5) Cuidado con la paradoja del pesticida 
- Si realizamos siempre las mismas pruebas con las mismas pre-condiciones el software se hará inmune a esas pruebas
-### 5) La prueba depende del contexto 
- El contexto da diferentes pre-condiciones
-### 6) La ausencia de errores es una falacia
- 
+1. **El testing muestra la existencia de defectos, no la ausencia de los mismos**
+2. **Probar todos los escenarios posibles es imposible**: Importancia de priorizar bien
+3. **El testing temprano ahorra tiempo y dinero**: Mientras mas avanzado en el desarrollo se encuentra un error resulta mas costoso
+4. **Los defectos se agrupan**: Los mas probable es que alrededor de un error encontrado existan mas errores
+5. **Cuidado con la paradoja del pesticida** Si realizamos siempre las mismas pruebas con las mismas pre-condiciones el software se hará inmune a esas pruebas
+6. **La prueba depende del contexto** El contexto da diferentes pre-condiciones
+7. **La ausencia de errores es una falacia**
 
 ## Tipos y beneficios de los tests
 ### Beneficios
