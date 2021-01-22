@@ -64,5 +64,13 @@ Un test de integración es aquel que combinando diferentes módulos prueba la co
 * Interfaz -> API
 * Interfaz -> Interfaz
 
+Como estos sistemas ya tienen sus pruebas unitarias pasadas, los fallos suelen evidenciar **fallos en la comunicación** entre los mismos.
+
+Normalmente cada equipo, o cada miembro de un equipo, desarrolla una parte del software. Por lo que, deben acordar, por ejemplo el paso de parámetros, o si tenemos que trabajar con una API de terceros, tendremos que seguir lo acordado en el juego de petición respuesta. 
+
+Uno de los métodos utilizados es el de pruebas de caja negra, caja blanca o caja gris, entre otras, las cuales se detallaran más adelante.
+
+### Ventajas
+
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
