@@ -70,7 +70,18 @@ Normalmente cada equipo, o cada miembro de un equipo, desarrolla una parte del s
 
 Uno de los métodos utilizados es el de pruebas de caja negra, caja blanca o caja gris, entre otras, las cuales se detallaran más adelante.
 
-### Ventajas
+### Estrategias posibles
+* Big Bang: Desplegar todos los sistemas a la vez
+* Top Down: De arriba hacia abajo
+* Bottom Up: De arriba hacia abajo
+* Hybrida: Entre las 2 anteriores
+
+## Pruebas de Sistema 
+* Prueba un software totalmente integrado
+* Las pruebas de sistema implican las pruebas del sistema al completo, desde que una acción es activada en el producto hasta que acaba.
+* De esta manera con todos los elementos integrados comprobaremos si el sistema al completo funciona como se espera o no. 
+
+
 
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
