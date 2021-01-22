@@ -58,6 +58,11 @@ Los test unitarios validan el correcto funcionamiento de la unidad más pequeña
 ### Desventajas
 * Los despliegues son mas costosos y mas lentos sin crecen desmedidamente
 
+## Test de Integración 
+Un test de integración es aquel que combinando diferentes módulos prueba la comunicación entre ellos. Por ejemplo, comunicaciones: 
+* Interfaz -> BBDD
+* Interfaz -> API
+* Interfaz -> Interfaz
 
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
