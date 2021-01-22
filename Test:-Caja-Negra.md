@@ -12,3 +12,9 @@ La prueba de caja negra se define como una técnica de prueba en la que la funci
 5. Ejecución de la prueba
 6. Comparación del resultado con el resultado esperado
 7. Si es necesario solucionar problemas y repetir
+
+## TÉCNICAS
+* Dirigidas por la sintaxis
+* Partición de equivalencia 
+* Valores limite
+* Grafico efecto/causa
