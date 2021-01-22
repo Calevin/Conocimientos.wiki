@@ -22,5 +22,10 @@
 2. Crear los casos de prueba
 3. Ejecutar los casos de prueba
 
+## TÉCNICAS
+COBERTURA DE SENTENCIA 
+En esta técnica, el objetivo es atravesar todos los estados al menos una vez. Por lo tanto, cada línea de código es probada.
+Puesto que todas las líneas de código están cubiertas, ayuda encontrar el código defectuoso. 
 
+**Tomar todos los caminos necesarios para conseguir todos los estados posibles**
 
