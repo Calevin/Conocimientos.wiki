@@ -30,3 +30,6 @@ Si nuestro proyecto va a ser una aplicación web que accede a una base de datos 
  spring-boot-starter-web
 ```
 Esto añade múltiples ficheros .jar así como diferentes elementos de configuración. 
+### AÑADIR STARTERs DURANTE EL DESARROLLO DEL PROYECTO
+* Si los queremos añadir más adelante, debe ser directamente en el pom.xml
+* Fácilmente localizables en [mvnrepository](https://mvnrepository.com/search?q=spring-boot-starter).
