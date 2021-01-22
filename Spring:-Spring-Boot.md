@@ -69,3 +69,4 @@ $ mvnw --debug spring-boot:run
 ```java
 @EnableAutoConfiguration(exclude=...) 
 ```
+* También lo podemos hacer mediante la propiedad spring.autoconfigure.exclude, que acepta una lista de clases (preferiblemente, nombres cualificados: paquete.nombre).
