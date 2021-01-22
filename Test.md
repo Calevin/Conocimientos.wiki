@@ -147,6 +147,12 @@ Normalmente son pruebas ya realizadas en los sistem test (Un subconjunto) pero r
 * OAT (Operational Acceptance Testing): Como se debe comportar el sistemas para recuperarse de una caida, etc...
 * Beta Testing
 
+## Caja blanca vs Caja negra
+| Caja blanca             | Caja negra             |
+| ------------------------------------------------------|----------------------------------|
+| Centradas en el funcionamiento del código             | Centradas en las funcionalidades |
+| Es necesario conocimiento sobre el código             | Abstracción del código            |
+| No facilitan la comunicación de pruebas entre módulos | Si facilitan la comunicación de pruebas entre módulos |
 
 
 
