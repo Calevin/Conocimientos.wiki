@@ -64,3 +64,8 @@ Esto añade múltiples ficheros .jar así como diferentes elementos de configura
 ```
 $ mvnw --debug spring-boot:run
 ```
+### CÓMO DESHABILITAR UN ELEMENTO ESPECÍFICO DE LA AUTOCONFIGURACIÓN
+* Si nos interesa que no se aplique un elemento específico de autoconfiguración, lo podemos deshabilitar con:
+```java
+@EnableAutoConfiguration(exclude=...) 
+```
