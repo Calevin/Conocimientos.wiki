@@ -81,7 +81,14 @@ Uno de los métodos utilizados es el de pruebas de caja negra, caja blanca o caj
 * Las pruebas de sistema implican las pruebas del sistema al completo, desde que una acción es activada en el producto hasta que acaba.
 * De esta manera con todos los elementos integrados comprobaremos si el sistema al completo funciona como se espera o no. 
 
-
+### Ventajas
+* No es necesario tener ningún conocimiento de cómo se ha desarrollado el código.
+* Reduce los errores post-despliegue
+* Valoración de la experiencia de usuario
+* Multidisciplinar
+* Testing de navegación (Exploratory Testing)
+* Entornos para reproducir incidencias
+* Probamos Arquitectura y Requisitos 
 
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
