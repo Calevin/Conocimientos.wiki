@@ -90,5 +90,12 @@ Uno de los métodos utilizados es el de pruebas de caja negra, caja blanca o caj
 * Entornos para reproducir incidencias
 * Probamos Arquitectura y Requisitos 
 
+### Consejos
+1. Todas las pruebas diseñadas deben ser ajecutadas
+2. No podemos llegar al siguiente entorno con errores de prioridad alta abiertos
+3. No podemos avanzar con problemas de seguridad
+4. La solución de los errores de prioridad media/baja deben ser acordados con el cliente
+5. Generar informe de pruebas  
+
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
