@@ -102,6 +102,12 @@ Uno de los métodos utilizados es el de pruebas de caja negra, caja blanca o caj
 * Prepara los datos de las pruebas
 * Reprueba: Después de un cambio no solo probar lo que se cambio, probar TODO
 
+## Pruebas de Aceptación
+ Son las pruebas que se realizan sobre el producto final, si no en el entorno final, en uno prácticamente igual
+
+ Esta es la fase en la que el cliente decide el GO/NO GO del producto a un entorno productivo. Es el último paso para finalizar la entrega el producto al cliente.
+
+Normalmente son pruebas ya realizadas en los sistem test (Un subconjunto) pero realizadas por otras personas
 
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
