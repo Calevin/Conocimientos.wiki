@@ -16,3 +16,11 @@
 * funcionalidad de los bucles condicionales
 * prueba de cada declaración, objeto y función de forma individual 
 
+## ¿CÓMO REALIZARLAS? 
+ Paso a paso:
+1. Entender el codigo
+2. Crear los casos de prueba
+3. Ejecutar los casos de prueba
+
+
+
