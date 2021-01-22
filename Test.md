@@ -91,11 +91,17 @@ Uno de los métodos utilizados es el de pruebas de caja negra, caja blanca o caj
 * Probamos Arquitectura y Requisitos 
 
 ### Consejos
-1. Todas las pruebas diseñadas deben ser ajecutadas
-2. No podemos llegar al siguiente entorno con errores de prioridad alta abiertos
-3. No podemos avanzar con problemas de seguridad
-4. La solución de los errores de prioridad media/baja deben ser acordados con el cliente
-5. Generar informe de pruebas  
+* Todas las pruebas diseñadas deben ser ajecutadas
+* No podemos llegar al siguiente entorno con errores de prioridad alta abiertos
+* No podemos avanzar con problemas de seguridad
+* La solución de los errores de prioridad media/baja deben ser acordados con el cliente
+* Generar informe de pruebas  
+* Crear Test Plan (Entregable para el cliente)
+* Crear los casos de prueba de sistema
+* Crea scripts
+* Prepara los datos de las pruebas
+* Reprueba: Después de un cambio no solo probar lo que se cambio, probar TODO
+
 
 ### Fuentes:
 https://blog.softtek.com/es/testing-unitario
