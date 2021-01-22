@@ -25,6 +25,8 @@ $ java -jar myproject-0.0.1-SNAPSHOT.jar
 
 ### EJEMPLO DE STARTER
 Si nuestro proyecto va a ser una aplicación web que accede a una base de datos relacional, tan solo tenemos que añadir:
-* spring-boot-starter-data-jpa
-* spring-boot-starter-web
+```
+ spring-boot-starter-data-jpa
+ spring-boot-starter-web
+```
 Esto añade múltiples ficheros .jar así como diferentes elementos de configuración. 
