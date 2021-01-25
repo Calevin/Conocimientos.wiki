@@ -49,4 +49,32 @@
 * Rendimiento extremo comparado con otros SGBD.
 * Replicación master/slave en árbol. 
 
- 
+### Dependencias
+ Dependencia es de Spring Data (en concreto, específicamente para Redis), el API de Spring que nos permite manejar datos en diferentes orígenes (bases de datos relacionales, NoSQL, …) a través de repositorios.
+
+```xml
+<dependency>
+   <groupId>org.springframework.boot</groupId>
+   <artifactId>spring-boot-starter-data-redis</artifactId>
+</dependency>
+```
+
+ Esta es la dependencia específica para incluir Spring Session Core y el almacenamiento de sesiones en Redis:
+```xml
+<dependency>
+   <groupId>org.springframework.session</groupId>
+   <artifactId>spring-session-data-redis</artifactId>
+</dependency>
+```
+
+### Redis y Docker
+ Descargar, instalar y lanzar Redis
+```
+$ docker run -d --name myredis -p 6379:6379 redis
+```
+
+### Conexión al cliente de Redis
+```
+$ docker exec -ti myredis bash
+$ redis-cli
+```
