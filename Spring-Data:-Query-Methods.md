@@ -39,6 +39,11 @@ ORDER BY nombre ASC;
 findByIdCategoriaOrderByNombreAsc(int idCategoria);
 ```
 
+## Limitación de los resultados de una consulta
+* First, Top ```Person findTopByOrderByAgeDesc()```
+* Podemos usar Optional (Java 8) para aquellas que devuelven un solo resultado ```Optional<Person> findTopByOrderByAgeDesc()```
+* Se pueden acompañar de un número ```List<Person> findTop10ByOrderByAgeDesc()```
+
 ## Opciones
 | Expresión lógica    | Expresión Spring Data
 |---------------------|------------------------------------------|
