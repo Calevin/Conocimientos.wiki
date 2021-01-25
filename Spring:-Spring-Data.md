@@ -63,6 +63,28 @@ public class Producto {
 } 
 ```
 
+### Control de nombres
+* @Entity se mapea con una tabla que se llame igual que la clase.
+* Con un @Table adicional, podemos cambiar el nombre.
+```java
+@Entity
+@Table(name=”PROD”)
+public class Producto {
+    //… resto de métodos y atributos
+} 
+```
+* Los atributos también se mapean con su nombre
+* Con un @Column, podemos cambiar el nombre.
+```java 
+@Entity
+@Table(name=”PROD”)
+public class Producto {
+
+    @Column(name=”prod_nombre”)
+    private String nombre;
+    //… resto de métodos y atributos
+} 
+```
 
 ### Links
 https://spring.io/projects/spring-data
