@@ -106,3 +106,13 @@ Otros aspectos de configuración:
 * spring.redis.password Contraseña
 * spring.redis.port=6379 Puerto del servidor Redis 
 
+### Comprobar funcionamiento
+1. Ejecutar la aplicación
+2. Loguearse
+3. Abrir una consola y ejecutar
+
+```
+$ docker exec -ti myredis bash
+
+root@......# redis-cli keys '*' 
+```
