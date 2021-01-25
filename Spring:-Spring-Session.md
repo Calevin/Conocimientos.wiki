@@ -102,3 +102,7 @@ Otros aspectos de configuración:
 * server.servlet.session.timeout Duración del timeout de una sesión.
 * spring.session.redis.flush-mode=on-save Modo de volcado de datos
 * spring.session.redis.namespace=spring:session Espacio de nombre usado para las claves 
+* spring.redis.host=localhost URL/IP del servidor Redis
+* spring.redis.password Contraseña
+* spring.redis.port=6379 Puerto del servidor Redis 
+
