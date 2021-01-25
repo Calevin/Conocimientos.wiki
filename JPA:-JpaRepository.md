@@ -11,8 +11,12 @@ public interface EmpleadoRepository
 extends CrudRepository<Empleado, Long> {
 } 
 ```
+## Funcionalidades por clase:
+* CrudRepository: operaciones crud
+* PagingAndSortingRepository: ANTERIOR + findAll(paginable) +  findAll(ordenable) 
+* JpaRepository: ANTERIORES + deleteAllInBatch
 
-## CrudRepository
+### CrudRepository
 Métodos CRUD básicos
 
 * save(...): almacena una entidad
@@ -22,6 +26,19 @@ Métodos CRUD básicos
 * count(): número total de entidades
 * delete(...): elimina una entidad
 * exists(...): verifica si existe una entidad por su PK. 
+
+### PagingAndSortingRepository
+Añade al anterior:
+* findAll(Sort sort): devuelve todos según un orden
+* findAll(Pageable pageable): devuelve todos por páginas (usado en paginación de resultados). 
+
+### JPARepository
+Añade al anterior:
+* findAll(), findAll(Sort sort): devuelve un List<T>
+* save(...): devuelve en un List<T>.
+* flush(): descarga todas las tareas pendientes a la base de datos.
+* saveAndFlush(...): almacena la entidad y descarga los cambios a la base de datos.
+* deleteInBatch(...): elimina un Iterable de entidades.
 
 ## Configuracion
 ```Java
@@ -53,11 +70,6 @@ public interface IUsuarioRepo extends JpaRepository<Usuario, Integer>{
  public Usuario findByNombre(String nombre)
 }
 ```
-## Funcionalidades por clase:
-* CrudRepository: operaciones crud
-* PagingAndSortingRepository: ANTERIOR + findAll(paginable) +  findAll(ordenable) 
-* JpaRepository: ANTERIORES + deleteAllInBatch
-
 
 ## Con spring
  Spring necesita interfaces y crea las implementaciones
