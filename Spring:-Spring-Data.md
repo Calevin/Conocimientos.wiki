@@ -36,6 +36,25 @@ Para poder utilizar H2
 </dependency>
 ```
 
+### Propiedades en application.properties para Spring Data JPA
+```yml
+# URL jdbc de conexión a la base de datos
+# spring.datasource.url=jdbc:h2:mem:db
+spring.datasource.url=jdbc:h2:./openwebinars
+
+# Usuario y contraseña de la base de datos
+spring.datasource.username=sa
+spring.datasource.password=
+
+# Habilitamos la consola de H2
+# http://localhost:{server.port}/h2-console
+# En nuestro caso http://localhost:9000/h2-console
+spring.h2.console.enabled=true
+
+# Habilitamos los mensajes sql en el log
+spring.jpa.show-sql=true
+```
+
 ### Links
 https://spring.io/projects/spring-data
 
