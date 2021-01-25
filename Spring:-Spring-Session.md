@@ -78,3 +78,10 @@ $ docker run -d --name myredis -p 6379:6379 redis
 $ docker exec -ti myredis bash
 $ redis-cli
 ```
+
+### Configuración
+ Gracias a Spring Boot, la configuración se puede hacer vía **application.properties**:
+```
+spring.session.store-type=redis
+```
+ Spring Boot se encarga de crear un filtro, SpringSessionRepositoryFilter, encargado dela gestión de los objetos HttpSession. 
