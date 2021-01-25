@@ -7,3 +7,27 @@
 * Una api sencillo para realizar las operaciones CRUD
 * Un lenguaje y un API para realizar consultas sobre los datos (JPQL).
 * Elementos de optimización (actualización de entidades, captura de asociaciones, caché, …)
+
+## Spring Data
+* Se puede usar directamente JDBC
+* Se puede utilizar directamente Hibernate
+* Podemos usar JPA sobre Hibernate
+* También tenemos disponible Spring Data.
+* Ofrece un modelo consistente de programación para acceder a datos.
+* Facilita el uso de bases de datos relacionales y NoSQL
+* Proyecto paraguas para muchos subproyectos. 
+
+## Spring Data JPA
+* Integra todas las funcionalidades de JPA con Spring Data
+
+Ejemplo:
+* SGBD: H2.
+* Embebible (Maven)
+* ACID
+* Ligero 
+
+
+
+### Links
+https://spring.io/projects/spring-data
+
