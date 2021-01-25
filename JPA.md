@@ -66,11 +66,31 @@ public class Producto {
 * IDENTITY: se utiliza un campo autonumérico
 * TABLE: se utiliza una tabla extra especial. 
 
-## Mapeo de valores.
- Tipos de datos: 
+## Mapeo de valores: Tipos de datos: 
 
 * Tipos básicos
 * Envoltorios de tipos básicos (Long, Double, …)
 * String, BigInteger, BigDecimal, java.util.Date, java.util.Calendar, java.sql.Date, java.sql .Time, java.sql.Timestamp, byte[], Byte[], char[], o Character[]
 * java.io.Serializable (representación en bytes)*
 * @Embeddable El resto de tipos de datos generarán por defecto un error.
+
+## Mapeo de valores: Asociaciones
+ JPA nos permite asociar dos entidades.
+
+ Debemos conocer la multiplicidad de dicha asociación:
+* @ManyToOne: muchos a uno
+* @OneToMany: uno a muchos
+* @ManyToMany: muchos a muchos
+* @OneToOne: uno a uno. 
+```java 
+@Entity
+public class Producto {
+    @Id @GeneratedValue
+    private Long Id;
+
+    //… resto de atributos
+    
+    @ManyToOne
+    private Categoria categoria;
+} 
+```
