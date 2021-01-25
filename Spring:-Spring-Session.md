@@ -40,3 +40,13 @@
 * Spring Session Data Redis: Almacenamiento de sesiones en Redis.
 * Spring Session Data JDBC: Almacenamiento en una base de datos relacional. 
 
+## Spring Session Data Redis
+### ¿Qué es redis?
+* Motor de base de datos NoSQL en memoria.
+* Almacenamiento de hashes (key/value)
+* Implementada en C. Redis Lab (BSD License)
+* Almacenamiento de sesiones, caché, …
+* Rendimiento extremo comparado con otros SGBD.
+* Replicación master/slave en árbol. 
+
+ 
