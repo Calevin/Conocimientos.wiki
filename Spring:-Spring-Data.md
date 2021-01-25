@@ -10,6 +10,13 @@
 * Facilita el uso de bases de datos relacionales y NoSQL
 * Proyecto paraguas para muchos subproyectos. 
 
+### Spring Data JPA ofrece varios mecanismos
+* Derivadas del nombre del método
+* @Query: Consultas JPQL/Consultas nativas SQL
+* Consultas con QueryDSL
+* Consultas con Query By Example
+* Consultas con Criteria API 
+
 ## Spring Data JPA
 * Integra todas las funcionalidades de JPA con Spring Data
 
