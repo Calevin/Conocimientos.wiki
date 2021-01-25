@@ -97,3 +97,8 @@ $ redis-cli
 spring.session.store-type=redis
 ```
  Spring Boot se encarga de crear un filtro, SpringSessionRepositoryFilter, encargado dela gestión de los objetos HttpSession. 
+
+Otros aspectos de configuración:
+* server.servlet.session.timeout Duración del timeout de una sesión.
+* spring.session.redis.flush-mode=on-save Modo de volcado de datos
+* spring.session.redis.namespace=spring:session Espacio de nombre usado para las claves 
