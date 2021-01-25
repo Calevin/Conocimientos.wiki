@@ -1,10 +1,67 @@
 # Spring: Security
-### @EnableWebSecurity
+* Ofrece servicios de seguridad a aplicaciones Java EE.
+* Integración muy sencilla con proyectos Spring/Spring MVC a través de Spring Boot.
+## Dos procesos:
+* Autenticación: ¿quién eres?
+* Autorización: ¿para qué tienes permiso?
+## Maven
+```xml
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-security</artifactId>
+</dependency>
+```
+## Paso 1: Configuración de la seguridad
+* Crear paquete seguridad
+* La clase extiende de WebSecurityConfigurerAdapter (caso web, tipo Spring MVC)
+* La clase anotada con @EnableWebSecurity
+
  Habilita seguridad web
 ```Java
 @Configuration
 @EnableWebSecurity
 public class SecurityConfig extends WebSecurityConfigurerAdapter {
+```
+
+## Paso 2: Configurar el método de autenticación (WEB)
+* Autenticación: ¿tú quién eres?
+
+```Java
+// Ejemplo en memoria. Contraseñas harcodeada (usuario admin/admin)
+@Override
+protected void configure(AuthenticationManagerBuilder auth) throws Exception {
+	auth
+		.inMemoryAuthentication()
+		.passwordEncoder(NoOpPasswordEncoder.getInstance())
+		.withUser("admin")
+		.password("admin")
+		.roles("ADMIN");	
+}
+```
+Solo con este código ya tenemos:
+* Requisito de autenticación en todas las URLs
+* Generación de un formulario de login
+* Permitir el acceso a un usuario con Username "admin" y Password "admin"
+* Permitir hacer logout
+* Prevención de ataques CSRF, entre otras (Session Fixation, X-XSS-Protection, Clickjacking, …)
+* Integración con métodos del api Servlet (HttpServletRequest): getRemoteUser(), getUserPrincipal(), isUserInRole(...), login(...),  logout() 
+
+
+```Java
+@Override
+protected void configure(HttpSecurity http) throws Exception {
+	http
+		.authorizeRequests()
+			.antMatchers("/webjars/**", "/css/**").permitAll()
+			.anyRequest().authenticated()
+			.and()
+		.formLogin()
+			.loginPage("/login")
+			.permitAll()
+			.and()
+		.logout();
+			
+}
 ```
 
 ### UserDetailsServices 
