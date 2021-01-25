@@ -11,3 +11,8 @@ CommandLineRunner initData(EmpleadoRepository repositorio) {
 ```
 
   Como los demás métodos anotados con @Bean, lo podemos definir en una clase anotada con @Configuration o en la clase @SpringBootApplication.
+
+### Links
+https://dzone.com/articles/spring-boot-applicationrunner-and-commandlinerunne
+
+https://zetcode.com/springboot/commandlinerunner/
