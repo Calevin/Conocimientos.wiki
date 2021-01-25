@@ -46,6 +46,23 @@ Para poder utilizar H2
 </dependency>
 ```
 
+### Entidad
+* Clase (pojo) Java con @Entity
+* Debe tener (al menos) un atributo que lo identifique (concepto de PK de bases de datos) con @Id. Anotación sobre propiedad o método getter.
+* También se trasladarán a la base de datos como columnas el resto de propiedades que tenga la clase.
+
+```java
+@Entity
+public class Producto {
+    @Id @GeneratedValue
+    private Long Id;
+    private String nombre;
+    private String descripcion;
+    private float pvp;
+    //… resto de métodos y atributos
+} 
+```
+
 ### Links
 https://spring.io/projects/spring-data
 
