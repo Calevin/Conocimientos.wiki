@@ -44,6 +44,12 @@ findByIdCategoriaOrderByNombreAsc(int idCategoria);
 * Podemos usar Optional (Java 8) para aquellas que devuelven un solo resultado ```Optional<Person> findTopByOrderByAgeDesc()```
 * Se pueden acompañar de un número ```List<Person> findTop10ByOrderByAgeDesc()```
 
+## Convirtiendo resultados de consultas en un stream
+ Spring Data permite devolver los resultados como un Stream de Java 8, para poder procesarlos después.
+```java
+Stream<User> readAllByFirstnameNotNull();
+```
+
 ## Opciones
 | Expresión lógica    | Expresión Spring Data
 |---------------------|------------------------------------------|
