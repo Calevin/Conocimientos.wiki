@@ -45,7 +45,12 @@ Solo con este código ya tenemos:
 * Permitir hacer logout
 * Prevención de ataques CSRF, entre otras (Session Fixation, X-XSS-Protection, Clickjacking, …)
 * Integración con métodos del api Servlet (HttpServletRequest): getRemoteUser(), getUserPrincipal(), isUserInRole(...), login(...),  logout() 
+* La clase de configuración ha registrado un filtro de Servlet especial, llamado springSecurityFilterChain. Es una cadena de filtros responsable de toda la seguridad (proteger las URLs, validar usuario y contraseña, redirigir al formulario de login, …)
 
+## paso 3: autorización
+* Autorización: ¿para qué tienes permiso?
+* Se configura mediante un objeto de tipo HttpSecurity.
+* Uso de method chain. 
 
 ```Java
 @Override
