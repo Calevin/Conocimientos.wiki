@@ -93,6 +93,17 @@ public class Producto {
 * Insertable, updatable: define si la entidad puede ser o no insertable o actualizable.
 * Length: tamaño que tendrá el campo en la BD.
 
+## Elección del identificador (clave primaria)
+
+ Es habitual utilizar campos artificiales, con el mismo nombre (id) y de tipo entero (long).
+
+ JPA se puede encargar de generarlo: (@GeneratedValue).
+
+* AUTO: Hibernate escoge la mejor estrategia para el SGBD elegido.
+* SEQUENCE: se utiliza una secuencia
+* IDENTITY: se utiliza un campo autonumérico
+* TABLE: se utiliza una tabla extra especial. 
+
 ### Links
 https://spring.io/projects/spring-data
 
