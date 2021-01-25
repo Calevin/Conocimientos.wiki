@@ -9,10 +9,13 @@
 * Elementos de optimización (actualización de entidades, captura de asociaciones, caché, …)
 
 ## Spring Data
+ Opciones:
 * Se puede usar directamente JDBC
 * Se puede utilizar directamente Hibernate
 * Podemos usar JPA sobre Hibernate
 * También tenemos disponible Spring Data.
+
+ Características Spring Data:
 * Ofrece un modelo consistente de programación para acceder a datos.
 * Facilita el uso de bases de datos relacionales y NoSQL
 * Proyecto paraguas para muchos subproyectos. 
@@ -21,7 +24,7 @@
 * Integra todas las funcionalidades de JPA con Spring Data
 
 ## Ejemplo:
-* SGBD: H2.
+* StacK: H2(SGBD) -> JDBC -> Hibernate -> JPA -> Spring Data JPA
 * Embebible (Maven)
 * ACID
 * Ligero 
