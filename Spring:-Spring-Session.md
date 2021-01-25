@@ -18,10 +18,11 @@
 * Podemos pasarlo como argumento de cualquier método en un controlador. 
 
 ### Desventajas de httpsession (sin Spring Session)
-* Dependemos de la implementación del servidor (contenedor de servlets) sobre el que desplegamos nuestra app.
-* Problemas de escalabilidad:
-1. En un grupo de servidores, podemos sincronizar sesiones entre ellos -> mayor cargo.
-2. Integración continua: un despliegue de una nueva release provoca pérdida de sesiones. 
+ Dependemos de la implementación del servidor (contenedor de servlets) sobre el que desplegamos nuestra app.
+
+ Problemas de escalabilidad:
+* En un grupo de servidores, podemos sincronizar sesiones entre ellos -> mayor cargo.
+* Integración continua: un despliegue de una nueva release provoca pérdida de sesiones. 
 
 ## Spring Session
 * Integración transparente con HttpSession.
@@ -29,4 +30,13 @@
 * Sesiones en cluster
 * Múltiples sesiones en un solo navegador
 * Uso en APIs RESTful 
+
+## Spring Session 2.0
+ API de Spring que permite el manejo de sesiones en cluster sin estar atado al contenedor de la aplicación.
+
+ Módulos (entre otros):
+
+* Spring Session Core: Funcionalidades principales y comunes.
+* Spring Session Data Redis: Almacenamiento de sesiones en Redis.
+* Spring Session Data JDBC: Almacenamiento en una base de datos relacional. 
 
