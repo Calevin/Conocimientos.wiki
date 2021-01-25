@@ -6,14 +6,14 @@
 * Cuando realiza una petición, no puede recordar nada de lo anterior.
 * Necesita un mecanismo auxiliar para que un dato sobreviva más allá de una petición (sesiones). 
 
-## HTTPSESSION
+## HttpSession
 * Interfaz que ofrece Java EE
 * Es un Map en el que se almacenan pares clave - objeto.
 * Cuando creamos una sesión, se envía una cookie, que el navegador mantiene y reenvía en todas las peticiones siguientes.
 (JSESSIONID).
 * La sesión es individual: cada usuario tiene la suya; los datos no se comparten entre sesiones. 
 
-## Uso de HTTPSESSION con Spring
+## Uso de HttpSession con Spring
 * Podemos @Autowired el objeto HttpSession en cualquier controlador.
 * Podemos pasarlo como argumento de cualquier método en un controlador. 
 
