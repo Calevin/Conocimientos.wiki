@@ -86,6 +86,13 @@ public class Producto {
 } 
 ```
 
+## Anotación @Column
+ Además @Column nos permite definir otras propiedades:
+* Nullable: si permite almacenar nulos
+* Name: nombre de la columna en la BD
+* Insertable, updatable: define si la entidad puede ser o no insertable o actualizable.
+* Length: tamaño que tendrá el campo en la BD.
+
 ### Links
 https://spring.io/projects/spring-data
 
