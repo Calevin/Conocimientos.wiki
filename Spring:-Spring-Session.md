@@ -13,13 +13,20 @@
 (JSESSIONID).
 * La sesión es individual: cada usuario tiene la suya; los datos no se comparten entre sesiones. 
 
-## Uso de HTTPSESSION con spring
+## Uso de HTTPSESSION con Spring
 * Podemos @Autowired el objeto HttpSession en cualquier controlador.
 * Podemos pasarlo como argumento de cualquier método en un controlador. 
 
-### Desventajas de httpsession
+### Desventajas de httpsession (sin Spring Session)
 * Dependemos de la implementación del servidor (contenedor de servlets) sobre el que desplegamos nuestra app.
 * Problemas de escalabilidad:
 1. En un grupo de servidores, podemos sincronizar sesiones entre ellos -> mayor cargo.
 2. Integración continua: un despliegue de una nueva release provoca pérdida de sesiones. 
+
+## Spring Session
+* Integración transparente con HttpSession.
+* Independencia de la implementación del servidor de aplicaciones.
+* Sesiones en cluster
+* Múltiples sesiones en un solo navegador
+* Uso en APIs RESTful 
 
