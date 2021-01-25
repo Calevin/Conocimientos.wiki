@@ -24,7 +24,7 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 ```
 
 ## Paso 2: Configurar el método de autenticación (WEB)
-* Autenticación: ¿tú quién eres?
+* Autenticación: ¿Quién soy?
 
 ```Java
 // Ejemplo en memoria. Contraseñas harcodeada (usuario admin/admin)
@@ -47,8 +47,8 @@ Solo con este código ya tenemos:
 * Integración con métodos del api Servlet (HttpServletRequest): getRemoteUser(), getUserPrincipal(), isUserInRole(...), login(...),  logout() 
 * La clase de configuración ha registrado un filtro de Servlet especial, llamado springSecurityFilterChain. Es una cadena de filtros responsable de toda la seguridad (proteger las URLs, validar usuario y contraseña, redirigir al formulario de login, …)
 
-## paso 3: autorización
-* Autorización: ¿para qué tienes permiso?
+## Paso 3: Autorización
+* Autorización: ¿para qué tengo permiso?
 * Se configura mediante un objeto de tipo HttpSecurity.
 * Uso de method chain. 
 
@@ -57,14 +57,17 @@ Solo con este código ya tenemos:
 protected void configure(HttpSecurity http) throws Exception {
 	http
 		.authorizeRequests()
+			// Recursos necesarios para el login (evita que la seguridad lo bloquee)
 			.antMatchers("/webjars/**", "/css/**").permitAll()
+			// Cualquier otro request debe ser autenticado
 			.anyRequest().authenticated()
-			.and()
-		.formLogin()
+			// Definir formulario login
+			.and().formLogin()
 			.loginPage("/login")
+			// Formulario permitidos a todos
 			.permitAll()
-			.and()
-		.logout();
+			// Permitir logout
+			.and().logout();
 			
 }
 ```
