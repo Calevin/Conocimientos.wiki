@@ -26,6 +26,19 @@ La consulta debe comenzar por
 
 **By** es el delimitador para definir los criterios.
 
+## Ejemplo
+ Query SQL
+```sql
+SELECT *
+FROM productos
+WHERE id_categoria = ?
+ORDER BY nombre ASC;
+```
+ Query Methods
+```java
+findByIdCategoriaOrderByNombreAsc(int idCategoria);
+```
+
 ## Opciones
 | Expresión lógica    | Expresión Spring Data
 |---------------------|------------------------------------------|
@@ -57,18 +70,6 @@ La consulta debe comenzar por
 | STARTING_WITH       | StartingWith, IsStartingWith, StartsWith |
 | TRUE                | True, IsTrue                             |
 | WITHIN              | Within, IsWithin                         |
-
- Query
-```sql
-SELECT *
-FROM productos
-WHERE id_categoria = ?
-ORDER BY nombre ASC;
-```
- Query Methods
-```java
-findByIdCategoriaOrderByNombreAsc(int idCategoria);
-```
 
 ## Links
 [Documentacion](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#jpa.query-methods)
