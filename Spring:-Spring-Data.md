@@ -20,13 +20,28 @@
 ## Spring Data JPA
 * Integra todas las funcionalidades de JPA con Spring Data
 
-Ejemplo:
+## Ejemplo:
 * SGBD: H2.
 * Embebible (Maven)
 * ACID
 * Ligero 
 
-
+### Dependencias Maven
+Para usar Spring Data JPA
+```
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-data-jpa</artifactId>
+</dependency>
+```
+Para poder utilizar H2
+```
+<dependency>
+    <groupId>com.h2database</groupId>
+    <artifactId>h2</artifactId>
+    <scope>runtime</scope>
+</dependency>
+```
 
 ### Links
 https://spring.io/projects/spring-data
