@@ -1,18 +1,15 @@
-### Spring Data JPA ofrece varios mecanismos
-* Derivadas del nombre del método
+ Spring Data JPA ofrece varios mecanismos
+* Derivadas del nombre del método (este articulo)
 * @Query: Consultas JPQL/Consultas nativas SQL
 * Consultas con QueryDSL
 * Consultas con Query By Example
 * Consultas con Criteria API 
 
 ## Query Methods
+* Consultas derivadas del nombre del método
 * En ocasiones, necesitamos consultas que el Repository de Spring Data no nos puede ofrecer.
 * Los Query Methods proveen la posibilidad de generar consultas mediante el nombre de los métodos.
 * Tienen la posibilidad de retornar Optional<T>
-
-* consultas derivadas del nombre del método
-* Definimos métodos en nuestro repositorio.
-* Dichos métodos no necesitan implementación (se la da Spring Data).
 
 ## Nombre
  El nombre del método debe seguir una serie de reglas para que de él se pueda derivar la consulta:
@@ -27,6 +24,9 @@ La consulta debe comenzar por
 **By** es el delimitador para definir los criterios.
 
 ## Ejemplo
+* Definimos métodos en nuestro repositorio.
+* Dichos métodos no necesitan implementación (se la da Spring Data).
+
  Query SQL
 ```sql
 SELECT *
