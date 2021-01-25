@@ -4,6 +4,8 @@
 * CrudRepository es un buen punto de partida para empezar: Operaciones CRUD, count(),  existsById 
 
 ## Uso
+
+* necesita interfaces y crea las implementaciones
 * Para usarlo, tan solo tenemos que extender el repositorio.
 * No tenemos que implementar ningún tipo de método para tener toda la  funcionalidad de CrudRepository. 
 ```java
@@ -70,9 +72,6 @@ public interface IUsuarioRepo extends JpaRepository<Usuario, Integer>{
  public Usuario findByNombre(String nombre)
 }
 ```
-
-## Con spring
- Spring necesita interfaces y crea las implementaciones
 
 ### Configuraciones
 * DataSource: Driver
