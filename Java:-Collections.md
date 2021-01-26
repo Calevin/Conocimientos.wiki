@@ -43,4 +43,7 @@ String nonMatching = String.join(",",
 ```
  Este método retorna un Map con 2 valores (true o false) y asociado a cada valor una lista con los elementos filtrados.
 
-#### Fuente: https://www.baeldung.com/java-collection-remove-elements
+### Links
+ https://www.baeldung.com/java-collection-remove-elements
+
+[Getting Started with Java Collections Framework](https://levelup.gitconnected.com/getting-started-with-java-collections-framework-783bb4961443)
