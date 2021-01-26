@@ -173,3 +173,8 @@ public class AuthController {
     }
 }
 ```
+
+### Links
+[Securizando un API Rest con JWT y roles](https://www.adictosaltrabajo.com/2019/03/07/securizando-un-api-rest-con-jwt-y-roles/)
+
+[Securizar un API REST utilizando JSON Web Tokens](https://www.adictosaltrabajo.com/2017/09/25/securizar-un-api-rest-utilizando-json-web-tokens/)
