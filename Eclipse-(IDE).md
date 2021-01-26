@@ -1,5 +1,8 @@
 CTRL+F6
 
+### Ctrl+3 Is Your Friend
+ Ctrl+3 for Quick Access which is an entry point to virtually all actions you can do. I typically use it to open a view, but it can also be used to do refactoring, creating a new project, and lots of others.
+
 ### Quick Search
  Quick Search (Ctrl/Cmd+Shift+Alt + L)  is much faster, and easier to use than the File Search dialog.
 
