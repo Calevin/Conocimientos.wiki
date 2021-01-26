@@ -9,3 +9,5 @@
 
 ## Links
 [MapStruct ](https://mapstruct.org/)
+
+[Configure Eclipse in order to build MapStruct in Java projects](https://manios.org/2017/08/09/configure-eclipse-in-order-to-build-mapstruct-in-java-projects)
