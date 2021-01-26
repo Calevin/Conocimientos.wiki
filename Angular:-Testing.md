@@ -112,3 +112,4 @@ describe( 'Conjunto de test', () => {
 ### Links
 [How to unit test your Angular 9 application using karma testing framework.](https://zeroesandones.medium.com/how-to-unit-test-your-angular-9-application-using-karma-testing-framework-o-6eefb743bca7)
 
+[Tests unitarios, de integración y de aceptación en Angular con Jasmine, Karma y Protractor](https://www.adictosaltrabajo.com/2017/06/13/tests-unitarios-de-integracion-y-de-aceptacion-en-angular-con-jasmine-karma-y-protractor/)
