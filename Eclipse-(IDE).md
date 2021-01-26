@@ -12,3 +12,5 @@ CTRL+F6
 https://dzone.com/articles/15-productivity-tips-for-eclipse-java-ide-users
 
 https://eclipsecandothat.com/
+
+https://javarevisited.blogspot.com/2018/07/top-30-eclipse-keyboard-shortcuts-java-programming.html
