@@ -143,5 +143,7 @@ ngOnInit() {
   });
 }
 ```
-
+### Links
 [FormControl y FormGroup](https://codingpotions.com/angular-formularios)
+
+[How to validate a reactive form in Angular 9 using model-driven approach.](https://zeroesandones.medium.com/how-to-validate-a-reactive-form-in-angular-9-using-model-driven-approach-aaecc4fface5)
