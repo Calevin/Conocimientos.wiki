@@ -85,3 +85,6 @@ public UserDetails loadUserByUsername(String username) throws UserNameNotFoundEx
     UserDetails userDet = new User(us.getNombre(), us.getClave(), roles);
 }
 ```
+
+### Links
+[Integrar el login de Google en tu App con OAuth2 y Spring Security](https://www.adictosaltrabajo.com/2013/07/08/spring-security-o-auth-google/)
