@@ -7,7 +7,7 @@ Container: Contexto
 Run: Comando
 Alpine: Imagen
 Echo hola: Proceso a ejecutar
-```
+
 ## Comandos
 ```
 $ docker -v
