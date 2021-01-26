@@ -88,3 +88,5 @@ const routes: Routes = [
 
 ### Links
 [Angular Router (dzone)](https://dzone.com/articles/angular-router-1)
+
+[How to create navigation in Angular 9 Application using Angular Router](https://zeroesandones.medium.com/how-to-create-navigation-in-angular-9-application-using-angular-router-6ee3ff182eb6)
