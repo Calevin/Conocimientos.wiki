@@ -86,4 +86,5 @@ const routes: Routes = [
 <router-outlet></router-outlet>
 ```
 
-
+### Links
+[Angular Router (dzone)](https://dzone.com/articles/angular-router-1)
