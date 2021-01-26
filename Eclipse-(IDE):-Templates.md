@@ -9,3 +9,6 @@ Si vamos a eclipse en "window", "preferences", "java", "editor", "templates" y p
 * Guardar
 
  Ahora en el editor escribimos "getLog" y pulsamos Ctrl-espacio y automáticamente se inserta toda la línea de código, poniéndose automáticamente el nombre de la clase correcta.
+
+### Links:
+http://chuwiki.chuidiang.org/index.php?title=Nuestros_propios_autocompletar_en_eclipse
