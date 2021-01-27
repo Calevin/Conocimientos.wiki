@@ -38,5 +38,13 @@ $ docker network ls
 ```
 $ docker network rm
 ```
+## Crear Redes Bridge
+Características:
+* Aíslan segmentos de red
+* Se añaden o quitan contenedores
+* Los contenedores se comunican sólo dentro de la red pero no entre redes
+* Un container añadido a dos redes se comunica con los miembros de ambas redes
+* Un container con varias redes tiene salida externa con la primera red no interna, en orden léxico
+
 
 
