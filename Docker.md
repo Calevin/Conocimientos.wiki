@@ -3,11 +3,18 @@
 * Aislamiento de recursos a nivel de Kernel: cgroups/namespaces
 * Flexibilidad y portabilidad
 * Enfocado a sistemas altamente distribuidos
-## Docker engine
+
+## Conceptos iniciales: Docker engine
 Docker-engine es la aplicación cliente-servidor y tiene 3 componentes:
 * Demonio Docker
 * Una REST API que nos permite comunicarnos con el demonio Docker
 * Una interfaz de línea de comandos (CLI) con la que utilizamos el servicio (comando docker)
+
+## Conceptos iniciales: Docker registry
+* El registro de Docker es un servicio que permite almacenar imágenes
+* Pueden ser públicos o privados
+* Registro oficial de Docker: https://hub.docker.com/
+
 
 ```
 $ docker container run apline echo hola
