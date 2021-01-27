@@ -1,4 +1,9 @@
-## Docker
+## Que es Docker?
+* Virtualización a nivel de S.O
+* Aislamiento de recursos a nivel de Kernel: cgroups/namespaces
+* Flexibilidad y portabilidad
+* Enfocado a sistemas altamente distribuidos
+
 ```
 $ docker container run apline echo hola
 ```
@@ -19,3 +24,6 @@ $ docker images
 $ docker container -ls a
 
 ```
+
+## Dockerfile
+ 
