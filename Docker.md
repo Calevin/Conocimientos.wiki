@@ -15,6 +15,18 @@ Docker-engine es la aplicación cliente-servidor y tiene 3 componentes:
 * Pueden ser públicos o privados
 * Registro oficial de Docker: https://hub.docker.com/
 
+## Imágenes y Contenedores
+### Imágenes
+* Plantilla de solo lectura
+* Sistema de ficheros y parámetros listos para ejecutar
+* Basadas en sistemas operativos Linux
+
+### Contenedores
+* Instancia de una imagen
+* Es un directorio dentro del sistema, similar a los “jail root”
+* Pueden ser ejecutados, reiniciados, parados...
+
+
 
 ```
 $ docker container run apline echo hola
