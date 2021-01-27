@@ -46,5 +46,13 @@ Características:
 * Un container añadido a dos redes se comunica con los miembros de ambas redes
 * Un container con varias redes tiene salida externa con la primera red no interna, en orden léxico
 
+### Red Bridge: Links
+La Red Bridge es una red especial que permite hacer Link entre contenedores.
+
+Características:
+* No es necesario exponer puertos
+* Descubre servicios y transfiere información de forma segura
+* Importante el uso de nombres
+* Utiliza variables de entorno para almacenar datos
 
 
