@@ -28,20 +28,86 @@ Docker-engine es la aplicación cliente-servidor y tiene 3 componentes:
 
 
 ## Gestión de Imágenes
+ Listar imagenes:
 ```
 $ docker images
 ```
+ Ver historial de cambios de una imagen
 ```
 $ docker history
 ```
+ Ver descripcion detalla de la imagen
 ```
 $ docker inspect
 ```
+ Guardar y cargar imagen
 ```
 $ docker save/load
 ```
+ Borrar imagen
 ```
 $ docker rmi
+```
+## Gestión de Contenedores
+ Nos agregamos al contenedor
+```
+$ docker attach
+```
+ Ejecutamos algo en ese contenedor
+```
+$ docker exec
+```
+ Ver informacion del contenedor
+```
+$ docker inspect
+```
+ Matar contenedor
+```
+$ docker kill
+```
+ Ver logs
+```
+$ docker logs
+```
+ Pausar
+```
+$ docker pause/unpause
+```
+ Definir puerto de exposicion
+```
+$ docker port
+```
+ Ver contenedores corriendo 
+```
+$ docker ps
+```
+ Renombrar contendor
+```
+$ docker rename
+```
+ Iniciar, parar, re-iniciar
+```
+$ docker start/stop/restart
+```
+ Borrar contenedor (contenedor debe estar stop)
+```
+$ docker rm
+```
+ Ejecuta una instancia
+```
+$ docker run
+```
+ Ver status
+```
+$ docker stats
+```
+ Ver monitorizacion de los contenedores
+```
+$ docker top
+```
+ Actualizar a partir de una imagen
+```
+$ docker update
 ```
 ---
 ## Ejemplo
