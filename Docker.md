@@ -118,6 +118,12 @@ Consta de dos pasos:
 * [Crear y configurar un fichero Dockerfile](https://docs.docker.com/engine/reference/builder/#dockerfile-reference)
 * Construir la imagen con el comando docker build
 
+## Uso de Docker Hub
+* docker tag
+* docker push
+* docker pull
+
+---
 ---
 ## Ejemplo
 ```
