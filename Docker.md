@@ -108,6 +108,12 @@ $ docker top
  Actualizar a la ultima versión de la imagen disponible
 $ docker update
 ```
+## Hola mundo
+```
+$ docker run ubuntu /bin/echo "Hola mundo"
+```
+
+
 ---
 ## Ejemplo
 ```
