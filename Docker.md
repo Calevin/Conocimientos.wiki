@@ -105,8 +105,7 @@ $ docker stats
 ```
 $ docker top
 ```
- Actualizar a partir de una imagen
-```
+ Actualizar a la ultima versión de la imagen disponible
 $ docker update
 ```
 ---
