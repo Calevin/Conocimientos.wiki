@@ -9,3 +9,34 @@ NETWORK ID   NAME   DRIVER SCOPE
 5c6b99ae6e48 host   host   local
 c3b736da78c3 none   null   local
 ```
+## Bridge
+La red bridge es una red especial y representa la interfaz
+docker0 del host físico
+```
+# ifconfig
+docker0 Link encap:Ethernet direcciónHW 02:42:d1:14:76:c2
+```
+
+## Gestión de Networking
+ Conectar/Desconectar
+```
+$ docker network connect/disconnect
+```
+ Crear red
+```
+$ docker network create
+```
+ Inspeccionar red
+```
+$ docker network inspect
+```
+ Listar redes
+```
+$ docker network ls
+```
+ Borrar redes
+```
+$ docker network rm
+```
+
+
