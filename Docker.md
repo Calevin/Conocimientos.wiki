@@ -26,6 +26,23 @@ Docker-engine es la aplicación cliente-servidor y tiene 3 componentes:
 * Es un directorio dentro del sistema, similar a los “jail root”
 * Pueden ser ejecutados, reiniciados, parados...
 
+
+## Gestión de Imágenes
+```
+$ docker images
+```
+```
+$ docker history
+```
+```
+$ docker inspect
+```
+```
+$ docker save/load
+```
+```
+$ docker rmi
+```
 ---
 ## Ejemplo
 ```
