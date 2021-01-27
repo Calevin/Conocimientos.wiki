@@ -119,9 +119,32 @@ Consta de dos pasos:
 * Construir la imagen con el comando docker build
 
 ## Uso de Docker Hub
-* docker tag
-* docker push
-* docker pull
+Pasos:
+1. Crear repositorio
+* Botón Createre pository
+* Rellenar nombre ydescripción corta
+* Visibilidad Public
+* Botón Create
+
+2. Subir imagen al repositorio
+* Crear un tag de la imagen
+* Login en Docker Hub
+* Subir imagen
+
+## Uso de Docker Hub
+ Login
+```
+$ docker login
+```
+```
+$ docker tag
+```
+```
+$ docker push
+```
+```
+$ docker pull
+```
 
 ---
 ---
