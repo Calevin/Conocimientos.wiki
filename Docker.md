@@ -26,7 +26,6 @@ Docker-engine es la aplicación cliente-servidor y tiene 3 componentes:
 * Es un directorio dentro del sistema, similar a los “jail root”
 * Pueden ser ejecutados, reiniciados, parados...
 
-
 ## Gestión de Imágenes
  Listar imagenes:
 ```
@@ -112,7 +111,10 @@ $ docker update
 ```
 $ docker run ubuntu /bin/echo "Hola mundo"
 ```
-
+## Construir Imágenes propias
+Consta de dos pasos: 
+* [Crear y configurar un fichero Dockerfile](https://docs.docker.com/engine/reference/builder/#dockerfile-reference)
+* Construir la imagen con el comando docker build
 
 ---
 ## Ejemplo
