@@ -1,8 +1,12 @@
 ## Que es Docker?
+Docker es una "friendly" API a contenedores: un proceso aislado del resto de los procesos de la máquina gracias a correr sobre su propio sistema de ficheros, su propio espacio de usuarios y procesos, sus propias interfaces de red... es por ello que a veces se dice que un contenedor es una máquina virtual ligera 
+
 * Virtualización a nivel de S.O
 * Aislamiento de recursos a nivel de Kernel: cgroups/namespaces
 * Flexibilidad y portabilidad
 * Enfocado a sistemas altamente distribuidos
+* Docker es open source
+* "Build, Ship and Run, any app, anywhere": Portabilidad/Inmutabilidad/Ligero
 
 ## Docker engine
 Docker-engine es la aplicación cliente-servidor y tiene 3 componentes:
