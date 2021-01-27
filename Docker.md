@@ -105,12 +105,14 @@ $ docker stats
 $ docker top
 ```
  Actualizar a la ultima versión de la imagen disponible
+```
 $ docker update
 ```
 ## Hola mundo
 ```
 $ docker run ubuntu /bin/echo "Hola mundo"
 ```
+
 ## Construir Imágenes propias
 Consta de dos pasos: 
 * [Crear y configurar un fichero Dockerfile](https://docs.docker.com/engine/reference/builder/#dockerfile-reference)
