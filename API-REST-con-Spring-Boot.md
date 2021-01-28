@@ -61,6 +61,11 @@ public Producto borrarProducto(@PathVariable Long id) {
 			.orElse(null);
 }
 ```
+## Clases HttpEntity, RequestEntity y ResponseEntity
+* HttpEntity: representa una petición o respuesta HTTP, consistente en una serie de encabezados y un cuerpo.
+* RequestEntity: extensión de HttpEntity que añade un método (verbo HTTP) y una URI
+* ResponseEntity: extensión de HttpEntity que añade un código de respuesta (HttpStatus).
+
 ## RequestEntity 
 ResponseEntity: extensión de HttpEntity que añade un código de respuesta (HttpStatus).
 
