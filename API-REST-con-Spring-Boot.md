@@ -10,3 +10,13 @@ public class PersonaController {
   }
 }
 ```
+## Mapeo de rutas a operaciones CRUD
+### Read
+* Todos -> @GetMapping(“/producto”)
+* Uno en particular -> @GetMapping(“/producto/{id}”)
+### Create
+* @PostMapping(“/producto”)
+### Update
+* @PutMapping(“/producto/{id}”)
+### Delete
+* @DeleteMapping(“/producto/{id}”)
