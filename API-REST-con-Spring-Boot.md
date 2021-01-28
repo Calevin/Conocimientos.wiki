@@ -20,3 +20,15 @@ public class PersonaController {
 * @PutMapping(“/producto/{id}”)
 ### Delete
 * @DeleteMapping(“/producto/{id}”)
+
+## RequestEntity 
+ResponseEntity: extensión de HttpEntity que añade un código de respuesta (HttpStatus).
+
+### Códigos de respuesta según petición
+
+| Verbo HTTP | Código operación correcta | Código operación incorrecta |
+|------------|---------------------------|-----------------------------|
+| GET        | 200 OK                    | 404 Not Found               |
+| POST       | 201 Create                |                             |
+| PUT        | 200 OK                    | 404 Not Found               |
+| DELETE     | 204 No Content            |                             |
