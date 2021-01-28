@@ -13,14 +13,54 @@ public class PersonaController {
 ## Mapeo de rutas a operaciones CRUD
 ### Read
 * Todos -> @GetMapping(“/producto”)
+
+```Java
+@GetMapping("/producto")
+public List<Producto> obtenerTodos() {
+	return productoRepositorio.findAll();
+}
+```
 * Uno en particular -> @GetMapping(“/producto/{id}”)
+```java
+@GetMapping("/producto/{id}")
+public Producto obtenerUno(@PathVariable Long id) {
+	return productoRepositorio.findById(id).orElse(null);
+}
+```
 ### Create
 * @PostMapping(“/producto”)
+```java
+@PostMapping("/producto")
+public Producto nuevoProducto(@RequestBody Producto nuevo) {
+	return productoRepositorio.save(nuevo);
+}
+```
 ### Update
 * @PutMapping(“/producto/{id}”)
+```java
+@PutMapping("/producto/{id}")
+public Producto editarProducto(@RequestBody Producto editar, @PathVariable Long id) {
+	return productoRepositorio
+			.findById(id)
+			.map( p -> productoRepositorio.save(editar) )
+			.orElse(null);
+}
+```
+
 ### Delete
 * @DeleteMapping(“/producto/{id}”)
-
+```java
+@DeleteMapping("/producto/{id}")
+public Producto borrarProducto(@PathVariable Long id) {
+	return productoRepositorio
+			.findById(id)
+			.map( p -> {
+				productoRepositorio.deleteById(id);
+				return p;
+			})
+			.orElse(null);
+}
+```
 ## RequestEntity 
 ResponseEntity: extensión de HttpEntity que añade un código de respuesta (HttpStatus).
 
