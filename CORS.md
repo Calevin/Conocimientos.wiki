@@ -55,3 +55,18 @@ public class ProductoController {
 * Definir algunos elementos a nivel global.
 * Matizar otros a nivel de método/clase
 
+```java
+@Bean
+public WebMvcConfigurer corsConfigurer() {
+	return new WebMvcConfigurer() {
+		@Override
+		public void addCorsMappings(CorsRegistry registry) {
+			registry.addMapping("/producto/**")
+				.allowedOrigins("http://localhost:9001")
+				.allowedMethods("GET", "POST", "PUT", "DELETE")
+				.maxAge(3600);
+		}
+		
+	};
+}
+```
