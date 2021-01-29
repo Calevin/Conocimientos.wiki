@@ -108,3 +108,9 @@ ResponseEntity: extensión de HttpEntity que añade un código de respuesta (Htt
 * handleExceptionInternal
 * handleMissingPathVariable
 * handleTypeMismatch 
+
+### handleExceptionInternal
+ Según la documentación, es un único lugar para personalizar el cuerpo de respuesta de todos los tipos de excepción.
+ 
+ Si lo sobrescribimos, y lo personalizamos con nuestra clase ApiError, el resto de errores manejados por la clase base ResponseEntityExceptionHandler utilizarán nuestra clase de error.
+
