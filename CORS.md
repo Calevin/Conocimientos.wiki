@@ -55,6 +55,21 @@ public class ProductoController {
 * Definir algunos elementos a nivel global.
 * Matizar otros a nivel de método/clase
 
+### Global generica
+```java
+@Bean
+public WebMvcConfigurer corsConfigurer() {
+	return new WebMvcConfigurer() {
+		@Override
+		public void addCorsMappings(CorsRegistry registry) {
+			registry.addMapping("/**");
+		}
+		
+	};
+}
+```
+
+### Global mas especifica
 ```java
 @Bean
 public WebMvcConfigurer corsConfigurer() {
