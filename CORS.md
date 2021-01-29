@@ -29,11 +29,23 @@ No 'Access-Control-Allow-Origin' header is present on the requested resource.
 * allowCredentials: (true) permite que se incluyan cookies (u otras credenciales de usuario).
 * allowedHeaders: indica que encabezados se pueden utilizar (además de los básicos).
 * exposedHeaders: indica que encabezados se pueden exponer como parte de la respuesta (por defecto, solo unos pocos).
+### Ejemplos
 
 ```java
 @CrossOrigin(origins = "http://localhost:9001")
 @GetMapping("/producto")
 public ResponseEntity<?> obtenerTodos() {
 //…
+} 
+```
+
+@CrossOrigin a nivel de clase
+```java
+@CrossOrigin(origins = "http://localhost:9001",
+methods={RequestMethod.GET, RequestMethod.POST})
+@RestController
+@RequiredArgsConstructor
+public class ProductoController {
+ // ...
 } 
 ```
