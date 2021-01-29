@@ -14,3 +14,6 @@ No 'Access-Control-Allow-Origin' header is present on the requested resource.
 
  Por ejemplo, mientras revisas tu cuenta bancaria en una pestaña, podrías tener el sitio web evil.com en otra pestaña. Los scripts de evil.com no deberían poder realizar solicitudes AJAX a la API de tu banco (¡retirar dinero de tu cuenta!) utilizando sus credenciales.
 
+## Ventajas del uso de CORS
+* Permite indicar quién puede acceder a nuestros recursos
+* También permite indicar cómo se puede acceder (métodos HTTP) (Puedes habilitar GET… Y deshabilitar PUT, DELETE, ...)
