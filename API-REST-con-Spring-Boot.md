@@ -16,34 +16,40 @@ public class PersonaController {
 
 ```Java
 @GetMapping("/producto")
-public List<Producto> obtenerTodos() {
-	return productoRepositorio.findAll();
+public ResponseEntity<List<Producto>> obtenerTodos() {
+	List<Producto> productos = productoRepositorio.findAll();
+	if (productos.isEmpty()) {
+		return ResponseEntity.notFound().build();
+	} else {
+		return ResponseEntity.ok(productos);
+	}
 }
 ```
 * Uno en particular -> @GetMapping(“/producto/{id}”)
 ```java
 @GetMapping("/producto/{id}")
 public Producto obtenerUno(@PathVariable Long id) {
-	return productoRepositorio.findById(id).orElse(null);
+	return productoRepositorio.findById(id)
+			.orElseThrow(() -> new NotFoundException(id));
 }
 ```
 ### Create
 * @PostMapping(“/producto”)
 ```java
 @PostMapping("/producto")
-public Producto nuevoProducto(@RequestBody Producto nuevo) {
-	return productoRepositorio.save(nuevo);
+public ResponseEntity<Producto> nuevoProducto(@RequestBody Producto nuevo) {
+	return ResponseEntity.status(HttpStatus.CREATED).body(productoRepositorio.save(nuevo));
 }
 ```
 ### Update
 * @PutMapping(“/producto/{id}”)
 ```java
 @PutMapping("/producto/{id}")
-public Producto editarProducto(@RequestBody Producto editar, @PathVariable Long id) {
+public ResponseEntity<Producto> editarProducto(@RequestBody Producto editar, @PathVariable Long id) {
 	return productoRepositorio
 			.findById(id)
-			.map( p -> productoRepositorio.save(editar) )
-			.orElse(null);
+			.map( p -> ResponseEntity.ok(productoRepositorio.save(editar)))
+			.orElse(ResponseEntity.notFound().build());
 }
 ```
 
@@ -51,14 +57,14 @@ public Producto editarProducto(@RequestBody Producto editar, @PathVariable Long 
 * @DeleteMapping(“/producto/{id}”)
 ```java
 @DeleteMapping("/producto/{id}")
-public Producto borrarProducto(@PathVariable Long id) {
+public ResponseEntity<?> borrarProducto(@PathVariable Long id) {
 	return productoRepositorio
 			.findById(id)
 			.map( p -> {
 				productoRepositorio.deleteById(id);
-				return p;
+				return ResponseEntity.status(HttpStatus.NO_CONTENT).build();
 			})
-			.orElse(null);
+			.orElse(ResponseEntity.notFound().build());
 }
 ```
 ## Clases HttpEntity, RequestEntity y ResponseEntity
@@ -77,3 +83,9 @@ ResponseEntity: extensión de HttpEntity que añade un código de respuesta (Htt
 | POST       | 201 Create                |                             |
 | PUT        | 200 OK                    | 404 Not Found               |
 | DELETE     | 204 No Content            |                             |
+
+## @ControllerAdvice
+* Especialización de @Component para clases que declaran los métodos @ExceptionHandler, @InitBinder o @ModelAttribute para ser compartidos entre múltiples clases de @Controller.
+*@RestControllerAdvice es una especialización que unifica @ControllerAdvice y @ResponseBody.
+* Para manejar una excepción, se escogerá el primer método dentro de la clase @ControllerAdvice que esté anotado para trata la excepción (con ExceptionHandler).
+
