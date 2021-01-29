@@ -2,6 +2,7 @@
 Access to XMLHttpRequest at 'http://localhost:8080/producto/' from origin 'null' has been blocked by CORS policy: 
 No 'Access-Control-Allow-Origin' header is present on the requested resource. 
 ```
+# Cross-Origin Resource Sharing (CORS)
 ## Que es
  CORS es una especificación del W3C implementada por casi todos los navegadores que permite especificar qué dominios estarán autorizados para qué. 
 
