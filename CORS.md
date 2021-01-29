@@ -6,6 +6,8 @@ No 'Access-Control-Allow-Origin' header is present on the requested resource.
 ## Que es
  CORS es una especificación del W3C implementada por casi todos los navegadores que permite especificar qué dominios estarán autorizados para qué. 
 
+ Es Mecanismo que utiliza cabeceras HTTP adicionales para permitir a un cliente (User-Agent) acceder a recursos desde un (servidor) origen diferente al sitio (servidor) actual.
+
 ## Por que?
 
  Por razones de seguridad, los navegadores prohíben las llamadas AJAX a recursos que residen fuera del origen actual.
