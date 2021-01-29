@@ -100,3 +100,11 @@ ResponseEntity: extensión de HttpEntity que añade un código de respuesta (Htt
 * @ControllerAdvice(basePackageClasses = MyClass.class)
 * @ControllerAdvice(assignableTypes = MyController.class)
 * @ControllerAdvice(annotations = RestController.class) 
+
+### ResponseEntityExceptionHandler
+ Según la propia documentación de Spring, se trata de una clase base conveniente para las clases @ControllerAdvice que desean proporcionar un manejo centralizado de excepciones en todos los métodos @RequestMapping a través de los métodos @ExceptionHandler.
+
+ Proporciona una larga lista de métodos que podemos sobrescribir
+* handleExceptionInternal
+* handleMissingPathVariable
+* handleTypeMismatch 
