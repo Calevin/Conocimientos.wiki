@@ -86,6 +86,17 @@ ResponseEntity: extensión de HttpEntity que añade un código de respuesta (Htt
 
 ## @ControllerAdvice
 * Especialización de @Component para clases que declaran los métodos @ExceptionHandler, @InitBinder o @ModelAttribute para ser compartidos entre múltiples clases de @Controller.
-*@RestControllerAdvice es una especialización que unifica @ControllerAdvice y @ResponseBody.
+* @RestControllerAdvice es una especialización que unifica @ControllerAdvice y @ResponseBody.
 * Para manejar una excepción, se escogerá el primer método dentro de la clase @ControllerAdvice que esté anotado para trata la excepción (con ExceptionHandler).
+* Puede existir más de una clase anotada con @ControllerAdvice.
+* En tal caso, puede ser recomendable el uso de @Order o @Priority para establecer una predecencia en el tratamiento de errores.
+* En caso de varias opciones para una excepción dentro de una clase, escogerá la más cercana a la raíz (FileNotFoundException vs IOException).
+* Si no indicamos nada, la anotación hace que la clase trate posibles excepciones producidas en cualquier controlador.
 
+### Parametrización
+* @ControllerAdvice("my.chosen.package")
+* @ControllerAdvice(value = "my.chosen.package")
+* @ControllerAdvice(basePackages = "my.chosen.package")
+* @ControllerAdvice(basePackageClasses = MyClass.class)
+* @ControllerAdvice(assignableTypes = MyController.class)
+* @ControllerAdvice(annotations = RestController.class) 
