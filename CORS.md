@@ -49,3 +49,9 @@ public class ProductoController {
  // ...
 } 
 ```
+### Spring permite realizar una configuración global.
+ Similar al uso de filtros. Se puede combinar con @CrossOrigin
+
+* Definir algunos elementos a nivel global.
+* Matizar otros a nivel de método/clase
+
