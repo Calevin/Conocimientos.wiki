@@ -1,0 +1,13 @@
+```
+Access to XMLHttpRequest at 'http://localhost:8080/producto/' from origin 'null' has been blocked by CORS policy: 
+No 'Access-Control-Allow-Origin' header is present on the requested resource. 
+```
+## Que es
+ CORS es una especificación del W3C implementada por casi todos los navegadores que permite especificar qué dominios estarán autorizados para qué. 
+
+## Por que?
+
+ Por razones de seguridad, los navegadores prohíben las llamadas AJAX a recursos que residen fuera del origen actual.
+
+ Por ejemplo, mientras revisas tu cuenta bancaria en una pestaña, podrías tener el sitio web evil.com en otra pestaña. Los scripts de evil.com no deberían poder realizar solicitudes AJAX a la API de tu banco (¡retirar dinero de tu cuenta!) utilizando sus credenciales.
+
