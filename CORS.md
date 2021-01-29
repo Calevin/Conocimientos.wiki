@@ -17,3 +17,14 @@ No 'Access-Control-Allow-Origin' header is present on the requested resource.
 ## Ventajas del uso de CORS
 * Permite indicar quién puede acceder a nuestros recursos
 * También permite indicar cómo se puede acceder (métodos HTTP) (Puedes habilitar GET… Y deshabilitar PUT, DELETE, ...)
+
+## SpringBoot 
+### @CrossOrigin
+ Disponible desde Spring 4.2. Se puede usar  nivel de método o de clase (controlador).
+
+ Atributos:
+* origins: lista de orígenes permitidos (también *)
+* methods: lista de métodos HTTP soportados (también *)
+* maxAge: duración máxima en segundos de la duración de la caché 
+
+
