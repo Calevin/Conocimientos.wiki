@@ -114,3 +114,5 @@ ResponseEntity: extensión de HttpEntity que añade un código de respuesta (Htt
  
  Si lo sobrescribimos, y lo personalizamos con nuestra clase ApiError, el resto de errores manejados por la clase base ResponseEntityExceptionHandler utilizarán nuestra clase de error.
 
+## ResponseStatusException
+ver: https://openwebinars.net/academia/aprende/api-rest-spring-boot/7246/
