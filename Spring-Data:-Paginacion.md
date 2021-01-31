@@ -39,13 +39,13 @@
 ```java
 @RestController
 public class ProductoController {
-…
-@GetMapping("/producto")
-public String index(Model model,
-@PageableDefault(page=0, size=5) Pageable pageable) {
- // ...
-}
-…
+// ...
+  @GetMapping("/producto")
+  public String index(Model model
+    , @PageableDefault(page=0, size=5) Pageable pageable) {
+  // ...
+  }
+// ...
 }
 ```
 
