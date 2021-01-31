@@ -28,3 +28,23 @@
 * int getNumber() // nº de página actual
 * int getSize() // tamaño de página actual
 * int getNumberOfElements() // nº de elementos en la página 
+
+## Spring Data Web Support
+* La paginación debe ser soportada por la capa de persistencia subyacente.
+* Las clases Page y Pageable pertenecen a Spring Data, no a Spring Web.
+* Spring Boot configura automáticamente el soporte web para Spring Data (Spring Data Web Support).
+* Esto nos permite usar Pageable en un controlador. 
+
+ Ejemplo: http://www.miaplicacion.com/?page=1&size=10&sort=prop
+```java
+@RestController
+public class ProductoController {
+…
+@GetMapping("/producto")
+public String index(Model model,
+@PageableDefault(page=0, size=5) Pageable pageable) {
+ // ...
+}
+…
+}
+```
