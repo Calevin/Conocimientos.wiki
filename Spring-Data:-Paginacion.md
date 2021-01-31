@@ -54,7 +54,7 @@ public class ProductoController {
 * Nos indica que tenemos que, en caso de paginación, debemos añadir un encabezado llamado link.
 * Debe incluir los enlaces a las páginas primera, anterior, siguiente y última (siempre que aplique).
 * Tiene esta estructura:
-```
+```xml
 <http://localhost:8080/producto/?page=2&size=10>; rel="next",
 <http://localhost:8080/producto/?page=0&size=10>; rel="prev",
 <http://localhost:8080/producto/?page=0&size=10>; rel="first",
