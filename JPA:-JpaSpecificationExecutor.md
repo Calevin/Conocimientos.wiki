@@ -11,3 +11,24 @@ public interface Specification<T> {
 
 ## JpaSpecificationExecutor
  Un repositorio que además de CrudRepository (o un derivado), extienda a JpaSpecificationExecutor, podrá ejecutar consultas con un Specification. 
+```java
+public Page<Producto> findByArgs(final Optional<String> nombre
+    , final Optional<Float> precio, Pageable pageable) {
+
+  Specification<Producto> specNombreProducto = new Specification<Producto>() {
+  	@Override
+  	public Predicate toPredicate(Root<Producto> root
+                                    , CriteriaQuery<?> query
+                                    , CriteriaBuilder criteriaBuilder) {
+  		if (nombre.isPresent()) {
+  			return criteriaBuilder.like(criteriaBuilder.lower(root.get("nombre")),"%" + nombre.get() + "%");
+  		} else {
+  			return criteriaBuilder.isTrue(criteriaBuilder.literal(true)); // Es decir, que no filtramos nada
+  		}
+  	}
+  	
+  };
+  
+  return this.repositorio.findAll(specNombreProducto, pageable);
+}
+```
