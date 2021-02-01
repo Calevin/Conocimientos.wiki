@@ -8,3 +8,6 @@ public interface Specification<T> {
                         , CriteriaBuilder cb);
 } 
 ```
+
+## JpaSpecificationExecutor
+ Un repositorio que además de CrudRepository (o un derivado), extienda a JpaSpecificationExecutor, podrá ejecutar consultas con un Specification. 
