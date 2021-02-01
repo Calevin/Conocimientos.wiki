@@ -21,9 +21,12 @@ public Page<Producto> findByArgs(final Optional<String> nombre
                                     , CriteriaQuery<?> query
                                     , CriteriaBuilder criteriaBuilder) {
   		if (nombre.isPresent()) {
-  			return criteriaBuilder.like(criteriaBuilder.lower(root.get("nombre")),"%" + nombre.get() + "%");
+  			return criteriaBuilder.like(
+                        criteriaBuilder.lower(
+                            root.get("nombre")),"%" + nombre.get() + "%");
   		} else {
-  			return criteriaBuilder.isTrue(criteriaBuilder.literal(true)); // Es decir, que no filtramos nada
+            // Es decir, que no filtramos nada
+  			return criteriaBuilder.isTrue(criteriaBuilder.literal(true)); 
   		}
   	}
   	
