@@ -25,3 +25,4 @@ public class ProductoDTO {
  private float precio;
 } 
 ```
+● Es posible tener atributos que no tengan ningún @JsonView asociado (Estos atributos se obtendrán siempre).
