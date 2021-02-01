@@ -45,3 +45,6 @@ spring.jackson.mapper.default-view-inclusion=true
 * ROL USER: información básica
 * ROL ADMIN: información más completa
 * ROL HR: información sobre salario, cotizaciones, ... 
+
+### Links
+https://spring.io/blog/2014/12/02/latest-jackson-integration-improvements-in-spring
