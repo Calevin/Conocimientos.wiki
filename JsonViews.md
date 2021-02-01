@@ -25,4 +25,14 @@ public class ProductoDTO {
  private float precio;
 } 
 ```
-● Es posible tener atributos que no tengan ningún @JsonView asociado (Estos atributos se obtendrán siempre).
+* Es posible tener atributos que no tengan ningún @JsonView asociado (Estos atributos se obtendrán siempre).
+* Anotamos a nivel de método, con la vista que queremos obtener
+```java
+ @JsonView(ProductoViews.DtoConPrecio.class)
+ @GetMapping(value = "/producto")
+ public ResponseEntity<?> buscarProductosPorVarios(...) {
+```
+* También añadimos en application.properties
+```
+spring.jackson.mapper.default-view-inclusion=true 
+```
