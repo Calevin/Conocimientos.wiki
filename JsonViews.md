@@ -14,3 +14,14 @@ public class ProductoViews {
  public interface DtoConPrecio extends Dto { }
 }
 ```
+* En nuestro modelo, usamos @JsonView sobre los diferentes atributos
+* Definimos, para cada uno, en qué vista o vistas lo vamos a querer obtener.
+```java
+public class ProductoDTO {
+ @JsonView(ProductoViews.Dto.class) 
+ private String imagen;
+
+ @JsonView(ProductoViews.DtoConPrecio.class)
+ private float precio;
+} 
+```
