@@ -36,3 +36,12 @@ public class ProductoDTO {
 ```
 spring.jackson.mapper.default-view-inclusion=true 
 ```
+
+## ¿Cuándo utilizarlo? 
+* Diferentes métodos en el controlador devuelven diferentes vistas de una misma clase (Maestro/Detalle)
+* En función del ROL del usuario que hace la petición, queremosdevolver más o menos campos.
+
+ Por ejemplo: Información de los empleados de una empresa)
+* ROL USER: información básica
+* ROL ADMIN: información más completa
+* ROL HR: información sobre salario, cotizaciones, ... 
