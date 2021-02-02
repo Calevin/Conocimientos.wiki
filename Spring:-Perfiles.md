@@ -13,3 +13,35 @@
 * @ConfigurationProperties
 
  A través de ella indicamos el perfil o perfiles en los cuales tendremos a nuestra disposición dicho componente 
+```java
+@Configuration
+@Profile("production")
+public class ProductionConfiguration {
+  @Bean
+  public Datasource datasource() {
+   // ...
+   }
+}
+```
+## Perfiles y properties
+* La propiedad spring.profiles.active nos permite indicar el perfil (o perfiles) activos
+* Se puede especificar de diferentes formas.
+* La más sencilla durante desarrollo es en application.properties
+```
+spring.profiles.active=dev,mysqldb
+```
+También podemos especificarlo a través del pom.xml
+```xml
+<plugins>
+ <plugin>
+   <groupId>org.springframework.boot</groupId>
+   <artifactId>spring-boot-maven-plugin</artifactId>
+   <configuration>
+     <profiles>
+       <profile>dev</profile>
+     </profiles>
+   </configuration>
+ </plugin>
+ ...
+</plugins>
+```
