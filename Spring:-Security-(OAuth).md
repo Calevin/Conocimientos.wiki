@@ -12,9 +12,11 @@
 
 ## Flujo
 
-1. (cliente -> servidor dueño del recurso) Petición de autorización
-2. (cliente <- servidor dueño del recurso) Concesión de autorización
-3. (cliente -> servidor de autorización) Concesión de autorización
-4. (cliente <- servidor de autorización) Token de acceso
-5. (cliente -> servidor de recursos) Token de acceso
-6. (cliente <- servidor de recursos) Recurso protegido 
+| Paso | Direccion de la comunicacion           | Evento                    | 
+|:----:|:--------------------------------------:|:--------------------------|
+| 1    | cliente -> servidor dueño del recurso  | Petición de autorización  |
+| 2    | cliente <- servidor dueño del recurso  | Concesión de autorización |
+| 3    | cliente -> servidor de autorización    | Concesión de autorización |
+| 4    | cliente <- servidor de autorización    | Token de acceso           |
+| 5    | cliente -> servidor de recursos        | Token de acceso           |
+| 6    | cliente <- servidor de recursos        | Recurso protegido         |
