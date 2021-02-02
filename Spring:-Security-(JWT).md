@@ -6,9 +6,9 @@
 * No obliga a que el servidor maneje la sesión. 
 
 ## Flujo
-1. (cliente -> servidor) POST /login con usuario y contraseña
+1. (cliente -> servidor) POST /login con usuario y contraseña (request al login)
 2. (servidor -> servidor) Se crea el token JWT con el secreto 
 3. (cliente <- servidor) Se devuelve el JWT
-4. (cliente -> servidor) Se envía el JWT en el encabezado Authorization
+4. (cliente -> servidor) Se envía el JWT en el encabezado Authorization (otros requests)
 5. (servidor -> servidor) Se comprueba la firma del token. Se obtiene el recurso
 6. (cliente <- servidor) Se responde con el recurso protegido
