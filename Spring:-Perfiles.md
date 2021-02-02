@@ -53,3 +53,11 @@ También podemos especificarlo a través del pom.xml
 ```
 SPRING_PROFILES_ACTIVE=dev 
 ```
+## Propiedades específicas de un perfil
+* Muy útil para configurar determinadas propiedades de diferente forma según el perfil activo.
+* Dejaremos las propiedades comunes en application.properties.
+* Creamos un nuevo fichero por perfil. El nombre será application-{profile}.properties. 
+ 
+ Por ejemplo:
+* application-dev.properties
+* application-prod.properties
