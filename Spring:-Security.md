@@ -75,6 +75,16 @@ public interface AuthenticationManager {
 * LDAP
 * Un servicio de UserDetailsServices personalizado
 
+## Autorización
+ Una vez que la autenticación ha sido exitosa, pasamos al control de acceso, a través de la interfaz AccessDecisionManager.
+
+ Hay 3 implementaciones de esta interfaz, y todas delegan en una cadena de AccessDecisionVoter (algo así como el ProviderManager).
+
+ Un AccessDecisionVoter considera un Authentication y un objeto seguro (este objeto es genérico y puede representar cualquier cosa, como un recurso web). El objeto seguro es decorado a través de una colección de ConfigAttributes.
+
+
+
+
 ## Paso 1: Configuración de la seguridad
 * Crear paquete seguridad
 * La clase extiende de WebSecurityConfigurerAdapter (caso web, tipo Spring MVC)
