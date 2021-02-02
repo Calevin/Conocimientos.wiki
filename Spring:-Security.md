@@ -28,6 +28,13 @@
 </dependency>
 ```
 
+### Spring Boot y Spring Security
+ Al ejecutar un proyecto Spring Boot con la dependencia de Spring Security, suceden varias cosas automáticamente:
+ 
+* Se habilita la configuración por defecto, a través de un filtro, llamado springSecurityFilterChain.
+* Se crea un bean de tipo UserDetailsService con un usuario llamado user y una contraseña aleatoria que se imprime por consola.
+* Se registra el filtro en el contenedor de servlets para todas las peticiones.
+
 ## Paso 1: Configuración de la seguridad
 * Crear paquete seguridad
 * La clase extiende de WebSecurityConfigurerAdapter (caso web, tipo Spring MVC)
