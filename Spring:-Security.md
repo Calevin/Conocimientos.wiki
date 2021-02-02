@@ -42,6 +42,27 @@
 * Protege el almacenamiento de la constraseña con BCrypt.
 * Prevé contra ataques CSRF, Session Fixation, Clickjacking…
 
+## Autenticación
+ Spring Security proporciona un interfaz, AuthenticationManager, que implementa el patrón estrategia:
+```java
+public interface AuthenticationManager {
+  Authentication authenticate(Authentication authentication) {
+      throws AuthenticationException;   
+  }  
+}
+```
+  Un AuthenticationManager puede hacer tres cosas con su único método:
+* Devolver un Authentication (normalmente con authenticated=true)
+* Lanzar una excepción de tipo AuthenticationException
+* Devolver null 
+
+### ProviderManager
+ La implementación más usada de AuthenticationManager es ProviderManager, el cual delega en una cadena de instancias de tipo AuthenticationProvider.
+
+ Un AuthenticationProvider se parece a un AuthenticationManager, ya que solo añade un nuevo método que permite verificar si la instancia soporta un determinado tipo de Authentication.
+
+ Un ProviderManager puede soportar diferentes mecanismos de autenticación en una sola aplicación.
+
 ## Paso 1: Configuración de la seguridad
 * Crear paquete seguridad
 * La clase extiende de WebSecurityConfigurerAdapter (caso web, tipo Spring MVC)
