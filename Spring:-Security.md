@@ -65,6 +65,7 @@ public interface AuthenticationManager {
 * Un ProviderManager puede tener un padre, que puede consultar si todos sus provider han devuelto null.
 * Si no hay un padre disponible, una respuesta null se transforma en una excepción (AuthenticationException).
 * En ocasiones, se puede tener grupos de recursos (por ejemplo, recursos web en un determinado path), y cada grupo tener su propio AuthenticationManager. * Si establecemos una jerarquía, algunos grupos podrían compartir un padre como mecanismo global de autenticación.
+* También es común usar ConfigAttributes basados en expresiones SpEL, como isAuthenticated() o hasRole(‘THEROLE’). 
 
 ### AuthenticationManagerBuilder
  Spring Security ofrece algunos mecanismos rápidos de configuración de un AuthenticationManager.
@@ -84,9 +85,14 @@ public interface AuthenticationManager {
 * Los ConfigAttributes decoran un objeto con metadatos para  determinar el nivel de permisos requeridos para acceder a él.
 * La interfaz ConfigAttribute es muy sencilla, y tiene solo un método que devuelve un String.
 * Esta cadena codifica, de alguna forma, la intención del propietario del recurso. Por ejemplo, es típico el nombre de un rol, como ROLE_ADMIN o ROLE_AUDIT.
+* También es común usar ConfigAttributes basados en expresiones SpEL, como isAuthenticated() o hasRole(‘THE_ROLE’).
 
+### Configuración de la autorización
+ Se pueden configurar estos AccessDecisionVoter a través de diferentes mecanismos:
+* Extendiendo la clase WebSecurityConfigurerAdapter (ver mas abajo) y el uso de AntMatchers (patrones de rutas)
+* A través de anotaciones (@PreAuthorize y @PostAuthorize) 
 
-
+---
 ## Paso 1: Configuración de la seguridad
 * Crear paquete seguridad
 * La clase extiende de WebSecurityConfigurerAdapter (caso web, tipo Spring MVC)
