@@ -66,6 +66,15 @@ public interface AuthenticationManager {
 * Si no hay un padre disponible, una respuesta null se transforma en una excepción (AuthenticationException).
 * En ocasiones, se puede tener grupos de recursos (por ejemplo, recursos web en un determinado path), y cada grupo tener su propio AuthenticationManager. * Si establecemos una jerarquía, algunos grupos podrían compartir un padre como mecanismo global de autenticación.
 
+### AuthenticationManagerBuilder
+ Spring Security ofrece algunos mecanismos rápidos de configuración de un AuthenticationManager.
+
+ El más común es el uso de un AuthenticationManagerBuilder. Este permite configurar rápidamente:
+* Autenticación en memoria
+* JDBC
+* LDAP
+* Un servicio de UserDetailsServices personalizado
+
 ## Paso 1: Configuración de la seguridad
 * Crear paquete seguridad
 * La clase extiende de WebSecurityConfigurerAdapter (caso web, tipo Spring MVC)
