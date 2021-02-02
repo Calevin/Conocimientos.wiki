@@ -61,7 +61,10 @@ public interface AuthenticationManager {
 
  Un AuthenticationProvider se parece a un AuthenticationManager, ya que solo añade un nuevo método que permite verificar si la instancia soporta un determinado tipo de Authentication.
 
- Un ProviderManager puede soportar diferentes mecanismos de autenticación en una sola aplicación.
+* Un ProviderManager puede soportar diferentes mecanismos de autenticación en una sola aplicación.
+* Un ProviderManager puede tener un padre, que puede consultar si todos sus provider han devuelto null.
+* Si no hay un padre disponible, una respuesta null se transforma en una excepción (AuthenticationException).
+* En ocasiones, se puede tener grupos de recursos (por ejemplo, recursos web en un determinado path), y cada grupo tener su propio AuthenticationManager. * Si establecemos una jerarquía, algunos grupos podrían compartir un padre como mecanismo global de autenticación.
 
 ## Paso 1: Configuración de la seguridad
 * Crear paquete seguridad
