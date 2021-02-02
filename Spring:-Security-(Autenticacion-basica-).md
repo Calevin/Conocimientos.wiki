@@ -8,9 +8,11 @@
 
 ## Flujo
 
-1. (cliente -> servidor) Solicitud de un recurso protegido
-2. (cliente <- servidor) Solicitud de usuario y contraseña 
-3. (cliente -> servidor) Envío de usuario:contraseña
-4. (cliente <- servidor) Respuesta con el recurso protegido
+| Paso | Direccion de la comunicacion | Evento                             | 
+|:----:|:----------------------------:|:-----------------------------------|
+| 1    | cliente -> servidor          | Solicitud de un recurso protegido  |
+| 2    | cliente <- servidor          | Solicitud de usuario y contraseña  |
+| 3    | cliente -> servidor          | Envío de usuario:contraseña        |
+| 4    | cliente <- servidor          | Respuesta con el recurso protegido |
 
 **NOTA: ESTO PASA EN CADA REQUEST**
