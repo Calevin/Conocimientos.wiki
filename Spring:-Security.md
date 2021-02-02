@@ -4,6 +4,22 @@
 ## Dos procesos:
 * Autenticación: ¿quién eres?
 * Autorización: ¿para qué tienes permiso?
+
+## Módulos
+ Desde Spring Security 3, el código se encuentra dividido en diferentes .jars, para separar claramente funcionalidades y dependencias de terceros.
+
+ Algunos de ellos son:
+* Core: contiene los elementos centrales de autenticación y control de acceso.
+* Web: contiene los filtros y el código que articula la infraestructura de seguridad de una aplicación web
+* LDAP: provee los mecanismos necesarios para la autenticación vía LDAP.
+* OAuth 2.0 Core: provee las clases e interfaces para dar soporte al framework OAuth 2.0 y OpenID Connect Core 1.0
+* OAuth 2.0 Client: proporciona el soporte cliente para OAuth 2.0 y OpenID Connect Core 1.0. 
+
+### Java Filter (web)
+* Funcionalidad que se coloca entre el cliente y un servlet.
+* Permite dejar pasar una petición, rechazarla o añadir una determinada funcionalidad.
+* Uno de sus usos clásicos es la seguridad.
+
 ## Maven
 ```xml
 <dependency>
