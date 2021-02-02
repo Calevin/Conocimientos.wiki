@@ -15,7 +15,7 @@
 * OAuth 2.0 Core: provee las clases e interfaces para dar soporte al framework OAuth 2.0 y OpenID Connect Core 1.0
 * OAuth 2.0 Client: proporciona el soporte cliente para OAuth 2.0 y OpenID Connect Core 1.0. 
 
-### Java Filter (web)
+### Java Filter (WEB/REST)
 * Funcionalidad que se coloca entre el cliente y un servlet.
 * Permite dejar pasar una petición, rechazarla o añadir una determinada funcionalidad.
 * Uno de sus usos clásicos es la seguridad.
@@ -27,6 +27,7 @@
     <artifactId>spring-boot-starter-security</artifactId>
 </dependency>
 ```
+
 ## Paso 1: Configuración de la seguridad
 * Crear paquete seguridad
 * La clase extiende de WebSecurityConfigurerAdapter (caso web, tipo Spring MVC)
