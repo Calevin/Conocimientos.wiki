@@ -12,3 +12,5 @@
 2. (cliente <- servidor) Solicitud de usuario y contraseña 
 3. (cliente -> servidor) Envío de usuario:contraseña
 4. (cliente <- servidor) Respuesta con el recurso protegido
+
+**NOTA: ESTO PASA EN CADA REQUEST**
