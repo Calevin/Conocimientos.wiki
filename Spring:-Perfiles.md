@@ -45,3 +45,11 @@ También podemos especificarlo a través del pom.xml
  ...
 </plugins>
 ```
+ También a través de un parámetro de la JVM
+```
+ -Dspring.profiles.active=dev
+```
+ O incluso de una variable de entorno (la forma depende del sistema operativo):
+```
+SPRING_PROFILES_ACTIVE=dev 
+```
