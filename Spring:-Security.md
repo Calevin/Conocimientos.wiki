@@ -35,6 +35,13 @@
 * Se crea un bean de tipo UserDetailsService con un usuario llamado user y una contraseña aleatoria que se imprime por consola.
 * Se registra el filtro en el contenedor de servlets para todas las peticiones.
 
+ Aunque no ha configurado mucho, tiene muchas consecuencias:
+* Requiere autenticación para interactuar con nuestra aplicacińo
+* Genera un formulario de login por defecto.
+* Genera un mecanismo de logout
+* Protege el almacenamiento de la constraseña con BCrypt.
+* Prevé contra ataques CSRF, Session Fixation, Clickjacking…
+
 ## Paso 1: Configuración de la seguridad
 * Crear paquete seguridad
 * La clase extiende de WebSecurityConfigurerAdapter (caso web, tipo Spring MVC)
