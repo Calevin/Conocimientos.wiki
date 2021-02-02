@@ -144,7 +144,13 @@ public interface AuthenticationManager {
 * Un solo método, UserDetails loadUserByUsername(String).
 * Se suele utilizar cuando almacenamos la información de los usuarios a través de Spring Data y el uso de entidades. 
 
+## Diferentes mecanismos de autenticación en un API REST
+* Básica (basic)
+* JWT (Json Web Tokens)
+* OAuth 2.0 
+
 ---
+
 ## Paso 1: Configuración de la seguridad
 * Crear paquete seguridad
 * La clase extiende de WebSecurityConfigurerAdapter (caso web, tipo Spring MVC)
