@@ -78,10 +78,12 @@ public interface AuthenticationManager {
 ## Autorización
  Una vez que la autenticación ha sido exitosa, pasamos al control de acceso, a través de la interfaz AccessDecisionManager.
 
- Hay 3 implementaciones de esta interfaz, y todas delegan en una cadena de AccessDecisionVoter (algo así como el ProviderManager).
-
- Un AccessDecisionVoter considera un Authentication y un objeto seguro (este objeto es genérico y puede representar cualquier cosa, como un recurso web). El objeto seguro es decorado a través de una colección de ConfigAttributes.
-
+* Hay 3 implementaciones de esta interfaz, y todas delegan en una cadena de AccessDecisionVoter (algo así como el ProviderManager).
+* Un AccessDecisionVoter considera un Authentication y un objeto seguro (este objeto es genérico y puede representar cualquier cosa, como un recurso web). 
+* El objeto seguro es decorado a través de una colección de ConfigAttributes.
+* Los ConfigAttributes decoran un objeto con metadatos para  determinar el nivel de permisos requeridos para acceder a él.
+* La interfaz ConfigAttribute es muy sencilla, y tiene solo un método que devuelve un String.
+* Esta cadena codifica, de alguna forma, la intención del propietario del recurso. Por ejemplo, es típico el nombre de un rol, como ROLE_ADMIN o ROLE_AUDIT.
 
 
 
