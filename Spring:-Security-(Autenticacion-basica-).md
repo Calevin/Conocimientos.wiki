@@ -66,3 +66,6 @@ private final CustomBasicAuthenticationEntryPoint customBasicAuthenticationEntry
     }
 }
 ```
+
+## Ejemplo Spring Boot
+ ver commit: https://github.com/Calevin/RestCrudSpringBoot/commit/a9ef3f371cc62588cad1208273c21b966fe728a1
