@@ -44,4 +44,25 @@ WWW-Authenticate: Basic realm="TheRealm"
 * Implementación por defecto: BasicAuthenticationEntryPoint
 * Podemos (y es lo mejor) proporcionar nuestra propia implementación.
 * Además del código de respuesta (401) y la cabecera indicada por el RFC correspondiente, se enviaría un mensaje de error JSON. 
-
+### Ejemplo
+ Clase custom
+```java
+@Component
+public class CustomBasicAuthenticationEntryPoint extends BasicAuthenticationEntryPoint {
+```
+ Configuracion de uso
+```java
+@Configuration
+@EnableWebSecurity
+public class ConfiguracionSeguridad extends WebSecurityConfigurerAdapter {
+private final CustomBasicAuthenticationEntryPoint customBasicAuthenticationEntryPoint;
+//...
+    @Override
+    protected void configure(HttpSecurity http) throws Exception {
+    	http
+    		.httpBasic()
+    		.authenticationEntryPoint(customBasicAuthenticationEntryPoint)
+//...
+    }
+}
+```
