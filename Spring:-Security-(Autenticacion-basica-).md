@@ -1,11 +1,15 @@
 ## Autenticación básica 
+ Método para que un cliente (o navegador web) pueda enviar las credenciales de un usuario (usuario y contraseña) al servidor. 
 
 * Mecanismo más elemental de autenticación a través de HTTP.
 * Definido en el RFC 1945 y RFC 2617
 * No es elegante, pero cumple su función.
 * Es simple, pero poco fiable.
 * No obliga al uso de cookies ni de formularios de acceso.
+* Simple de implementar, pero puede ser no adecuada en muchas situaciones.
+* No está pensado para canales públicos. Las credenciales se envían en Base64 (no es un cifrado, solo una
 
+codificación).
 ## Flujo
 
 | Paso | Direccion de la comunicacion | Evento                             | 
@@ -16,3 +20,21 @@
 | 4    | cliente <- servidor          | Respuesta con el recurso protegido |
 
 **NOTA: ESTO PASA EN CADA REQUEST**
+
+## Autenticación: lado cliente
+ Se utiliza el encabezado Authorization
+
+ La cabecera se construye siguiendo estos pasos
+* Se concatenan nombredeusuario, :, y constraseña
+* La cadena se codifica en Base64
+* el método de autorización es Basic, seguido de un espacio.
+
+ Un ejemplo sería Authorization: ```Basic dXNlcjoxMjM0``` siendo las credenciales user y 1234. 
+
+## Autenticación: respuesta del servidor
+* Si la autenticación tiene éxito, se devuelve el recurso solicitado
+* Si no, se debe devolver un código 401 No autorizado
+* La respuesta incluirá además: Una cabecera WWW-Authenticate
+```
+WWW-Authenticate: Basic realm="TheRealm"
+```
