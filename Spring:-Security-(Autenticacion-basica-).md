@@ -38,3 +38,10 @@ codificación).
 ```
 WWW-Authenticate: Basic realm="TheRealm"
 ```
+
+## AuthenticationEntryPoint
+* Se invoca cuando la autenticación falla
+* Implementación por defecto: BasicAuthenticationEntryPoint
+* Podemos (y es lo mejor) proporcionar nuestra propia implementación.
+* Además del código de respuesta (401) y la cabecera indicada por el RFC correspondiente, se enviaría un mensaje de error JSON. 
+
