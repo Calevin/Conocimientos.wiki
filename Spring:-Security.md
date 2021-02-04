@@ -134,6 +134,7 @@ protected void configure(AuthenticationManagerBuilder auth) throws Exception {
 * Se puede usar directamente, extenderla o implementar la interfaz UserDetails.
 * La implementación de equals y hashCode se basa en el atributo username.
 * Incluye las Authorities del usuario. 
+* [Usuario implements UserDetails (EJEMPLO)](https://github.com/Calevin/RestCrudSpringBoot/commit/834f813f89e97da5b179a68f8af85158958eeecf#diff-8b157ea4a0972d8ffabd2d1e1649e774b0379910e41ae3be5880d94f6fc7766d)
 
 ### GrantedAuthority
 * Representa un privilegio individual.
@@ -141,6 +142,19 @@ protected void configure(AuthenticationManagerBuilder auth) throws Exception {
 * El nombre es arbitrario.
 * Solo un método, que devuelve la representación como String.
 * En ocasiones, pueden representar a un rol con el prefijo ROLE_ 
+
+```Java
+public class Usuario implements UserDetails {
+
+	private Set<RolUsuario> roles;
+//...
+	@Override
+	public Collection<? extends GrantedAuthority> getAuthorities() {
+		return this.roles.stream()
+				.map(ur -> new SimpleGrantedAuthority("ROLE_" + ur.name()))
+				.collect(Collectors.toList());
+	}
+```
 
 ### SimpleGrantedAuthority
 * Implementación concreta y muy básica de GrantedAuthority.
