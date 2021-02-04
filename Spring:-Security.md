@@ -143,8 +143,7 @@ public interface AuthenticationManager {
 * Es utilizado por DaoAuthenticationProvider (un AuthenticationProvider que obtiene la información de los usuarios a través de un UserDetailsService).
 * Un solo método, UserDetails loadUserByUsername(String).
 * Se suele utilizar cuando almacenamos la información de los usuarios a través de Spring Data y el uso de entidades.
- 
-[VER EJEMPLO](https://github.com/Calevin/RestCrudSpringBoot/commit/834f813f89e97da5b179a68f8af85158958eeecf#diff-67ad1c55ff162b346ee4c4f3ae1a2cb241168d36920c9a6c6f11d470d5c0e70d)
+* [CustomUserDetailsService (EJEMPLO)](https://github.com/Calevin/RestCrudSpringBoot/commit/834f813f89e97da5b179a68f8af85158958eeecf#diff-67ad1c55ff162b346ee4c4f3ae1a2cb241168d36920c9a6c6f11d470d5c0e70d)
 
 ## Diferentes mecanismos de autenticación en un API REST
 * Básica (basic)
