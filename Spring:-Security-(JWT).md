@@ -15,3 +15,27 @@
 | 4    | cliente -> servidor          | Se envía el JWT en el encabezado Authorization (otros requests)|
 | 5    | servidor...                  | Se comprueba la firma del token. Se obtiene el recurso         |
 | 6    | cliente <- servidor          | Se responde con el recurso protegido                           |
+
+## Spring Security y JWT 
+ Spring Security, de forma nativa, nos permite utilizar JWT en el contexto del uso del framework OAuth2.0
+
+ Si queremos implementar la autenticación basada en JWT nosotros, necesitamos alguna librería externa. 
+
+## JJWT: Java JWT
+* Java / Android
+* Integrable vía Maven/Gradle
+* Uso ampliamente extendido
+* Actualizada recientemente y con frecuencia
+
+### JJWT: funcionalidades
+*  Construir un token con sus diferentes partes:
+```java
+String jws = Jwts.builder().setSubject("Joe").signWith(key).compact();
+```
+* Construimos un JWT con un claim sub con el valor Joe
+* Firmamos el JWT con un algoritmo adecuado (HMAC-SHA256)
+* Lo compactamos en un String:```eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJKb2UifQ.1KP0SsvENi7Uz1oQc07aXTL7kpQG5jBNIybqr60AlD4 ```
+* Parsear un token, verificando así si está correctamente firmado
+* Comprobar si ha expirado (ExpiredJwtException)
+* Comprobar si no está bien formado (MalformedJwtException)
+* Comprobar si la firma no es válida (SignatureException) 
