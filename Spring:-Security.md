@@ -97,6 +97,7 @@ public interface AuthenticationManager {
 * Clase base para nuestra clase de configuración de seguridad web.
 * Suele venir acompañada de @Configuration + @EnableWebSecurity.
 * Métodos convenientes para configurar la autenticación y la autorización. 
+* [ConfiguracionSeguridad (EJEMPLO)](https://github.com/Calevin/RestCrudSpringBoot/commit/a9ef3f371cc62588cad1208273c21b966fe728a1#diff-29d28ff74765c80e42f7ab34241c4823c73b6809c7a9ae93a9412a260716242d)
 
 ### @EnableWebSecurity
 * Sirve para conmutar (apagar) la configuración por defecto aplicada por Spring Boot, y añadir la nuestra.
@@ -113,6 +114,14 @@ public interface AuthenticationManager {
 * Builder utilizado para construir un AuthenticationManager.
 * Permite construir, fácilmente, un AuthenticationManager en memoria, LDAP, JDBC o con UserDetailsService.
 * Se suele configurar sobrescribiendo el método configure(AuthenticationManagerBuilder) de la clase WebSecurityConfigurerAdapter. 
+
+Ejemplo uso en un ConfiguracionSeguridad extends WebSecurityConfigurerAdapter:
+```Java
+@Override
+protected void configure(AuthenticationManagerBuilder auth) throws Exception {
+	auth.userDetailsService(userDetailsService).passwordEncoder(passwordEncoder);
+}
+```
 
 ### UserDetails
 * Interfaz que representa la información nuclear de un usuario.
