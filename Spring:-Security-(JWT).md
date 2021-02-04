@@ -63,7 +63,21 @@ String jws = Jwts.builder().setSubject("Joe").signWith(key).compact();
     <scope>runtime</scope>
 </dependency>
 ```
+### Ejemplo
+```java
+import io.jsonwebtoken.Jwts;
+import io.jsonwebtoken.SignatureAlgorithm;
+import io.jsonwebtoken.security.Keys;
+import java.security.Key;
 
+// We need a signing key, so we'll create one just for this example. Usually
+// the key would be read from your application configuration instead.
+Key key = Keys.secretKeyFor(SignatureAlgorithm.HS256);
 
+String jws = Jwts.builder().setSubject("Joe").signWith(key).compact();
+```
+ Resultado:
+```
+eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJKb2UifQ.1KP0SsvENi7Uz1oQc07aXTL7kpQG5jBNIybqr60AlD4
 
-
+```
