@@ -16,12 +16,11 @@
 | 5    | servidor...                  | Se comprueba la firma del token. Se obtiene el recurso         |
 | 6    | cliente <- servidor          | Se responde con el recurso protegido                           |
 
-## Spring Security y JWT 
+## JJWT: Java JWT
  Spring Security, de forma nativa, nos permite utilizar JWT en el contexto del uso del framework OAuth2.0
 
  Si queremos implementar la autenticación basada en JWT nosotros, necesitamos alguna librería externa. 
 
-## JJWT: Java JWT
 * Java / Android
 * Integrable vía Maven/Gradle
 * Uso ampliamente extendido
@@ -81,3 +80,10 @@ String jws = Jwts.builder().setSubject("Joe").signWith(key).compact();
 eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJKb2UifQ.1KP0SsvENi7Uz1oQc07aXTL7kpQG5jBNIybqr60AlD4
 
 ```
+
+## Spring Security y JWT 
+
+ Se implementa la seguridad a través de controladores y filtros:
+* Controlador de autenticación: Tomará el usuario y contraseña y, si es válido, construirá el token.
+* Filtro de autorización: Tomará un token y, si es válido, permitirá realizar la petición. 
+
