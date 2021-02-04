@@ -24,18 +24,6 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
 .ikFGEvwDu0f30vBaA742D_wqPA5BBHXgUY6wwqab1w
 ```
 
-## HMAC
- JWT usa Hashed Message Authentication Code, requiere una clave para obtener el mismo hash
-
-## Creación y uso
-1) Petición: -> /login (con user/pass) 
-2) Respuesta: <- (Token Autenticación)
-
-**Siguientes peticiones usan el (Token Autenticación) para autenticarse**
-
-3) Petición: -> /productos (con Token Autenticación adjunto)
-4) Token se valida contra el **Filtro jwt** para ver si es valido o no, si es valido da acceso
-
 ## Firma de un token JWT
  La firma se construye de tal forma que podemos verificar que el remitente es quien dice ser, y que el mensaje no ha cambiado por el camino.
  
@@ -50,6 +38,18 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
 * La comprobación de la firma no será correcta
 * No podemos confiar en el token recibido, y deberíamos denegarlo.
 * Siempre debemos verificar la firma de un token recibido. 
+
+## HMAC
+ JWT usa Hashed Message Authentication Code, requiere una clave para obtener el mismo hash
+
+## Creación y uso
+1) Petición: -> /login (con user/pass) 
+2) Respuesta: <- (Token Autenticación)
+
+**Siguientes peticiones usan el (Token Autenticación) para autenticarse**
+
+3) Petición: -> /productos (con Token Autenticación adjunto)
+4) Token se valida contra el **Filtro jwt** para ver si es valido o no, si es valido da acceso
 
 ---
 # Ejemplos
