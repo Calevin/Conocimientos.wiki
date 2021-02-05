@@ -53,3 +53,19 @@
 | 5    | cliente <- servidor de autorización    | Devolucion de un token de acceso por el servidor de autorización            |
 | 6    | cliente -> servidor de recursos        | Solicitud del recurso protegido usando el token de acceso                   |
 | 7    | cliente <- servidor de recursos        | Respuesta del servidor con los recursos solicitados                         |
+
+## Consentimient0
+ Procedimiento que nos permite verificar qué pide la aplicación de nosotros (usuarios dueños de los recursos).
+
+ OAuth 2.0 permite asegurarnos de que los usuarios sean conscientes, y de que el permiso se tenga que dar explícitamente.
+
+## Scopes o ámbitos 
+* Relacionado con el consentimiento
+* Son los permisos que concedemos al cliente para realizar determinadas operaciones con un recurso protegido en nombre de un usuario.
+* Deben ser lo más concretos posibles (para que no haya equívocos). 
+
+## Endpoints 
+Para autorizar la aplicación y obtener el token, necesitamos algunos
+servicios (endpoints) con los que interactuar.
+* Authorization (/oauth/authorize): para la autorización de la aplicación.
+* Token (/oauth/token): para la obtención del token. 
