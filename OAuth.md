@@ -14,3 +14,10 @@
 * OAuth 2.0 es un framework para la autorización (control de acceso) no para la autenticación.
 * Roles: intervienen varios actores, que desgranaremos en las próximas lecciones.
 * Flujos: en función de alguno de los tipos de actores, el flujo entre los diferentes actores podrá variar (i.e.: aplicaciones nativas vs. aplicaciones web). 
+
+## Roles
+ En OAuth2 Se definen varios roles
+* Dueño del recurso (Owner)
+* Cliente (Client)
+* Servidor de recursos protegidos (Resource Server)
+* Servidor de autorización (Authorization Server) 
