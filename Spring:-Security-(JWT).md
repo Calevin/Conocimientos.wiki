@@ -87,3 +87,4 @@ eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJKb2UifQ.1KP0SsvENi7Uz1oQc07aXTL7kpQG5jBNIybqr60A
 * Controlador de autenticación: Tomará el usuario y contraseña y, si es válido, construirá el token.
 * Filtro de autorización: Tomará un token y, si es válido, permitirá realizar la petición. 
 
+[VER EJEMPLO](https://github.com/Calevin/RestCrudSpringBoot/commit/78706651741cb65fdbe07fb93817c6e5b2ac7031)
