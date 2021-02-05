@@ -42,5 +42,14 @@
 * Será nuestra API, el servidor que aloja el recurso protegido al que queremos acceder.
 * Puede formar parte de la misma aplicación que el servidor de autenticación.
 
+## OAuth2: Flujo
 
-
+| Paso | Direccion de la comunicacion           | Evento                                                                      |
+|:----:|:--------------------------------------:|:----------------------------------------------------------------------------|
+| 1    | cliente -> servidor dueño del recurso  | Petición de autenticación (redirige al servidor de autorización)            |
+| 2    | servidor dueño del recurso <-> servidor de autorización | Identificación y consentimiento                            |
+| 3    | cliente <- servidor dueño del recurso  | Código de autorización concedida (url de callback)                          |
+| 4    | cliente -> servidor de autorización    | Solicitud de un token al servidor de autorización usando el codigo recibido |
+| 5    | cliente <- servidor de autorización    | Devolucion de un token de acceso por el servidor de autorización            |
+| 6    | cliente -> servidor de recursos        | Solicitud del recurso protegido usando el token de acceso                   |
+| 7    | cliente <- servidor de recursos        | Respuesta del servidor con los recursos solicitados                         |
