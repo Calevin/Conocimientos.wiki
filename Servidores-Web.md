@@ -1,0 +1,3 @@
+## Arquitecturas
+* Clasica (Cliente/Servidor)
+* 
