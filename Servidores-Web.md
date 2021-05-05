@@ -23,7 +23,7 @@ Podemos distinguir tres tipos de RIA:
 * El estado de la Aplicación se maneja en el cliente y muta en función de peticiones ajax al servidor. El cliente es el encargado de actualizar el estado en la interfaz en base a la respuesta que reciba del servidor.
 
 ## SPA (Single Page Application)
-La idea fundamental por la que surgieron las SPA’s fue algo ya basado en las RIA’s, que es el concepto de evolucionar el estado de una aplicación en base sólo a los datos del servidor y no a la vista renderizada del servidor ( marcado + datos injectados).
+La idea fundamental por la que surgieron las SPA’s fue algo ya basado en las RIA’s, que es el concepto de evolucionar el estado de una aplicación en base sólo a los datos del servidor y no a la vista renderizada del servidor ( marcado + datos injectados). Mover solo los datos por la red es mas barato y mas rápido
 
 Una diferencia con respecto a las RIA’s es que la barra de direcciones se modifica acorde al estado empleando la History API de HTML5, dando la sensación al usuario de estar navegando pero con la ventaja de evitar recargas de página).
 
