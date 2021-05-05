@@ -2,7 +2,7 @@
 ## Clasica (Cliente/Servidor)
 Un cliente (Navegador, Webview) solicita un documento a un servidor . El servidor lo procesa y devuelve un documento al cliente.
 
-Implica:
+*Implica:*
 * Recarga de página por cada petición
 * Renderizado del documento en el servidor. El servidor entrega el documento con todo el HTML. Es por esto por lo que las “arañas” de los motores de búsqueda, pueden indexar contenido.
 * Puede haber o no sesión.
@@ -18,7 +18,9 @@ Podemos distinguir tres tipos de RIA:
 * Basada en un complemento : se apoyan en tecnologías como Flash o SilverLight
 * Basadas en cliente : como Adobe Air o JavaFX
 
-
+*Implica:*
+* Uso extensivo de AJAX
+* El estado de la Aplicación se maneja en el cliente y muta en función de peticiones ajax al servidor. El cliente es el encargado de actualizar el estado en la interfaz en base a la respuesta que reciba del servidor.
 
 
 
