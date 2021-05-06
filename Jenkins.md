@@ -13,4 +13,7 @@ Despues desde un navegador ingresar a http://127.0.0.1:8080/
 ## Usuarios
 * Para crear ir a ```Manage Jenkins/ Manage Users/ Create user``` en caso de crear).
 * Para editar o borrar solo se debe dar clic en user id deseado, después elegir opción Configurar o Borrar
-VER: https://github.com/jenkinsci/google-login-plugin
+VER: 
+https://github.com/jenkinsci/google-login-plugin
+https://www.jenkins.io/solutions/github/
+
