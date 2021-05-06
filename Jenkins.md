@@ -17,3 +17,14 @@ VER:
 https://github.com/jenkinsci/google-login-plugin
 https://www.jenkins.io/solutions/github/
 
+## Jobs
+* Los Jobs que se ejecutan son controlados por el Build Executor.
+
+* Hay diferentes tipos de Jobs: Freestyle project, Pipeline, folder, Multi-configuration project, etc.
+
+* Cada vez que ocurre una ejecución de un Job se añade un numero al Build History y sirve para tener auditorias de cuál trabajo fue el último success o fail.
+
+* Por cada job, Jenkins crea un folder dentro de su workspace (/var/lib/jenkins/workspace/).
+* Un build es una ejecución de un Job. Cada job tiene su Build History.
+
+
