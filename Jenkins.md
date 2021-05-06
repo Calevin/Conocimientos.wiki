@@ -39,7 +39,8 @@ https://www.jenkins.io/solutions/github/
 
 ## Plugins
 
-Los plugins son unidades que extiende a Jenkins, después de instalarlo nuestra herramienta puede hacer algo nuevo, es recomendado instalarlos con la opción de "Download now and Install after restart" y así Jenkins se va a encargar de ejecutar todos los Jobs que estaban corriendo y cuando eso termine, lo va a instalar.
+Los plugins son unidades que extiende a Jenkins, después de instalarlo nuestra herramienta puede hacer algo nuevo.
+Recomendable opción "Download now and Install after restart": Jenkins se va a encargar de ejecutar todos los Jobs que estaban corriendo -> va a instalar el plugin -> va a reinicia la máquina -> No va a aceptar otros trabajos hasta que esté de nuevo disponible.
 
 VER: https://plugins.jenkins.io/
 
