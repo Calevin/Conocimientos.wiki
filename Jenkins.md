@@ -24,14 +24,14 @@ https://www.jenkins.io/solutions/github/
 * Por cada job, Jenkins crea un folder dentro de su workspace (/var/lib/jenkins/workspace/).
 * Un build es una ejecución de un Job. Cada job tiene su Build History.
 
-
-#### Build Triggers
+### Parametrizaciones de un Jobs:
+#### Categoria: Build Triggers
 * Trigger builds remotely (e.g., from scripts): Tienes para correrlo por una API
 * Build after other projects are built: Si termino de ejecutar job A quiero correr job B, unicamente si job A fue estable.
 * Build periodically: Acepta la sintaxis de un CRON jobs (Corre cada minuto cada X dia)
 * GitHub hook trigger for GITScm polling: Cuando tengamos un push en Github el job se va ejecutar
 
-#### Build Environment
+#### Categoria: Build Environment
 * Delete workspace before build starts: (Importante que lo marquen) si tu corres tu job y modificas tu job y dejas files (algo) en la proxima ejecucion va estar. Queremos que el subfolder este limpio.
 * Use secret text(s) or file(s): Para añadir secretos -> Bindings: Llaves o variables de entorno o algo que no deberia estar expuesto a otros usuarios te permite guardarlo y accesarlo atraves de script.
 * Abort the build if it’s stuck: Si el job fallo o el S.O. fallo -> Timeout minutes: 3 --> Si paso 3 minutos que cancele el build y falle (Poner como una variable global por comando)
