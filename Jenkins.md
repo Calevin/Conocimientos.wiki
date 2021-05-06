@@ -4,6 +4,7 @@
 * Se puede escribir "jobs" o unidades de trabajo en código (Pipelines as code)
 
 ## En docker
+VER: https://www.jenkins.io/doc/book/installing/docker/
 ```
 docker run -p 8080:8080 -p 50000:50000 jenkins/jenkins:lts
 ```
