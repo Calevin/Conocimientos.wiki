@@ -53,7 +53,31 @@ Para conectar jobs podemos hacerlo de dos formas, basicamente:
 
 ## Pipeline
 Los Pipelines nos permiten configurar nuestros Jobs con código en lugar de hacerlo en la interfaz visual. En Jenkins los hay de dos maneras: Scripting y Declarative.
+```
+pipeline {
+  agent any
+  tools {
+    nodejs 'node-11.0.0'
+  }
 
+  options {
+    timeout(time: 2, unit: 'MINUTES')
+  }
+
+  stages {
+    stage('Install dependencies') {
+      steps {
+        sh 'cd jenkins-tests && npm i'
+      }
+    }
+    stage('Run tests') {
+      steps {
+        sh 'cd jenkins-tests && npm t'
+      }
+    }
+  }
+}
+```
 VER: https://www.jenkins.io/doc/book/pipeline/
 
 ## Links:
