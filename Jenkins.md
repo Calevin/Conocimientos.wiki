@@ -37,3 +37,11 @@ https://www.jenkins.io/solutions/github/
 * Abort the build if it’s stuck: Si el job fallo o el S.O. fallo -> Timeout minutes: 3 --> Si paso 3 minutos que cancele el build y falle (Poner como una variable global por comando)
 * Add timestamps to the Console Output: Marcar para ver el tiempo de ejecucion en consola
 
+## Plugins
+
+Los plugins son unidades que extiende a Jenkins, después de instalarlo nuestra herramienta puede hacer algo nuevo, es recomendado instalarlos con la opción de "Download now and Install after restart" y así Jenkins se va a encargar de ejecutar todos los Jobs que estaban corriendo y cuando eso termine, lo va a instalar.
+
+VER: https://plugins.jenkins.io/
+
+
+
