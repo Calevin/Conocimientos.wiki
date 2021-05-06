@@ -51,5 +51,10 @@ Para conectar jobs podemos hacerlo de dos formas, basicamente:
 * Un job escuchando a otro, y en función de su estado success, fail etc. se ejecute -> (ejemplo de watchers)
 * La otra manera es desde un job (padre), llamar a explícitamente a otro job (hijo) para esto es necesario agregar un build step de tipo **Trigger/call build on other projects** esta opción tiene la potencialidad de que se puede pasar parametros del job padre al hijo
 
+## Pipeline
+Los Pipelines nos permiten configurar nuestros Jobs con código en lugar de hacerlo en la interfaz visual. En Jenkins los hay de dos maneras: Scripting y Declarative.
+
+VER: https://www.jenkins.io/doc/book/pipeline/
+
 ## Links:
 https://github.com/elbuo8/platzi-scripts
