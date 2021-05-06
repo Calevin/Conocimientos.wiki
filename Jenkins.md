@@ -80,5 +80,11 @@ pipeline {
 ```
 VER: https://www.jenkins.io/doc/book/pipeline/
 
+## Slaves
+Los Slaves nos permiten correr Jobs distribuidamente. Se conecta al Jenkins master y este le delega trabajos al Slave como si fuese otra máquina puede ser virtual, física como quieras hacerlo, nos permite escalar horizontalmente.
+
+
+
+
 ## Links:
 https://github.com/elbuo8/platzi-scripts
