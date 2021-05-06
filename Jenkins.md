@@ -9,3 +9,7 @@ VER: https://www.jenkins.io/doc/book/installing/docker/
 docker run -p 8080:8080 -p 50000:50000 jenkins/jenkins:lts
 ```
 Despues desde un navegador ingresar a http://127.0.0.1:8080/
+
+## Usuarios
+* Para crear ir a ```Manage Jenkins/ Manage Users/ Create user``` en caso de crear).
+* Para editar o borrar solo se debe dar clic en user id deseado, después elegir opción Configurar o Borrar
