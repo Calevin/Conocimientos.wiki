@@ -8,6 +8,8 @@ No 'Access-Control-Allow-Origin' header is present on the requested resource.
 
  Es Mecanismo que utiliza cabeceras HTTP adicionales para permitir a un cliente (User-Agent) acceder a recursos desde un (servidor) origen diferente al sitio (servidor) actual.
 
+ Mecanismo por el cual se puede limitar/retringir el uso de recursos de dominios fuera de del dominio propio de la web vía cabeceras HTTP.
+
 ## Por que?
 
  Por razones de seguridad, los navegadores prohíben las llamadas AJAX a recursos que residen fuera del origen actual.
