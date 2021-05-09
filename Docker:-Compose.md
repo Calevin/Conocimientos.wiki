@@ -15,6 +15,10 @@ Para ejecutarlo:
 ```
 docker-compose up
 ```
+Para ejecutarlo en background (-d = detach):
+```
+docker-compose up -d
+```
  Listar
 ```
 docker-compose ps
