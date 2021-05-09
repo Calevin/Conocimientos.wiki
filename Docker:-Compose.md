@@ -7,10 +7,22 @@ services:
   my-app:
     image: php:7.2-apache
     volumes: 
-     - ${PWD}:/var/www/html
+      - ${PWD}:/var/www/html
     ports:
-     - 8000:80
+      - 8000:80
 ```
+ Ejemplo usando un Dockerfile (con build)
+```yaml
+version: '2.3'
+services:
+  my-app:
+    build:
+      context: ${PWD}
+      dockerfile: Dockerfile
+    ports:
+      - 8000:80
+```
+
 Para ejecutarlo:
 ```
 docker-compose up
