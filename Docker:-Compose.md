@@ -1,4 +1,6 @@
-```docker-compose.yaml```
+Archivo ```docker-compose.yaml```
+
+Ejemplo:
 ```yaml
 version: '2.3'
 services:
@@ -8,6 +10,10 @@ services:
      - ${PWD}:/var/www/html
     ports:
      - 8000:80
+```
+Para ejecutarlo:
+```
+docker-compose up
 ```
 
 ### Servicios
