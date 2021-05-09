@@ -175,4 +175,15 @@ $ docker container -ls a
 ```
 
 ## Dockerfile
+---
+## Cache
+La caché de Docker sirve para que nuestra aplicación se construya más rápidamente al no repetir dos veces las mismas instrucciones.
+
+## Multi Stage
+Los Dockerfiles con multi stage builds
+Nos permiten separar la imagen de "build", donde generamos nuestra aplicación, de la imagen que finalmente ejecutaremos, haciendo que ocupe menos y sea más segura.
+
+La técnica de multi stage build se caracterizan por tener varias sentencias **FROM**, donde solo la última contará para la imagen final.
+
+
  
