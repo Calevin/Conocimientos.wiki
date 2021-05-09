@@ -1,10 +1,10 @@
 Archivo ```docker-compose.yaml```
 
-Ejemplo:
+Ejemplp (my-app es un nombre propio):
 ```yaml
 version: '2.3'
 services:
-  app:
+  my-app:
     image: php:7.2-apache
     volumes: 
      - ${PWD}:/var/www/html
@@ -14,6 +14,14 @@ services:
 Para ejecutarlo:
 ```
 docker-compose up
+```
+ Listar
+```
+docker-compose ps
+```
+ Ver logs
+```
+docker-compose logs-f my-app
 ```
 
 ### Servicios
