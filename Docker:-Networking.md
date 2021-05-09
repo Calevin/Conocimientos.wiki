@@ -55,4 +55,21 @@ Características:
 * Importante el uso de nombres
 * Utiliza variables de entorno para almacenar datos
 
-
+## Comandos
+ Exponer puerto 80 del contenedor (a puerto aleatorio, se podria ver con cual con ```docker ps```)
+```
+docker run --rm -it -p 80 php-example
+```
+ Otro ejemplo
+Dockerfile
+```
+EXPOSE 80
+```
+ y correr con ```-P``` (p mayus)
+```
+docker run --rm -it -P php-example
+```
+ Otro ejemplo definiendo puerto mapeado, poner primer el puerto a mapear y despues el puerto del container (separado por :)
+```
+docker run --rm -it -p 8000:80 php-example
+```
