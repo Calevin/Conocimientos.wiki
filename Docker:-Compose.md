@@ -53,3 +53,17 @@ docker-compose top
 ```
 ### Servicios
 Servicios son las apps que tenemos
+
+## Variables de entorno
+```yaml
+version: '2.3'
+services:
+  my-app:
+    build:
+      context: ${PWD}
+      dockerfile: Dockerfile
+    enviroment:
+      - MYSQL_HOST=mysql
+      - MYSQL_USER=root
+      - MYSQL_PASS=rootpass
+```
