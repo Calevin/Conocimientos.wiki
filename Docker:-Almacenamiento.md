@@ -36,3 +36,7 @@ $ docker volume rm
 ```
 $ docker run -it --name vol-test -v existente:/data ubuntu
 ```
+ Usar carpeta local especifica ($PWD = directorio actual)
+```
+$ docker run -it --name vol-test -v $PWD:/data ubuntu
+```
