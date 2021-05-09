@@ -23,6 +23,9 @@ docker-compose ps
 ```
 docker-compose logs-f my-app
 ```
-
+ Ver top
+```
+docker-compose top
+```
 ### Servicios
 Servicios son las apps que tenemos
