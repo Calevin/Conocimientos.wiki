@@ -23,13 +23,21 @@ services:
       - 8000:80
 ```
 
-Para ejecutarlo:
+Para correr los containers:
 ```
 docker-compose up
 ```
 Para ejecutarlo en background (-d = detach):
 ```
 docker-compose up -d
+```
+Para parar los containers:
+```
+docker-compose stop
+```
+Para parar borrar los containers:
+```
+docker-compose down
 ```
  Listar
 ```
