@@ -32,3 +32,7 @@ $ docker volume ls
 ```
 $ docker volume rm
 ```
+ Usar volumen existente
+```
+$ docker run -it --name vol-test -v existente:/data ubuntu
+```
