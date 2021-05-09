@@ -67,3 +67,15 @@ services:
       - MYSQL_USER=root
       - MYSQL_PASS=rootpass
 ```
+
+## Dependencias
+
+```yaml
+    depends_on:
+      - my-db
+
+    my-db:
+      image: mysql:5.7
+      enviroment:
+        - MYSQL_ROOT_PASS=rootpass
+```
