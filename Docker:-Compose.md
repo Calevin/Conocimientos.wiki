@@ -69,7 +69,7 @@ services:
 ```
 
 ## Dependencias
-
+ No se va a crear el la primer app hasta resolver la dependencia indicada con ```depends_on```
 ```yaml
     depends_on:
       - my-db
