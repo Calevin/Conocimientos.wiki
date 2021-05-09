@@ -1,6 +1,8 @@
+Los containers en el mismo compose pueden verse y referirse solo por el nombre, tambien comparten la red
+
 Archivo ```docker-compose.yaml```
 
-Ejemplp (my-app es un nombre propio):
+Ejemplo (my-app es un nombre propio):
 ```yaml
 version: '2.3'
 services:
