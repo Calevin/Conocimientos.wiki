@@ -81,3 +81,20 @@ services:
       enviroment:
         - MYSQL_ROOT_PASS=rootpass
 ```
+
+## Redes
+ Se puede usar mas de una red en el mismo compose, hay que asignarlo con ```networks```
+```yaml
+    my-db:
+      image: mysql:5.7
+      enviroment:
+        - MYSQL_ROOT_PASS=rootpass
+      volumes:
+        - ${PWD}/migratios:/docker-entrypoint-initdb.d
+      networks:
+        - my_net
+
+networks:
+  my_net:
+  other_net:
+```
