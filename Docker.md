@@ -8,6 +8,28 @@ Docker es una "friendly" API a contenedores: un proceso aislado del resto de los
 * Docker es open source
 * "Build, Ship and Run, any app, anywhere": Portabilidad/Inmutabilidad/Ligero
 
+## Problemáticas del desarrollo de software
+"Docker te permite construir, distribuir y ejecutar cualquier aplicación en cualquier lado."
+### 1. Problemas al construir 
+* Entorno de desarrollo (paquetes)
+* Dependencias (Frameworks, bibliotecas)
+* Versiones de entornos de ejecución (runtime, versión Node)
+* Equivalencia de entornos de desarrollo (compartir el código)
+* Equivalencia con entornos productivos (pasar a producción)
+* Servicios externos (integración con otros servicios ejem: base de datos)
+
+### 2. Problemas al distribuir 
+* Output de build heterogeo (múltiples compilaciones)
+* Acceso a servidores productivos (No tenemos acceso al servidor)
+* Ejecución nativa vs virtualizada
+* Entornos Serverless
+
+### 3. Problemas al ejecutar
+* Dependencia de aplicación (paquetes, runtime)
+* Compatibilidad con el entorno productivo (sistema operativo poco amigable con la solución)
+* Disponibilidad de servicios externos (Acceso a los servicios externos)
+* Recursos de hardware (Capacidad de ejecución - Menos memoria, procesador más debil)
+
 ## Docker engine
 Docker-engine es la aplicación cliente-servidor y tiene 3 componentes:
 * Demonio Docker
