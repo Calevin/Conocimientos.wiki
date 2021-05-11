@@ -56,6 +56,10 @@ Docker-engine es la aplicación cliente-servidor y tiene 3 componentes:
 * Basadas en sistemas operativos Linux
 
 ### Contenedores
+* Es una agrupación de procesos
+* Ejecuta sus procesos de forma nativa en Linux (es una entidad lógica)
+* No tienen forma de consumir más recursos que los que se les permite.
+* Los procesos adentro de un contenedor este aislados del resto del sistema
 * Instancia de una imagen
 * Es un directorio dentro del sistema, similar a los “jail root”
 * Pueden ser ejecutados, reiniciados, parados...
