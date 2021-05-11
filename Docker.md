@@ -30,6 +30,14 @@ Docker es una "friendly" API a contenedores: un proceso aislado del resto de los
 * Disponibilidad de servicios externos (Acceso a los servicios externos)
 * Recursos de hardware (Capacidad de ejecución - Menos memoria, procesador más debil)
 
+## Ventajas de los contenedores
+* Flexibles
+* Livianos
+* Portables
+* Bajo acoplamiento
+* Escalables
+* Seguros
+
 ## Docker engine
 Docker-engine es la aplicación cliente-servidor y tiene 3 componentes:
 * Demonio Docker
