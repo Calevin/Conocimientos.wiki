@@ -2,6 +2,7 @@
 ## Funcion ejemplo
 ```bash
 imprimir_argumento () {
+  # -r para que sea readonly
   local -r primer_arg=$1 
   echo "Argumento:"
   echo $primer_arg
