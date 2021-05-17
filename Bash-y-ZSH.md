@@ -7,6 +7,8 @@ imprimir_argumento () {
   echo $primer_arg
 }
 ```
+ NOTA: con `$@` se obtienen todos los argumentos
+
  Comprobar el tipo
 ```bash
 $ type imprimir_argumento
