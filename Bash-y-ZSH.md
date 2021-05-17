@@ -1,4 +1,27 @@
-# ZSH
+# Bash
+## Funcion ejemplo
+```bash
+imprimir_argumento () {
+  local -r primer_arg=$1 
+  echo "Argumento:"
+  echo $primer_arg
+}
+```
+ Comprobar el tipo
+```bash
+$ type imprimir_argumento
+hola is a shell function
+```
+ Ver contenido
+```bash
+$ declare -f hola
+hola () {
+	local -r primer_arg=$1 
+	echo "Primer arg:"
+	echo $primer_arg
+}
+```
+
 
 
 ## Link
