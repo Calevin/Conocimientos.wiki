@@ -35,3 +35,5 @@ Tipos de condicionales: http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01
 [A shell parser, formatter, and interpreter. ](https://github.com/mvdan/sh)
 
 [shellcheck (web)](https://www.shellcheck.net/)
+
+https://explainshell.com/
