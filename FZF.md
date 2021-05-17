@@ -3,7 +3,20 @@
 sudo apt-get install fzf
 ```
 ## Probrar
-Con el comando ```fzf``` se puede listar la lista de directorios
+Con el comando ```fzf``` se puede listar la listar y seleccionar "cosas". Ejemplo:
+
+Listar directorios
+```
+ls | fzf
+```
+Listar directorios y guardarlo en variable
+```
+dir_select=$(ls | fzf)
+```
+Listar directorios y pasarlo como parametros a awk
+```
+ls | fzf | awk '{print $1}'
+```
 
 Con ```ctrl+R``` se puede buscar en el historial de comandos
 
