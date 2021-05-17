@@ -38,6 +38,15 @@ command -v git
 ```
 which -a git
 ```
+ Buscar archivo por nombre
+```
+# instalar
+sudo apt install mlocate
+# actualizar cache
+sudo updatedb
+# usar
+locate nombreArchivo.txt 
+```
 
 ## Link
 https://devhints.io/bash
