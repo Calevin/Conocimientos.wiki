@@ -25,7 +25,7 @@ hola () {
 }
 ```
 
-
-
 ## Link
 https://devhints.io/bash
+
+Tipos de condicionales: http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html
