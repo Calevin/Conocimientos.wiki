@@ -79,4 +79,5 @@ Tipos de condicionales: http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01
 [shellcheck (web)](https://www.shellcheck.net/)
 
 [Bats (testing)](https://github.com/bats-core/bats-core)
+
 https://explainshell.com/
