@@ -25,6 +25,20 @@ hola () {
 }
 ```
 
+## Ver origen de comandos
+ listar alias
+```
+alias
+```
+ Ver comandos/binarios/etc
+```
+command -v git
+```
+ Ver todas las versiones instaladas
+```
+which -a git
+```
+
 ## Link
 https://devhints.io/bash
 
