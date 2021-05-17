@@ -29,3 +29,7 @@ hola () {
 https://devhints.io/bash
 
 Tipos de condicionales: http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html
+
+[VS Code shell-format](https://marketplace.visualstudio.com/items?itemName=foxundermoon.shell-format)
+
+[A shell parser, formatter, and interpreter. ](https://github.com/mvdan/sh)
