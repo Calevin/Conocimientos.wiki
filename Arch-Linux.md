@@ -11,3 +11,4 @@ nameserver 208.67.220.220
 ```
 $  resolvconf -u;cat /etc/resolv.conf 
 ```
+Fuente: https://bbs.archlinux.org/viewtopic.php?id=171085
