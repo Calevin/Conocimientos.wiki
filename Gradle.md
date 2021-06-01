@@ -35,3 +35,10 @@ https://docs.gradle.org/current/userguide/plugin_reference.html
 * Definir repositorios -> tarea repositories
 * Repositorios existentes -> jcenter, mavenLocal, mavenCentral, google…
 * Se pueden definir repositorios propios
+
+# Dependencias
+* Implementation
+* CompileOnly
+* RuntimeOnly 
+
+
