@@ -41,4 +41,14 @@ https://docs.gradle.org/current/userguide/plugin_reference.html
 * CompileOnly
 * RuntimeOnly 
 
+# Multiproyecto
+Configurar el fichero settings.gradle
+```groovy
+Include ':proyecto'
+Project(':proyecto').projectDir = new File("ruta-proyecto")
+```
 
+Configurar fichero build.gradle
+```groovy
+Implementation project(':proyecto') 
+```
