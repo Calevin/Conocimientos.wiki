@@ -29,3 +29,9 @@ def resultado = suma 3, 4
 * Mostrar todas las tareas -> gradle tasks (--all)
 * Ejecución: gradle (-d/-i/-w/-q) tarea 
 
+| Nivel | información Significado |
+|-------|-------------------------|
+| -d    | Muestra los log con etiqueta debug o superior |
+| -i    | Muestra los log con etiqueta info o superior |
+| -w    | Muestra los log con etiqueta warning o superior |
+| -q    | Muestra los log con etiqueta error |
