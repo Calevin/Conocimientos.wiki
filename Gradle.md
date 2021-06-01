@@ -16,7 +16,9 @@
 * Plugins del core: https://docs.gradle.org/current/userguide/plugin_reference.html
 * Tienen una o más tareas que pueden ser llamadas por el usuario 
 
-# Tareas (I)
+https://docs.gradle.org/current/userguide/plugin_reference.html
+
+# Tareas
 * Es la unidad de trabajo de Gradle
 * Al ejecutar una tarea podemos indicar el nivel de información que se muestre por pantalla
 * Mostrar todas las tareas -> gradle tasks (--all)
