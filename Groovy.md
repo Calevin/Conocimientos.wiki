@@ -12,3 +12,14 @@ def suma (x,y){
 
 def resultado = suma 3, 4
 ```
+
+# Gradle wrapper
+* Define la versión de gradle del proyecto
+* Descarga la versión de gradle si el usuario no tiene dicha versión
+* Se configura en el fichero gradle-wrapper.properties
+
+# Plugins
+* Conjunto de tareas preconstruidas
+* Plugins del core: https://docs.gradle.org/current/userguide/plugin_reference.html
+* Tienen una o más tareas que pueden ser llamadas por el usuario 
+
