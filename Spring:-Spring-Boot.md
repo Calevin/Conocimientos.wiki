@@ -1,4 +1,10 @@
-# Spring
+## Características principales
+* Es un proyecto independiente.
+* Incrustado en Tomcat, Jetty o Undertow.
+* Proporción de dependencias (lo necesario)
+* Sin generación de XML.
+* Métricas de salud del aplicativo.
+
 ## Ejecutar
 ### Maven
 ```
@@ -19,6 +25,8 @@ $ java -jar myproject-0.0.1-SNAPSHOT.jar
 * Incluye los elementos más comunes a cualquier proyecto.  
 
 ## STARTER
+https://docs.spring.io/spring-boot/docs/2.0.x/reference/html/using-boot-build-systems.html#using-boot-starter
+
 * Descriptores de dependencia fáciles de usar.
 * Ventanilla única para agregar a un proyecto las tecnologías de Spring y otras relacionadas.
 * Nos libera de añadir dependencias concreta una a una. 
