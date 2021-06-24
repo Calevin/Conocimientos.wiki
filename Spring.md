@@ -39,13 +39,15 @@ https://developers.google.com/learn/pathways/java-cloud-fundamentals
 
 ## Bean
 ### Definición: 
-```@Component``` .Estereotipos: 
-* ```@Controller```
-* ```@Repository```
-* ```@Service```
+```@Component```: Anotación genérica. Estereotipos posibles:
+* ```@Controller``` Uso: Capa presentación 
+* ```@Repository``` Uso: Capa de datos
+* ```@Service``` Uso: Capa de lógica de negocio
+
 ### Alcance:
 * ```@Scope("singleton")```
 * ```@Scope("prototype")```
+
 ### Inyección: 
 * ```@Autowired```: en constructores/atributos/metodo set
 * ```@Qualifier("type-bean")``` Califica el bean **de un** tipo
