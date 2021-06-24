@@ -215,3 +215,5 @@ Cuando una aplicación o recurso está protegido por Cloud IAP, solo se puede ac
 [Securing GAE env variables](https://stackoverflow.com/questions/54544530/securing-gae-env-variables-by-using-gsutil-builder-to-source-app-yaml-during-bui)
 
 [Securely storing environment variables in GAE with app.yaml](https://stackoverflow.com/questions/22669528/securely-storing-environment-variables-in-gae-with-app-yaml)
+
+[Casos de uso](https://cloud.google.com/appengine/#section-5)
