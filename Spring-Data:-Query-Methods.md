@@ -1,3 +1,5 @@
+https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#jpa.query-methods
+
  Spring Data JPA ofrece varios mecanismos
 * Derivadas del nombre del método (este articulo)
 * @Query: Consultas JPQL/Consultas nativas SQL
