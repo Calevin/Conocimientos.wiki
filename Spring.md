@@ -1,5 +1,4 @@
 https://developers.google.com/learn/pathways/java-cloud-fundamentals
-https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html
 
 # [Spring](https://spring.io/)
  Spring es un framework de código abierto para la creación de aplicaciones empresariales Java; tiene estructura modular y una gran flexibilidad para implementar diferentes tipos de arquitecturas según las necesidades de la aplicación. 
