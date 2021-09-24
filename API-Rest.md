@@ -1,6 +1,9 @@
 ## Identifying API’s goals
 ![](https://github.com/Calevin/Conocimientos/blob/master/Imagenes/Identifying%20APIs%20goals.png)
 
+### Ejemplo
+![](https://github.com/Calevin/Conocimientos/blob/master/Imagenes/API%20goal%20canvas.png)
+
 ## Códigos de respuesta según petición
 
 | Verbo HTTP | Código operación correcta | Código operación incorrecta |
