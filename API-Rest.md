@@ -1,3 +1,6 @@
+## Identifying API’s goals
+![](https://github.com/Calevin/Conocimientos/blob/master/Imagenes/Identifying%20APIs%20goals.png)
+
 ## Códigos de respuesta según petición
 
 | Verbo HTTP | Código operación correcta | Código operación incorrecta |
