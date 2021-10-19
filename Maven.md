@@ -135,9 +135,25 @@ Pom Padre:
 ### Scopes
  Se define en que fase se requiere la dependencia 
 
-* Test: 
-* Compile: Por defecto, Se incluye en el "ejecutable"
-* Provided: Se requiere para compilar pero no para el "ejecutable"
+#### ```compile``` 
+* Default scope (used if none is specified)
+* Compile dependencies are available in all classpaths of a project.
+* Those dependencies are propagated to dependent projects.
+
+#### ```provided```
+* Indicates you expect the JDK or a container to provide the dependency at runtime.
+* This scope is only available on the compilation and test classpath, and is not transitive.
+
+#### ```runtime```
+* This scope indicates that the dependency is not required for compilation, but is for execution.
+It is in the runtime and test classpaths, but not the compile classpath.
+
+#### ```test```
+* Only available for the test compilation and execution phases.
+* This scope is not transitive.
+
+#### ```system```
+* This scope is similar to provided except that you have to provide the JAR which contains it explicitly. 
 
 ## Versionado
 ## Plugin
