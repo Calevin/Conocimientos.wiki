@@ -122,6 +122,10 @@ Pom Padre:
 * Deploy: ```deploy``` done in the build environment, copies the final package to the remote repository for sharing with other developers and projects.
 
 ## Dependencias
+
+ Instalación manual de dependencias:
+```mvn install:install-file -Dfile=non-maven-proj.jar -DgroupId=some.group -DartifactId=non-maven-proj -Dversion=1 -Dpackaging=jar```
+
 ```XML
 <dependencies>
   <dependency>
