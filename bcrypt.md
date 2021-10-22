@@ -3,3 +3,5 @@ Bcrypt es una función de hashing de passwords diseñado por Niels Provos y Davi
 
 ### Link
 https://www.izertis.com/es/-/blog/encriptacion-de-password-en-nodejs-y-mongodb-bcrypt
+
+https://heynode.com/blog/2020-04/salt-and-hash-passwords-bcrypt/
