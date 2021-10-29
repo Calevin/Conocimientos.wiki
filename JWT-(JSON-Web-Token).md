@@ -209,3 +209,5 @@ public class AuthController {
 [Securizar un API REST utilizando JSON Web Tokens](https://www.adictosaltrabajo.com/2017/09/25/securizar-un-api-rest-utilizando-json-web-tokens/)
 
 [Para depurar tus tokens JWT](https://jwt.io/#debugger-io.)
+
+https://hasura.io/blog/best-practices-of-using-jwt-with-graphql/
