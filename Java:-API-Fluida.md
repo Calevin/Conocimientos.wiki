@@ -38,3 +38,5 @@ https://www.arquitecturajava.com/java-fluent-interface-y-properties/
 https://www.wikiwand.com/en/Fluent_interface#/Java
 
 https://www.infoq.com/articles/internal-dsls-java/
+
+https://www.oreilly.com/library/view/java-8-pocket/9781491901083/apa.html
