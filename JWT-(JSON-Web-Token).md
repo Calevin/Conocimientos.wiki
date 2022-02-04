@@ -211,3 +211,9 @@ public class AuthController {
 [Para depurar tus tokens JWT](https://jwt.io/#debugger-io.)
 
 https://hasura.io/blog/best-practices-of-using-jwt-with-graphql/
+
+https://www.javainuse.com/spring/jwt
+
+https://blog.softtek.com/es/autenticando-apis-con-spring-y-jwt
+
+https://www.adictosaltrabajo.com/2017/09/25/securizar-un-api-rest-utilizando-json-web-tokens/
