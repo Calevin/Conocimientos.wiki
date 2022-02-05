@@ -52,3 +52,4 @@ https://resources.jetbrains.com/storage/products/intellij-idea/docs/IntelliJIDEA
 https://www.jetbrains.com/help/rider/Keymaps_Comparison_Windows.html#top
 https://examples.javacodegeeks.com/desktop-java/ide/intellij-idea-keyboard-shortcuts-tutorial/
 https://examples.javacodegeeks.com/desktop-java/ide/intellij-idea-create-test-tutorial/
+https://levelup.gitconnected.com/mastering-intellij-ide-to-boost-your-productivity-32e94c2d291a
