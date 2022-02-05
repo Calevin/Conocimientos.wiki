@@ -9,3 +9,5 @@ Links:
 [Demo CQRS con SpringBoot + Kafka + Mongo](https://pandemoniodigital.es/demo/2021/02/04/cqrs-kafka-mongo-spring.html)
 
 [CQRS Pattern – Microservice Design Patterns](https://www.vinsguru.com/cqrs-pattern-microservice-design-patterns/)
+
+[Example Java DDD/CQRS/Event Sourcing microservices with Quarkus, Spring Boot and the EventStore ](https://github.com/fuinorg/ddd-cqrs-4-java-example)
