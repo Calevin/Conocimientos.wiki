@@ -28,3 +28,5 @@ https://experto.dev/java-8-optional/
 https://dzone.com/articles/better-api-design-with-java-8-optional?fromrel=true
 
 https://dzone.com/articles/the-java-8-api-design-principles?fromrel=true
+
+https://www.oracle.com/lad/technical-resources/articles/java/class-optional-java-se-8.html
