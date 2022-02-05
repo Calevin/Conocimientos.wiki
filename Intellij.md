@@ -50,3 +50,5 @@
 ### Referencias:
 https://resources.jetbrains.com/storage/products/intellij-idea/docs/IntelliJIDEA_ReferenceCard.pdf
 https://www.jetbrains.com/help/rider/Keymaps_Comparison_Windows.html#top
+https://examples.javacodegeeks.com/desktop-java/ide/intellij-idea-keyboard-shortcuts-tutorial/
+https://examples.javacodegeeks.com/desktop-java/ide/intellij-idea-create-test-tutorial/
