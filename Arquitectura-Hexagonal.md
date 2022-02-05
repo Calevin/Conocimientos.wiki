@@ -30,3 +30,7 @@
 * **Test unitarios:** Capa de Aplicación y Dominio
 * **Test de integración:** Capa de Infraestructura
 * **Test de Aceptación:** Todas las capas
+
+Links:
+
+[Introducción a DDD y arquitectura hexagonal con un ejemplo de aplicación en Java](https://picodotdev.github.io/blog-bitix/2021/02/introduccion-a-ddd-y-arquitectura-hexagonal-con-un-ejemplo-de-aplicacion-en-java/)
