@@ -1,29 +1,31 @@
 https://github.com/OpenWebinarsNet/Angular-buenas-practicas
 ## Estructuras de carpetas
-Cuatro principales carpetas para estructurar nuestro código:
+Cuatro principales carpetas para estructurar nuestro código (dentro de la carpeta app):
+* **/components:** Tiene una carpeta por cada modulo/grupo/layout, ejemplo login, weather, cada carpeta tiene una carpeta layout y otra carpeta components
+* **/core:** Funcionalidades que se pueden compartir **con otras apps**, ejemplo auth, cache, funciones core, localization, etc
+* **/services:** Si lo servicios estan en un modulo pueden inyectarse/usarse en toda la app
+* **/ui-controls:** Controles que se puede compartir **con otras apps**, ejemplo modulo material, pipes, directivas, form-controls, dialogos, ui-button, ui-icons, ui-input 
+
 ```
 // VISTAS DEL PROYECTO
 // POR EJEMPLO UNA APP CON 2 LAYOUTS/MODULOS DISTINTOS:
 ....components
 
-//EJEMPLO 1: LOGIN
+//EJEMPLO MODULO: LOGIN
     ....login
 
         ....components
 
             ....login-card
-                ....login-card.component.css
-                ....login-card.component.html
-                ....login-card.component.ts
+                ....login-card.component.css/.html/.ts
 
             ....login-routing.module.ts
             ....login.module.ts
 
         ....layout
             ....container
-                ....login-container.component.css
-                ....login-container.component.html
-                ....login-container.component.ts
+                ....login-container.component.css/.html/.ts
+
         ....login-layout.module.ts
 
 //EJEMPLO 1: WEATHER
