@@ -1,0 +1,1 @@
+Command Query Responsability Segregation (CQRS) es un patrón por el cual se tienen estructuras de datos separadas para leer y escribir información. CQRS no tiene que ver estrictamente con eventos, ya que se puede implementar sin hacer uso de ellos, pero es bastante común que se combine CQRS con [Event Sourcing](https://github.com/Calevin/Conocimientos/wiki/Event-Sourcing).
