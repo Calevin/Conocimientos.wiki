@@ -22,3 +22,17 @@ Enlace de propiedad:
 ```html
 <img [src]="user.avatar" >
 ```
+
+## Desde el DOM al componente 
+Lanza eventos del DOM y ejecuta un método cuando se lance dicho evento
+```html
+<button type="button" (click)="miMethod(param)>Action</button>"
+```
+
+## Double data-binding
+* Propiedad [(ngModel)]
+* Se utiliza en etiquetas del tipo input
+
+```html
+<app-sizer [(size)]="fontSizePx"></app-sizer>
+```
