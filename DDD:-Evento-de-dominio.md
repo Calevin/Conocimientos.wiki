@@ -2,6 +2,11 @@
 ## Concepto
  Es "algo que paso", una mutación de estado en el sistema.
 
+## Detalle
+En DDD (del inglés Domain-Driven Design), los eventos de dominio se usan para describir hechos de negocio que ocurren dentro del dominio. Estos eventos son relevantes dentro del bounded context pero también para otros bounded context, permitiendo integración entre diferentes dominios.
+
+Una importante característica de estos eventos es que deben contener un alto valor semántico expresado en el lenguaje que hablen los expertos de dominio.
+
 ## Formato
  Se puede materializar de muchas formas, por ejemplo, un json:
 ```json
