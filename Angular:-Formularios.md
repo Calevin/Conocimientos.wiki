@@ -72,7 +72,7 @@ export class MiComponente {
 <!-- component.component.html -->
 <input type="email" [formControl]="emailField">
 {{ emailField.valid }} <!-- Imprime true o false si el input es válido -->
-```html
+```
  Componente
 ```typescript
 // component.component.ts
