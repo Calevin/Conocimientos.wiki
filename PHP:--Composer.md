@@ -6,12 +6,12 @@ Composer require de un archivo de configuracion para saber que archivos “autoc
 
 el archivo composer.json es un objeto de javascript donde defino la estructura de mis archivos
 
-Comando
+Comando para instalar una dependecia local (tenes tu libreria y queres disponibilizarla)
 ```
 composer dump
 ```
 
-Uso:
+"Import" para poder usar esa dependecia
 ```php
 <?php
 
