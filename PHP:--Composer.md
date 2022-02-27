@@ -43,6 +43,8 @@ composer require <nombre>
 
 ```composer install```: instalar dependencias 
 
+```composer dump-autoload```: actualiza la informacion de autoload
+
 ## Ejemplo composer.json
 ```json
 {
