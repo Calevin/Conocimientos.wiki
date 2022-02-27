@@ -17,3 +17,23 @@ Uso:
 
 require __DIR__ . '/vendor/autoload.php';
 ```
+## Packagist
+https://packagist.org/
+
+* Repositorio principal de composer
+* Fuente de paquetes PHP
+* Podemos buscar todo tipo de librerias
+
+Agregar librerias
+```
+composer require <nombre>
+```
+
+## Equivalencias en PHP/JS
+| PHP           | JS            |
+|---------------|---------------|
+| vendor        | node_modules  |
+| composer.json | package.json  |
+| composer.lock | package-lock.json |
+| composer      | npm           |
+| comando composer require | comando npm install |
