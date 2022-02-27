@@ -37,3 +37,29 @@ composer require <nombre>
 | composer.lock | package-lock.json |
 | composer      | npm           |
 | comando composer require | comando npm install |
+
+## Comandos
+```composer init```: iniciar un proyecto
+
+```composer install```: instalar dependencias 
+
+## Ejemplo composer.json
+```json
+{
+    "name": "holahola/iniciarproyecto",
+    "description": "Ejemplo",
+    "type": "library",
+    "require": {
+        "nesbot/carbon": "^2.0@dev",
+        "phpunit/phpunit": "^9.5@dev"
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "holahola",
+            "email": "hola@hola.com"
+        }
+    ],
+    "minimum-stability": "dev"
+}
+```
