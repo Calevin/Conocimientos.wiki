@@ -29,3 +29,13 @@ trait  HasDefaultMonthsDuration{
 //...
 }
 ```
+Uso:
+```php
+<?php
+namespace App\Models;
+
+use App\Traits\HasDefaultImage;
+
+class Job extends Model {
+    use HasDefaultImage;
+```
