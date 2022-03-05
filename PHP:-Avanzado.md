@@ -20,3 +20,12 @@ En momentos específicos queremos compartir cierta parte de código con una clas
 
 Un trait se declara creando un nuevo archivo, muy parecido a una clase pero en vez de class se utiliza la palabra trait. Para que una clase utilice un trait, se deberá usar dentro de la clase la palabra use y el nombre del trait.
 
+```php
+<?php
+
+namespace App\traits;
+
+trait  HasDefaultMonthsDuration{
+//...
+}
+```
