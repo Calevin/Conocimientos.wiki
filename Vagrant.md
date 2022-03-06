@@ -1,3 +1,13 @@
+## ¿Qué es Vagrant?
+Es un software para automatizar las operaciones que se realizan con los hipervisores:
+* Crear, configurar, parar, suspender y destruir máquinas virtuales
+* Gestionar redes
+* Compartir espacios de disco entre guest y host
+* Manejar distintos tipos de hipervisores
+* También permite automatizar la provisión de software de la máquina virtual
+
+Todo ello en un fichero de texto que puede formar parte del código fuente del proyecto, por lo que puede subirse al control de versiones y ser compartido por todos los desarrolladores
+
 ## Agregar box
 ```
 vagrant box add aspyatkin/ubuntu-20.04-server
