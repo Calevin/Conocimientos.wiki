@@ -8,4 +8,6 @@
 | DELETE     | 204 No Content            |                             |
 
 ### Links
+https://httpstatuses.com/
+
 https://randomuser.me/api?results=5
