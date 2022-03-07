@@ -49,13 +49,10 @@ Vagrant.configure("2") do |config|
 end
 ```
 ```ruby
-config.vm.provider «virtualbox» do |vb|
-
+config.vm.provider "virtualbox" do |vb|
+    #vb.gui = true
     vb.name = ubuntu-server-1
-
     vb.memory = 2048
-
     vb.cpus = 2
-
 en
 ```
