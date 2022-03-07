@@ -1,0 +1,32 @@
+### SSH
+* Para entrar en la máquina (provisionarla a mano, configurar los servicios, etc)
+* Se requiere un cliente ssh
+```
+vagrant ssh
+vagrant ssh -c 'ls -la' (pasando comandos)
+vagrant ssh -p (se deja la autenticación al usuario)
+```
+La clave privada que se usa está en: ```.vagrant/machines/default/virtualbox/private_key```
+
+### Directorios compartidos (synced folders)
+Sincroniza un directorio de la máquina host en la máquina guest; trabaja con las herramientas de tu máquina y, a la vez, compilar y/o ejecuta los recursos en la máquina guest.
+
+Por defecto vagrant comparte el directorio del proyecto (donde está el Vagrantfile) en el directorio /vagrant
+
+El sistema por defecto solo sincroniza cuando se hace vagrant up o vagrant reload. NO SIRVE para desarrollar.
+
+* Hay que usar rsync (unidirecional)
+```
+config.vm.synced_folder ".", "/vagrant", type: "rsync"
+```
+Y lanzar en el host el comando
+```
+vagrant rsync-auto
+```
+La sincronización se lleva a cabo desde host a guest
+
+* O NFS o SMB (bidireccional):
+```
+config.vm.synced_folder ".", "/vagrant", type: "nfs"
+```
+Se requiere un servidor NFS (o SMB) en el host => se requiere red privada
