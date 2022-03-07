@@ -26,6 +26,17 @@ Suspender la maquina
 vagrant suspend
 ```
 
+##  config.vm
+```ruby
+ config.vm.box = "ubuntu/xenial64"
+ config.vm.box_check_update = true
+ config.vm.box_url = "http://la.box.com "
+ config.vm.hostname = "mazinger"
+ config.vm.provider = "virtualbox"
+ Config.vm.provision "shell", path: "provision.sh"
+ Config.vm.synced_folders ".", "/vagrant"
+```
+
 ## Agregar box
 ```
 vagrant box add aspyatkin/ubuntu-20.04-server
