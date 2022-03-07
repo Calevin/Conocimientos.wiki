@@ -8,6 +8,24 @@ Es un software para automatizar las operaciones que se realizan con los hipervis
 
 Todo ello en un fichero de texto que puede formar parte del código fuente del proyecto, por lo que puede subirse al control de versiones y ser compartido por todos los desarrolladores
 
+## Comandos
+Crea un Vagrantfile
+```
+vagrant init ubuntu/xenial64
+```
+Startear la maquina (Si la box no existe, se intenta descargar)
+```
+vagrant up
+```
+Apagar la maquina
+```
+vagrant halt
+```
+Suspender la maquina
+```
+vagrant suspend
+```
+
 ## Agregar box
 ```
 vagrant box add aspyatkin/ubuntu-20.04-server
