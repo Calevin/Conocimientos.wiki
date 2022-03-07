@@ -33,8 +33,8 @@ vagrant suspend
  config.vm.box_url = "http://la.box.com "
  config.vm.hostname = "mazinger"
  config.vm.provider = "virtualbox"
- Config.vm.provision "shell", path: "provision.sh"
- Config.vm.synced_folders ".", "/vagrant"
+ config.vm.provision "shell", path: "provision.sh"
+ config.vm.synced_folders ".", "/vagrant"
 ```
 
 ## Agregar box
@@ -43,12 +43,12 @@ vagrant box add aspyatkin/ubuntu-20.04-server
 ```
 
 Vagrantfile correspondiente
-```
+```ruby
 Vagrant.configure("2") do |config|
   config.vm.box = "aspyatkin/ubuntu-20.04-server"
 end
 ```
-```
+```ruby
 config.vm.provider «virtualbox» do |vb|
 
     vb.name = ubuntu-server-1
