@@ -56,3 +56,13 @@ config.vm.provider "virtualbox" do |vb|
     vb.cpus = 2
 en
 ```
+
+## Comunicándonos con la máquina virtual: SSH
+* Para entrar en la máquina (provisionarla a mano, configurar los servicios, etc)
+* Se requiere un cliente ssh
+```
+vagrant ssh
+vagrant ssh -c 'ls -la' (pasando comandos)
+vagrant ssh -p (se deja la autenticación al usuario)
+```
+La clave privada que se usa está en: ```.vagrant/machines/default/virtualbox/private_key```
