@@ -1,10 +1,12 @@
 ### SSH
-* Para entrar en la máquina (provisionarla a mano, configurar los servicios, etc)
+* Para usa para entrar en la máquina (provisionarla a mano, configurar los servicios, etc)
 * Se requiere un cliente ssh
 ```
 vagrant ssh
-vagrant ssh -c 'ls -la' (pasando comandos)
-vagrant ssh -p (se deja la autenticación al usuario)
+//(pasando comandos): 
+vagrant ssh -c 'ls -la' 
+//(se deja la autenticación al usuario): 
+vagrant ssh -p 
 ```
 La clave privada que se usa está en: ```.vagrant/machines/default/virtualbox/private_key```
 
