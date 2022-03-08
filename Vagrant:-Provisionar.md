@@ -2,8 +2,24 @@
 Automatizar la instalación y configuración de servicios en una infraestructura de IT
 
 ## Opciones para provision con vagrant:
-### Script bash
+### Provision con shell (Script bash)
 Desde script bash que se ejecutan en la máquina virtual a través de SSH
+* Es la manera más sencilla
+* Adecuada solo para provisionamientos sencillos
+* Si lo que deseamos es simplemente subir ficheros de la máquina host a la guest:
+```ruby
+ config.vm.provision "file", source: "/path/to/source" , destination: "."
+```
+
+Ejemplo:
+```ruby
+config.vm.provision "shell", inline: <<-SHELL
+ apt-get update
+ apt-get install -y nginx
+ sed -i -e 's/\\/var\\/www\\/html/\\/vagrant/g /etc/nginx/sites-enabled/default
+ systemctl restart nginx
+SHELL
+```
 
 ### Herramientas dedicadas
 Usando herramientas dedicadas a la automatización de infraestructuras:
