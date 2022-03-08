@@ -12,6 +12,15 @@ config.vm.network "forwarded_port", guest: 80, host: 8080, host_ip: "127.0.0.1"
 ```
 config.vm.network "public_network"
 ```
+* La máquina virtual, de cara a la red, es otro equipo más.
+* Todos los equipos de la red pueden acceder a ella
+
+ Se puede obtener IP:
+* Por DHCP (opción por defecto)
+```config.vm.network "public_network"```
+* Estática
+```config.vm.network "public_network", ip:"192.168.0.17"```
+
 ### Redes privadas
 ```
 config.vm.network "private_network", ip: "192.168.33.10"
