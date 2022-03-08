@@ -39,3 +39,14 @@ Pueden añadirse varias provisiones combinando los tipos que queramos (bash, ans
 * Siempre si el provisionador ha sido marcado como run always
 * Al hacer ```vagrant reload```
 * Al hacer ```vagrant provision```
+
+## Provisión con ansible
+### Ventajas:
+* Sintaxis declarativa; más clara que shell script
+* Los módulos oficiales son idempotentes:
+* idempotentes: Aplicar varias veces la misma acción produce el mismo resultado que aplicarla una sola vez
+* idempotentes: Si algo ya se hizo, no se vuelve a hacer
+
+### Inconvenientes:
+* Hay que instalar ansible
+* Hay que aprender ansible
