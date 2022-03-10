@@ -29,3 +29,10 @@ Crear archivo
 ```
 php bin/console make:migration
 ```
+Correr archivo de migracion
+```
+php bin/console doctrine:migrations:migrate
+```
+
+
+
