@@ -14,3 +14,8 @@ DATABASE_URL="mysql://root:P4ssw0rd@127.0.0.1:3306/db_calevin?serverVersion=5.7&
 ```
 php bin/console doctrine:database:create
 ```
+
+## Crear entidad
+```
+php bin/console make:entity
+```
