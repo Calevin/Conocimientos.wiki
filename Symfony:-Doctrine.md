@@ -19,3 +19,13 @@ php bin/console doctrine:database:create
 ```
 php bin/console make:entity
 ```
+
+## Crear archivo de migracion
+Agregar dependencias
+```
+composer require doctrine/doctrine-migrations-bundle
+```
+Crear archivo
+```
+php bin/console make:migration
+```
