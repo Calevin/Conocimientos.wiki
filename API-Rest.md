@@ -11,3 +11,5 @@
 https://httpstatuses.com/
 
 https://randomuser.me/api?results=5
+
+https://www.amitph.com/http-put-vs-patch/
