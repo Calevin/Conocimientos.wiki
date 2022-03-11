@@ -33,3 +33,6 @@ ng build --prod
     RouterModule.forRoot( routes, { useHash: true } )
   ], 
 ```
+
+## Links
+https://www.cs.virginia.edu/~up3f/cs4640/supplement/angular-deployment.html
