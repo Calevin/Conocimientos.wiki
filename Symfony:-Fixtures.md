@@ -33,3 +33,8 @@ class TareaFixtures extends Fixture
     }
 }
 ```
+
+## Comando creacion de datos de prueba
+```
+php bin/console doctrine:fixtures:load
+```
