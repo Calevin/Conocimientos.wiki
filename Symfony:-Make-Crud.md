@@ -1,25 +1,6 @@
 ## Agregar dependencia
- para evitar
-```
-composer require form security-csrf annotations
-```
- Agregar:
-```
-composer require symfony/security-bundle
-```
- para evitar
-```
-composer require form annotations
-```
- Agregar:
-```
-composer require sensio/framework-extra-bundle
-```
- para evitar
-```
-composer require form
-```
- Agregar:
-```
-composer require symfony/form
-```
+| Mensaje de error                                | Dependencia requerida                          |
+|-------------------------------------------------|------------------------------------------------|
+| composer require form security-csrf annotations | composer require symfony/security-bundle       |
+| composer require form annotations               | composer require sensio/framework-extra-bundle |
+| composer require form                           | composer require symfony/form                  |
