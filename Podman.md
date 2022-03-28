@@ -53,3 +53,7 @@ server {
 }
 ```
 
+## Generar manifiesto a partir de container
+```
+podman generate kube primer-nginx > primer-nginx.yaml
+```
