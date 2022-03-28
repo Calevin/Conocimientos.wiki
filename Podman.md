@@ -20,6 +20,7 @@ podman inspect <ID CONTAINER> | grep "IPAddress"
 ## Ejemplo Nginx 
 ```
 podman run -d --network demo-network --name primer-nginx -p 8080:80  nginx
+podman run -d --network demo-network --name segundo-nginx --hostname segundo_nginx --expose 80 nginx 
 ```
 * Modificar /usr/share/nginx/html para ver el hello world
 * Modificar /etc/nginx/nginx.conf para cambiar la configuracion
@@ -27,7 +28,7 @@ podman run -d --network demo-network --name primer-nginx -p 8080:80  nginx
 
 ## Ejemplo apache:
 ```
-podman run -d --network demo-network --name primer-apache --expose 80 httpd
+podman run -d --network demo-network --name primer-apache --hostname primer_apache --expose 80 httpd
 ```
 
 ## Configuracion proxy
