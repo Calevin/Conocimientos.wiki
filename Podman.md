@@ -8,12 +8,19 @@ podman container ls -a
 podman exec -it <NAME> /bin/bash
 ```
 
-## Ejemplo apache:
+## Ejemplo network
 ```
-podman run -d --name primer-apache -p 8080:80 httpd
+podman network create demo-network
 ```
 
 ## Ejemplo Nginx 
 ```
-podman run -d --name primer-nginx -p 8080:80  nginx
+podman run -d --network demo-network --name primer-nginx -p 8080:80  nginx
 ```
+
+## Ejemplo apache:
+```
+podman run -d --network demo-network --name primer-apache --expose 80 httpd
+```
+
+
