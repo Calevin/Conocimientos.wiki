@@ -13,6 +13,10 @@ podman exec -it <NAME> /bin/bash
 podman network create demo-network
 ```
 
+## Ver ip container
+```
+podman inspect <ID CONTAINER> | grep "IPAddress"
+```
 ## Ejemplo Nginx 
 ```
 podman run -d --network demo-network --name primer-nginx -p 8080:80  nginx
