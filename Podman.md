@@ -57,3 +57,8 @@ server {
 ```
 podman generate kube primer-nginx > primer-nginx.yaml
 ```
+
+## Correr manifiesto
+```
+podman play kube primer-nginx.yaml
+```
