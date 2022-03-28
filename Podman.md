@@ -17,6 +17,8 @@ podman network create demo-network
 ```
 podman run -d --network demo-network --name primer-nginx -p 8080:80  nginx
 ```
+NOTA: Modificar /usr/share/nginx/html para ver el hello world
+NOTA: Modificar /etc/nginx/nginx.conf para cambiar la configuracion
 
 ## Ejemplo apache:
 ```
