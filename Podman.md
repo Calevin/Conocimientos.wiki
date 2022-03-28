@@ -21,12 +21,34 @@ podman inspect <ID CONTAINER> | grep "IPAddress"
 ```
 podman run -d --network demo-network --name primer-nginx -p 8080:80  nginx
 ```
-NOTA: Modificar /usr/share/nginx/html para ver el hello world
-NOTA: Modificar /etc/nginx/nginx.conf para cambiar la configuracion
-NOTA: Recargar conf ```/etc/init.d/nginx reload```
+* Modificar /usr/share/nginx/html para ver el hello world
+* Modificar /etc/nginx/nginx.conf para cambiar la configuracion
+* Recargar conf ```/etc/init.d/nginx reload```
+
 ## Ejemplo apache:
 ```
 podman run -d --network demo-network --name primer-apache --expose 80 httpd
 ```
 
+## Configuracion proxy
+/etc/nginx/conf.d/default.conf
+```
+upstream myapp1 {
+        server 10.89.0.8:80;
+        #server 10.89.0.6:80;
+}
+
+server {
+        listen 80;
+
+        location / {
+                proxy_pass http://myapp1;
+        }
+
+        location /segundo/ {
+                rewrite ^/segundo(.*) / break;
+                proxy_pass http://10.89.0.6:80;
+        }
+}
+```
 
