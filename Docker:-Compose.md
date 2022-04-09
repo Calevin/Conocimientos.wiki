@@ -4,12 +4,19 @@ Archivo ```docker-compose.yaml```
 
 Ejemplo (my-app es un nombre propio):
 ```yaml
+# Versión del compose file
 version: '2.3'
+# Servicios que componen nuestra aplicación.
+## Un servicio puede estar compuesto por uno o más contenedores.
 services:
+# nombre del servicio.
   my-app:
+    # Imagen a utilizar.
     image: php:7.2-apache
+    # Volumen del contenedor.
     volumes: 
       - ${PWD}:/var/www/html
+    # Puerto del contenedor expuesto.
     ports:
       - 8000:80
 ```
