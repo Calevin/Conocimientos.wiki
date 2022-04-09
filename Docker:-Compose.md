@@ -117,7 +117,15 @@ networks:
 ```
 $ touch docker-compose.override.yml 
 ```
-
+Lo siguiente agregaría una variable de entorno
+```
+version: "3.8"
+services:
+  my-app:
+    build: .
+    environment:
+      NUEVA_VARIABLE: "Nueva variable"
+```
 Se puede tener varios override. Ejemplo:
 
 * docker-compose.override.yml para development
