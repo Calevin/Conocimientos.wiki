@@ -18,10 +18,6 @@ docker0 Link encap:Ethernet direcciónHW 02:42:d1:14:76:c2
 ```
 
 ## Gestión de Networking
- Conectar/Desconectar
-```
-$ docker network connect/disconnect <NOMBRE RED>
-```
  Crear red
 ```
 $ docker network create <NOMBRE RED>
@@ -29,6 +25,10 @@ $ docker network create <NOMBRE RED>
  Atachable permite que los contenedores se conecten a la red
 ```
 $ docker network create --atachable <NOMBRE RED>
+```
+ Conectar/Desconectar
+```
+$ docker network connect/disconnect <NOMBRE RED> <NOMBRE | ID CONTENEDOR>
 ```
  Inspeccionar red
 ```
