@@ -14,11 +14,17 @@ services:
     # Imagen a utilizar.
     image: php:7.2-apache
     # Volumen del contenedor.
+    #<local path>:<container path> # el directorio "<.>" actual se montará en "/usr/src" en el contenedor.
+      - .:/usr/src
+    # indica que ficheros debe ignorar
+      - /usr/src/node_modules
     volumes: 
       - ${PWD}:/var/www/html
     # Puerto del contenedor expuesto.
     ports:
       - 8000:80
+    # Permite pasarle un comando a ejecutar al servicio app.
+    command: npx nodemon  index.js
 ```
  Ejemplo usando un Dockerfile (con build)
 ```yaml
