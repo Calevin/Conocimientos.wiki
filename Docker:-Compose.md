@@ -117,3 +117,26 @@ networks:
 ```
 $ touch docker-compose.override.yml 
 ```
+
+Se puede tener varios override. Ejemplo:
+
+* docker-compose.override.yml para development
+* docker-compose.staging.yml para staging
+* docker-compose.production.yml para production
+
+Para correr, ejemplo en staging:
+```
+docker-compose \
+	-f docker-compose.yml \
+	-f docker-compose.staging.yml \
+	up
+```
+Para producción:
+```
+docker-compose \
+	-f docker-compose.yml \
+	-f docker-compose.production.yml \
+	up
+```
+
+
