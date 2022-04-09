@@ -52,7 +52,7 @@ docker-compose down
 ```
 docker-compose ps
 ```
- Ver logs
+ Ver logs (-f para hacer follow del log)
 ```
 docker-compose logs-f my-app
 ```
