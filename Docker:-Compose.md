@@ -138,5 +138,5 @@ docker-compose \
 	-f docker-compose.production.yml \
 	up
 ```
-
+VER: [Making sense of Docker Compose overrides](https://medium.com/it-dead-inside/making-sense-of-docker-compose-overrides-efb757460d64)
 
