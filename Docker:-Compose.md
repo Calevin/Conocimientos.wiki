@@ -111,3 +111,9 @@ networks:
   my_net:
   other_net:
 ```
+
+## Override
+ Se puede sobre escribir el docker compose
+```
+$ touch docker-compose.override.yml 
+```
