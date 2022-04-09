@@ -1,5 +1,5 @@
 Docker por defecto crea 3 tipos de redes:
-* bridge (driver bridge). (por defecto)
+* bridge (driver bridge). (por defecto, presente por retrocompatibilidad)
 * host (driver overlay): Para enlazar contenedores
 * none: Para aislar (sin red)
 ```
