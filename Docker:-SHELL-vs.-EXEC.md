@@ -12,3 +12,13 @@ FROM ubuntu:trusty
 COPY ["loop.sh", "/"]
 CMD ["/loop.sh"]
 ```
+
+## Señales
+Enviar señal SIGTERM al contenedor
+```
+docker stop looper
+```
+Enviar señal SIGKILL al contenedor
+```
+docker kill looper
+```
