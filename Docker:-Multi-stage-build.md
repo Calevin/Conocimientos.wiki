@@ -28,6 +28,7 @@ RUN npm install --only=production
 
 # Copiar el archivo de la imagen anterior.
 # ! De cada stage se reutilizan las capas que son iguales.
+# ! Se re utilizara la capa RUN npm install --only=production
 COPY --from=builder ["/usr/src/index.js", "/usr/src/"]
 
 # Exponer puerto
