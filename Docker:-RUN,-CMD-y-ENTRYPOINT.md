@@ -53,5 +53,27 @@ En el ejemplo, se está invocando al comando Get-Services para recuperar informa
 
 Nota: cuando los comandos o parámetros son pasados entre corchetes siempre van entre comillas. Esto es porque el comando correspondiente lo interpreta como una cadena JSON.
 
+## Ejemplo
+```Dockerfile
+FROM ubuntu:trusty
+ENTRYPOINT ["/bin/ping", "-c", "3"]
+CMD ["localhost"]
+```
+
+Buildeo y le pongo de nombre imagen_ping
+```
+docker build -t imagen_ping .
+```
+
+Corro la imagen, se ejecutara ENTRYPOINT y recibirá como parámetro lo indicado en CMD
+```
+docker run --name pinger_sin_parametro imagen_ping
+```
+
+Corro la imagen, se ejecutara ENTRYPOINT, se "sobrescribe" CMD y se envía "google.com" como parámetro al ENTRYPOINT 
+```
+docker run --name pinger_con_parametro imagen_ping google.com
+```
+
 ## FUENTE
 https://dockertips.com/comandos-run-cmd-y-entrypoint-en-el-dockerfile
