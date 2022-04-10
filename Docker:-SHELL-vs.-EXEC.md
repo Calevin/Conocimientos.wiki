@@ -6,7 +6,7 @@ COPY ["loop.sh", "/"]
 CMD /loop.sh
 ```
 ## Exec
-Exec: Ejecuta el comando como principal
+Exec: Ejecuta el comando como principal (RECOMENDABLE)
 ```Dockerfile
 FROM ubuntu:trusty
 COPY ["loop.sh", "/"]
