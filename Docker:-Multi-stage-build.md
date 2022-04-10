@@ -1,7 +1,7 @@
 ## Ejemplo
 ```Dockerfile
 # Define una "stage" o fase llamada builder accesible para la siguiente fase
-FROM node:12 as builder
+FROM node:12 AS builder
 
 # copiamos solo los archivos necesarios
 COPY ["package.json", "package-lock.json", "/usr/src/"]
