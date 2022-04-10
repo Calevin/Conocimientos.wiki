@@ -36,3 +36,8 @@ EXPOSE 3000
 CMD ["node", "index.js"]
 ```
 NOTA: En tiempo de build en caso de que algún paso falle, el build se detendrá por completo.
+
+## Links
+[Construcción de imágenes Docker en múltiples etapas](https://serrodcal.medium.com/construcci%C3%B3n-de-im%C3%A1genes-docker-en-m%C3%BAltiples-etapas-7933179a3e1f)
+
+[Advanced Dockerfiles: Faster Builds and Smaller Images Using BuildKit and Multistage Builds](https://www.docker.com/blog/advanced-dockerfiles-faster-builds-and-smaller-images-using-buildkit-and-multistage-builds/)
