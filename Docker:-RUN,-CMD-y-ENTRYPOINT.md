@@ -13,7 +13,7 @@ RUN ["<ejecutable>", "<parametro1>",...]
 ```
 
 ## CMD
-Este comando se encarga de pasar valores por defecto a un contenedor. Entre estos valores se pueden pasar ejecutables. Este comando tiene tres posibles formas de pasar los parámetros:
+Este comando se encarga de pasar valores por defecto a un contenedor. Entre estos valores se pueden pasar ejecutables (no tiene valor por defecto). Este comando tiene tres posibles formas de pasar los parámetros:
 
 Formato 1: (más recomendable)
 ```Dockerfile
