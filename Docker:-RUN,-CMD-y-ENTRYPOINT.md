@@ -31,7 +31,15 @@ CMD <COMANDO> <parametro1> <parametro2>
 **A diferencia del comando RUN, los comandos que se pasen por medio de este método se ejecutan una vez que el contenedor se ha inicializado, mientras que RUN se utiliza para crear la imagen de un contenedor.**
 
 ## ENTRYPOINT
-Este comando se ejecuta cuando se quiere ejecutar un ejecutable en el contenedor en su arranque. Los ejemplos tipo de su uso, son cuando se quiere levantar un servidor web, una base de datos, etc. Sintaxis:
+ Siempre que se ejecuta una imagen (```run <IMAGE>```) se ejecuta el ENTRYPOINT
+
+ Por defecto es:
+```Dockerfile
+ENTRYPOINT ["/bin/bash", "-c"]
+```
+ Se puede sobrescribir para, por ejemplo, se quiere levantar un servidor web, una base de datos, etc. 
+
+Sintaxis:
 
 Formato 1: (más recomendable)
 ```Dockerfile
