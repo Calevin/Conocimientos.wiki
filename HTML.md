@@ -5,3 +5,10 @@ Características
 * Siempre en la "apertura"
 * Los hay generales y los hay específicos
 * Se representan mediante clave="valor" ```id="container"```
+
+## Buenas practicas
+* Tanto las etiquetas y atributos deben ir en minúsculas
+* Cierra todos los elementos con contenidos
+* Pon comillas "..." al valor de los atributos
+* Cierra las etiquetas sin contenido (hay quien opina diferente)
+* Tabular
