@@ -38,5 +38,11 @@ La estructura de una página Web tiene forma de árbol con un único nodo raíz
 * base: para indicar la ruta base para contruir el resto de las rutas a archivos en mi página web.
 * script: para incluir normalmente archivos javascript.
 
-
+### meta
+* ```<meta charset="utf-8">``` Es lo que pondremos siempre para no tener problemas con caracteres “extraños” (acentos, ñ etc…) u otros tipos de alfabetos.
+* ```<meta name="description" content="......">``` Es lo que incluiremos para añadir una descripción sobre lo que es mi web. Ese texto descriptivo irá en en el atributo content.
+* ```<meta name="keywords" content="...">``` Es lo que incluiremos para categorizar el contenidos de mi web. Por ejemplo: content="programacion,html,meta"
+* ```<meta name="author" content="yo">```
+* ```<meta name="viewport" content="width=device-width, initial-scale=1.0">``` que es nuevo en HTML5 y que me asegura que mi web escalará para adaptarse a la pantalla del dispositivo. Esto, no obstante no asegura que se vea bien.
+* ```<meta http-equiv="refresh" content="X">``` que refrescará la web cada X segundos. Puede ser interesante para mostrar actualizaciones automáticamente en páginas que cambian , por ejemplo, las de resultados deportivos.
 
