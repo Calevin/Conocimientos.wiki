@@ -12,3 +12,15 @@ Características
 * Pon comillas "..." al valor de los atributos
 * Cierra las etiquetas sin contenido (hay quien opina diferente)
 * Tabular
+
+## Árbol DOM
+La estructura de una página Web tiene forma de árbol con un único nodo raíz
+```html
+<html>
+<head>
+  <title>TITULO PAGINA</title>
+</head>
+<body>
+  <h1>HOLA MUNDO</h1>
+</body>
+```
