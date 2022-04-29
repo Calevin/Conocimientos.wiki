@@ -13,7 +13,7 @@ Es una atributo general que está presente en todas aquellas etiquetas que sirve
 La etiqueta <style> me permite definir todos los estilos de una misma página web en un único sitio que, normalmente, suele estar en la cabecera.
 
 
-```css
+```html
     <style>
      h2 {
          color: green;
@@ -26,7 +26,7 @@ Nos permite importar un fichero css directamente en nuestro HTML.
 
 Se utiliza dentro de la etiqueta style de esta manera:
 
-```css
+```html
     <style>
         @import 'css/import.css';
     </style>
