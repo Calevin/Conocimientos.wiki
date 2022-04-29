@@ -23,3 +23,51 @@ NOTAS:
         </tr>
     </table>
 ```
+## Tablas Completas
+Existe además una forma más precisa y completa de construir tablas. Una forma que puede contener (aunque no es obligatorio) otras etiquetas dentro de la etiqueta raíz <table>. Estas nuevas etiquetas pueden ser:
+
+* ```<colgroup>``` que nos permite agrupar los columnas para darles estilos. Cada uno de esos grupos lo definiremos usando una etiqueta con un atributo span para definir el número de columnas de cada grupo.
+* ```<caption>``` para añadir un título o leyenda a la tabla en la parte superior.
+* ```<thead>``` que contendrá la fila (usualmente) o filas que sean la cabecera de una tabla.
+* ```<tbody>``` que es donde pondremos las filas que son el contenido propiamente dicho de la tabla, el cuerpo.
+* ```<tfoot>``` que es donde pondremos las filas que son el pie de nuestra tabla.
+```html
+<table>
+        <colgroup>
+            <col span="3" style="background-color: grey">
+            <col style="background-color: yellow">
+            <col style="background-color: green">
+        </colgroup>
+        <caption>Alumnos matriculados</caption>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Apellidos</th>
+                <th>Dirección</th>
+                <th>Teléfono</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Pepe</td>
+                <td>Pérez</td>
+                <td>Aquí</td>
+                <td>11111111</td>
+                <td>yosoy@pepe.es</td>
+            </tr>
+            <tr>
+                <td>Manuel</td>
+                <td>López</td>
+                <td>Allí</td>
+                <td>222222222</td>
+                <td>yosoy@manuel.es</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>Pie de la tabla donde pongo más texto para que se vea como crecen</td>
+            </tr>
+        </tfoot>
+</table>
+```
