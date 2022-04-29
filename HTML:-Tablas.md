@@ -1,9 +1,8 @@
 ## Tablas Simples
-La estructura del árbol DOM más simple para una tabla sería similar a la siguiente:
 
 * Una etiqueta <table> que contiene toda la tabla.
-* Como hijos directos, tantas etiquetas como fijas queramos que tenga nuestra tabla.
-* Dentro de cada filas tantas celdas ( o ) como queramos que tengan nuestras filas.La única diferencia entre estas dos es que el contenido en la segunda se presenta centrado y el texto en negrita.
+* Como hijos directos, tantas etiquetas como filas queramos.
+* Dentro de cada filas tantas celdas como queramos que tengan nuestras filas. La única diferencia entre estas dos es que el contenido en la segunda se presenta centrado y el texto en negrita.
 
 NOTAS:
 * Si no coinciden el número de celdas en todas las filas veremos que suceden cosas "extrañas".
@@ -24,13 +23,14 @@ NOTAS:
     </table>
 ```
 ## Tablas Completas
-Existe además una forma más precisa y completa de construir tablas. Una forma que puede contener (aunque no es obligatorio) otras etiquetas dentro de la etiqueta raíz <table>. Estas nuevas etiquetas pueden ser:
+Nuevas etiquetas:
 
-* ```<colgroup>``` que nos permite agrupar los columnas para darles estilos. Cada uno de esos grupos lo definiremos usando una etiqueta con un atributo span para definir el número de columnas de cada grupo.
+* ```<colgroup>``` permite agrupar los columnas para darles estilos. Cada uno de esos grupos lo definiremos usando una etiqueta con un atributo span para definir el número de columnas de cada grupo.
 * ```<caption>``` para añadir un título o leyenda a la tabla en la parte superior.
 * ```<thead>``` que contendrá la fila (usualmente) o filas que sean la cabecera de una tabla.
 * ```<tbody>``` que es donde pondremos las filas que son el contenido propiamente dicho de la tabla, el cuerpo.
 * ```<tfoot>``` que es donde pondremos las filas que son el pie de nuestra tabla.
+
 ```html
 <table>
         <colgroup>
