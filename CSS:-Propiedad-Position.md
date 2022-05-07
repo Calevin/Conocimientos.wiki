@@ -27,7 +27,7 @@ Se comporta como ```fixed``` pero en relación a la primera etiqueta antecesora 
 La propiedad ```position``` no se propaga en cascada, Si queremos que sea así añadiremos el valor ```inherit``` a los hijos que queremos que hereden
 
 ## Z-INDEX
-Si al POSICIONAR elementos con se "solapan" y ocupan una misma área con ```z-index``` podemos establecer el orden. Podemos establecer "capas".
+Si al POSICIONAR elementos se "solapan" y ocupan una misma área con ```z-index``` podemos establecer el orden. Podemos establecer "capas".
 
 ### Centrado Vertical con Position
 Si conocemos la altura del elemento y esta es por ejemplo 150px;
