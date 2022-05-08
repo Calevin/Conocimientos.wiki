@@ -20,6 +20,13 @@ Es decir propiedades que usamos para maquetar y de una forma más fácil a la fo
 * La distribución a lo largo del contenedor
 
 ### Ejemplo:
+El primer paso para maquetar usando elementos FLEX es añadir la propiedad FLEX al contenedor. 
+```css
+.container {
+  display:flex;
+  flex-direction: row-reverse;
+}
+```
 ```html
 <div class="container">
   <header>
