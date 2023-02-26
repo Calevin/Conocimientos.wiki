@@ -16,3 +16,9 @@ p hola_mundo # "Hola mundo"
 
 
 # Symbols
+Los symbols son un tipo de dato especial que utiliza Ruby para declarar constantes, esto existe para evitar que se generen más objetos y por lo tanto, no generar espacio de memoria adicional.
+
+Para declarar un símbolo se utilizan los dos puntos ```:```, ejemplo:
+```ruby
+color = :rojo
+```
