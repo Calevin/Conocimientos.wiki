@@ -33,3 +33,20 @@ end
 
 block_test(1, 2) { puts 'the block!'}
 ```
+
+Un bloque puede recibir parámetros!
+```ruby
+def block_test
+  yield(1)
+  yield(2)
+  yield(3)
+end
+
+# El parámetro recibido se escribe entre || !
+
+block_test do |i|
+  puts i
+end
+
+block_test { |i| }
+```
