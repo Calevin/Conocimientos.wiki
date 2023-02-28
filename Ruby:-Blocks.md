@@ -50,3 +50,18 @@ end
 
 block_test { |i| }
 ```
+
+También es posible crear un objeto bloque con la clase Proc:
+```ruby
+# Dos formas para hacerlo:
+a = Proc.new { puts 'A!' }
+a = proc { puts 'A!' }
+
+# Y lo ejecutamos cuando queramos!
+a.call
+
+# Los lambdas son similares a los procs
+b = lambda { puts 'A!' }
+b = -> { puts 'A!' }
+b.call
+```
