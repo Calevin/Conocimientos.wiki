@@ -10,6 +10,7 @@ a = [1, 2, 3, 4]
 a.each do |element|
   puts element
 end
+
 # También podemos iterar sobre las parejas de un hash:
 a = { a: 1, b: 2, c: 2 }
 
@@ -17,10 +18,18 @@ a.each do |k, v|
   puts "#{key}, #{value}"
 end
 ```
-Algunos métodos muy utiles a la hora de iterar:
+
+Algunos métodos muy útiles a la hora de iterar:
 ```ruby
+a = [1, 2, 3, 4]
+
 a.map     # devuelve un nuevo objeto
 a.map!    # modifica el objeto
+
+a.map do |element|
+ return element -1
+end
+# => [0, 1, 2, 3]
 
 a.select
 a.reject
