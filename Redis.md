@@ -5,3 +5,6 @@ Uso comunes:
 * Base de datos
 * Cache
 * Message broker
+
+## Comandos
+``ìncrby variable 10```: incrementa en 10 la variable 
