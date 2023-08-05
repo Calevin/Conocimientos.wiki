@@ -7,4 +7,4 @@ Uso comunes:
 * Message broker
 
 ## Comandos
-``ìncrby variable 10```: incrementa en 10 la variable 
+```incrby variable 10```: incrementa en 10 la variable 
