@@ -11,7 +11,11 @@ para ingresar a la cli: ```redis-cli```
 
 * ```set variable 5```: Crear key y asignarle valor
 * ```get variable```: Obtener valor asociado a esa key
+* ```del variable```: Obtener valor asociado a esa key
+* ```incr variable```: Incrementa en 1 la variable (o crea con dicho valor)
 * ```incrby variable 10```: Incrementa en 10 la variable (o crea con dicho valor)
+* ```decreby varialbe 50```: Decrementa en 10 la variable (o crea con dicho valor)
+* ```decr varialbe ```: Decrementa en 1 la variable (o crea con dicho valor)
 * ```lpush lista elemento```: Agrega "elemento" (por izquierda) a la lista
 * ```lpush lista elemento1 elemento2```: Agrega "elemento1" y "elemento2"  (por izquierda) a la lista
 * ```lpush lista elemento```: Agrega "elemento" (por derecha) a la lista
@@ -31,3 +35,4 @@ Identificador que no apunta a un valor sino a sino a un conjunto de valores. Se 
 * ```hkeys estudiante:48```: Obtener keys
 
 * ```hvals estudiante:48```: Obtener valores
+
