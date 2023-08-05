@@ -10,5 +10,5 @@ Uso comunes:
 para ingresar a la cli: ```redis-cli```
 
 * ```set variable 5```: Crear key y asignarle valor
-* ```get variable``: Obtener valor asociado a esa key
+* ```get variable```: Obtener valor asociado a esa key
 * ```incrby variable 10```: Incrementa en 10 la variable (o crea con dicho valor)
