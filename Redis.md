@@ -7,4 +7,6 @@ Uso comunes:
 * Message broker
 
 ## Comandos
-```incrby variable 10```: incrementa en 10 la variable 
+```set variable 5```: Crear key y asignarle valor
+```get variable``: Obtener valor asociado a esa key
+```incrby variable 10```: Incrementa en 10 la variable (o crea con dicho valor)
