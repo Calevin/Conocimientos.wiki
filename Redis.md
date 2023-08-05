@@ -16,3 +16,5 @@ para ingresar a la cli: ```redis-cli```
 * ```lpush lista elemento1 elemento2```: Agrega "elemento1" y "elemento2"  (por izquierda) a la lista
 * ```lpush lista elemento```: Agrega "elemento" (por derecha) a la lista
 * ```lrange lista 0 -1```: Ver lista desde primera posición hasta ultima posición
+* ```lpop lista```: Sacar (desde la izquierda) el ultimo elemento
+* ```rpop lista```: Sacar (desde la derecha) el ultimo elemento
