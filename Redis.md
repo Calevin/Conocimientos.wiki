@@ -22,6 +22,8 @@ para ingresar a la cli: ```redis-cli```
 * ```lrange lista 0 -1```: Ver lista desde primera posición hasta ultima posición
 * ```lpop lista```: Sacar (desde la izquierda) el ultimo elemento
 * ```rpop lista```: Sacar (desde la derecha) el ultimo elemento
+* ```expire variable 20```: Asignar tiempo de expiración (en segundos)
+* ```ttl variable```: Devuelve cuanto tiempo de vida le queda
 
 ## Hashes
 Identificador que no apunta a un valor sino a sino a un conjunto de valores. Se podría interpretar como una combinación entre una key y la lista...
