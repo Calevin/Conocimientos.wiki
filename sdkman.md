@@ -14,3 +14,9 @@
 
 ### Definir sdk por default
 ```sdk default java 17.0.8-ms```
+
+### ver HOME
+```sdk home java 11.0.20-ms```
+
+### env
+Con sdk ```env```
