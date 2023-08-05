@@ -18,3 +18,16 @@ para ingresar a la cli: ```redis-cli```
 * ```lrange lista 0 -1```: Ver lista desde primera posición hasta ultima posición
 * ```lpop lista```: Sacar (desde la izquierda) el ultimo elemento
 * ```rpop lista```: Sacar (desde la derecha) el ultimo elemento
+
+## Hashes
+Identificador que no apunta a un valor sino a sino a un conjunto de valores. Se podría interpretar como una combinación entre una key y la lista...
+
+* ```hmset estudiante:48 name "Dr Who"  age 25 averange 4.9```: crear elemento hash (48 seria el id)
+
+* ```hget estudiante:48  name```: Obtener el name del "estudiante" con id 48
+
+* ```hgetall  estudiante:48```: Obtener todos los atributos
+
+* ```hkeys estudiante:48```: Obtener keys
+
+* ```hvals estudiante:48```: Obtener valores
