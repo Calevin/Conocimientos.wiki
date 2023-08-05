@@ -13,4 +13,6 @@ para ingresar a la cli: ```redis-cli```
 * ```get variable```: Obtener valor asociado a esa key
 * ```incrby variable 10```: Incrementa en 10 la variable (o crea con dicho valor)
 * ```lpush lista elemento```: Agrega "elemento" (por izquierda) a la lista
+* ```lpush lista elemento1 elemento2```: Agrega "elemento1" y "elemento2"  (por izquierda) a la lista
+* ```lpush lista elemento```: Agrega "elemento" (por derecha) a la lista
 * ```lrange lista 0 -1```: Ver lista desde primera posición hasta ultima posición
