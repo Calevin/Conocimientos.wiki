@@ -1,0 +1,16 @@
+### Ver version
+```sdk version```
+
+### listar sdk java disponibles 
+```sdk list java```
+
+### instalar
+```sdk install java 17.0.8-ms```
+
+```sdk install java 21.0.0-ms```
+
+### Definir sdk a usar
+```sdk use java 17.0.8-ms```
+
+## Definir sdk por default
+```sdk default java 17.0.8-ms```
