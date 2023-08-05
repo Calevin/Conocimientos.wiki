@@ -19,4 +19,4 @@
 ```sdk home java 11.0.20-ms```
 
 ### env
-Con sdk ```env```
+Con sdk ```env``` se puede crear un archivo donde definir las versiones de distintas cosas (java + maven + etc) y cargarlo todo junto
