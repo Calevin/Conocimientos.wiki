@@ -1,3 +1,71 @@
+### **1. Patrones de Cambio en `switch` (JEP 361)**:
+   - Permite la declaración de múltiples constantes por caso y la eliminación de la necesidad de la palabra clave `break`.
+   - Facilita la expresión de lógica compleja y reduce la repetición de código.
+   
+```java
+public class SwitchExpressionExample {
+
+    public static void main(String[] args) {
+        String day = "Tuesday";
+        String dayType = switch (day) {
+            case "Monday", "Tuesday", "Wednesday", "Thursday", "Friday" -> "Weekday";
+            case "Saturday", "Sunday" -> "Weekend";
+            default -> "Invalid day";
+        };
+        System.out.println("Day type: " + dayType);
+    }
+}
+```
+### **2. Patrones de Texto (JEP 378)***:
+- Introduce métodos Pattern para realizar coincidencias de patrones y extracciones en cadenas de texto.
+- Simplifica el trabajo con expresiones regulares y manipulación de texto.
+```Java
+import java.util.regex.Pattern;
+import java.util.regex.MatchResult;
+
+public class TextPatternExample {
+
+    public static void main(String[] args) {
+        String input = "Hello 123 Java";
+        Pattern pattern = Pattern.compile("(\\w+) (\\d+) (\\w+)");
+        pattern.matcher(input).results().forEach(TextPatternExample::processMatch);
+    }
+
+    private static void processMatch(MatchResult matchResult) {
+        System.out.println("Match: " + matchResult.group());
+        System.out.println("First word: " + matchResult.group(1));
+        System.out.println("Number: " + matchResult.group(2));
+        System.out.println("Second word: " + matchResult.group(3));
+    }
+}
+
+```
+### **3. Sealed Classes (JEP 360)**:
+Introduce clases selladas que restringen las subclases permitidas y proporcionan un control más estricto sobre la jerarquía de clases.
+```Java
+public sealed class Shape permits Circle, Rectangle, Triangle {
+    // Clase sellada
+}
+
+final class Circle extends Shape {
+    // Subclase permitida
+}
+
+final class Rectangle extends Shape {
+    // Subclase permitida
+}
+
+class Triangle extends Shape {
+    // Subclase permitida
+}
+
+class Square extends Shape {
+    // Error: Subclase no permitida
+}
+
+```
+
+
 ### Links
 [20 Reasons to Move On from Java 8](https://dev.to/awwsmm/20-reasons-to-move-on-from-java-8-1dio)
 
