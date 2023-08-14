@@ -3,6 +3,24 @@ _Java 10 fue lanzado el 20 de marzo de 2018._
 ### 1. Local-Variable Type Inference (var):
    Introduce la inferencia de tipos de variables locales, lo que permite declarar variables
    sin especificar el tipo explícitamente utilizando la palabra clave 'var'.
+```Java
+// Antes de Java 10
+String mensaje = "Hola, mundo!";
+List<String> nombres = new ArrayList<String>();
+
+// Con Local-Variable Type Inference (var) en Java 10
+var mensaje = "Hola, mundo!";
+var nombres = new ArrayList<String>();
+
+// También se puede utilizar en bucles for-each
+for (var nombre : nombres) {
+    System.out.println(nombre);
+}
+
+// No se pierde la información del tipo
+var numeros = List.of(1, 2, 3);
+
+```
 
 ### 2. Garbage-Collector Interface:
    Introduce una interfaz para mejorar la modularidad del sistema de recolección de basura,
@@ -39,15 +57,15 @@ _Java 10 fue lanzado el 20 de marzo de 2018._
     Introduce extensiones adicionales para las etiquetas de idioma Unicode para representar
     idiomas y regiones más específicos.
 
-11. Root Certificates:
+### 11. Root Certificates:
     Actualiza los certificados raíz en el JDK para mejorar la seguridad de las conexiones TLS.
 
-12. Remove Native-Header Generation Tool (javah):
+### 12. Remove Native-Header Generation Tool (javah):
     Elimina la herramienta de generación de encabezados nativos javah, que ya no es necesaria
     con las mejoras en el sistema de tipos nativos.
 
-13. Thread-Local Handshakes (JEP 312):
+### 13. Thread-Local Handshakes (JEP 312):
     Detalles adicionales sobre la mejora Thread-Local Handshakes.
 
-14. Parallel Full GC for G1 (JEP 307):
+### 14. Parallel Full GC for G1 (JEP 307):
     Detalles adicionales sobre la mejora Parallel Full GC for G1.
