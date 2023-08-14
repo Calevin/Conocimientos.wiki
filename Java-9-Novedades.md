@@ -80,6 +80,33 @@ System.out.println(distinctNumbers); // Output: [2, 3, 4, 5]
 ### 5. **Factory Methods para Colecciones Inmutables**:
  Nuevos métodos de fábrica en interfaces de colecciones para crear colecciones inmutables.
 
+* Crear una Lista Inmutable usando List.of
+```Java
+List<String> fruits = List.of("Apple", "Banana", "Orange");
+// fruits.add("Grapes"); // Esto generaría una UnsupportedOperationException
+
+```
+* Crear un Conjunto Inmutable usando Set.of:
+```Java
+Set<Integer> numbers = Set.of(1, 2, 3, 4, 5);
+// numbers.add(6); // Esto generaría una UnsupportedOperationException
+```
+* Crear un Mapa Inmutable usando Map.of:
+```Java
+Map<String, Integer> ageMap = Map.of("Alice", 30, "Bob", 25, "Carol", 35);
+// ageMap.put("David", 40); // Esto generaría una UnsupportedOperationException
+```
+* Crear un Mapa Inmutable con más elementos usando Map.ofEntries:
+```Java
+Map<String, String> countryCodes = Map.ofEntries(
+    Map.entry("USA", "United States"),
+    Map.entry("CAN", "Canada"),
+    Map.entry("AUS", "Australia")
+);
+// countryCodes.put("UK", "United Kingdom"); // Esto generaría una UnsupportedOperationException
+
+```
+
 ### 6. **API de Proceso**:
  Clase `ProcessHandle` para información y control de procesos en ejecución.
 
