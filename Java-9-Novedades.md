@@ -141,3 +141,14 @@ public class ProcessInfoExample {
 
 ### 10. **Métodos "Diamond" para Tipos Genéricos**:
  Uso de "diamantes" (`<>`) con tipos genéricos en la creación de instancias.
+
+```Java
+Antes:
+List<String> nombres = new ArrayList<String>();
+Despues:
+List<String> nombres = new ArrayList<>();
+Antes:
+Map<String, List<Integer>> map = new HashMap<String, List<Integer>>();
+Despues:
+Map<String, List<Integer>> map = new HashMap<>();
+```
