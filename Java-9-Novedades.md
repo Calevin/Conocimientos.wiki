@@ -23,6 +23,59 @@ La suma es: 30
 ### 4. **Mejoras en Streams API**:
  Métodos nuevos como `takeWhile`, `dropWhile`, `ofNullable`, que mejoran el procesamiento de colecciones.
 
+* takeWhile: Toma elementos del flujo mientras se cumpla una condición y detiene cuando la condición no se cumple:
+
+```Java
+List<Integer> numbers = Arrays.asList(2, 4, 6, 7, 8, 10);
+List<Integer> evenNumbers = numbers.stream()
+    .takeWhile(n -> n % 2 == 0)
+    .collect(Collectors.toList());
+
+System.out.println(evenNumbers); // Output: [2, 4, 6]
+
+```
+
+* dropWhile: Omite elementos del flujo mientras se cumpla una condición y luego toma los restantes:
+
+```Java
+List<Integer> numbers = Arrays.asList(1, 3, 5, 6, 7, 9);
+List<Integer> afterOdd = numbers.stream()
+    .dropWhile(n -> n % 2 != 0)
+    .collect(Collectors.toList());
+
+System.out.println(afterOdd); // Output: [6, 7, 9]
+```
+
+* ofNullable: Crea un flujo a partir de un elemento, incluyendo elementos no nulos y excluyendo elementos nulos:
+
+```Java
+String[] names = {"Alice", null, "Bob", null, "Carol"};
+List<String> nonNullNames = Arrays.stream(names)
+    .flatMap(name -> Stream.ofNullable(name))
+    .collect(Collectors.toList());
+
+System.out.println(nonNullNames); // Output: [Alice, Bob, Carol]
+```
+
+* iterate: Ahora la función iterate en Stream permite proporcionar una condición de finalización además de la función generadora:
+```Java
+List<Integer> powersOfTwo = Stream.iterate(1, n -> n <= 64, n -> n * 2)
+    .collect(Collectors.toList());
+
+System.out.println(powersOfTwo); // Output: [1, 2, 4, 8, 16, 32, 64]
+```
+
+* dropWhile: Permite eliminar elementos repetidos del flujo mientras cumplan una condición:
+
+```Java
+List<Integer> numbers = Arrays.asList(1, 2, 2, 3, 3, 3, 4, 5, 5);
+List<Integer> distinctNumbers = numbers.stream()
+    .dropWhile((curr, next) -> curr == next)
+    .collect(Collectors.toList());
+
+System.out.println(distinctNumbers); // Output: [2, 3, 4, 5]
+
+```
 
 ### 5. **Factory Methods para Colecciones Inmutables**:
  Nuevos métodos de fábrica en interfaces de colecciones para crear colecciones inmutables.
