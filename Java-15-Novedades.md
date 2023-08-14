@@ -64,7 +64,31 @@ class Square extends Shape {
 }
 
 ```
+### **4. Implementación de Pattern Matching para instanceof (JEP 375)**:
+Amplía la funcionalidad de instanceof para incluir patrones y realizar conversiones en una sola expresión.
+```Java
+public class PatternMatchingExample {
 
+    public static void main(String[] args) {
+        Object obj = "Hello";
+
+        if (obj instanceof String s && s.length() > 5) {
+            System.out.println("Es una cadena larga: " + s);
+        } else {
+            System.out.println("No es una cadena larga.");
+        }
+    }
+}
+```
+### **5. Características de Vista Previa**:
+- La característica de patrones de cambio en switch introducida en Java 12 y 13 ahora es compatible con vista previa en Java 15.
+- Pattern Matching for instanceof`` también se presenta como vista previa en esta versión.
+
+### **6. Deprecaciones y Eliminaciones (JEP 390, JEP 393)**:
+- Deprecaciones en APIs y características obsoletas.
+- Eliminación de APIs obsoletas, incluyendo RMI Activation y ciertas clases de java.security.
+
+### **7. Otras Mejoras y Rendimiento**.
 
 ### Links
 [20 Reasons to Move On from Java 8](https://dev.to/awwsmm/20-reasons-to-move-on-from-java-8-1dio)
