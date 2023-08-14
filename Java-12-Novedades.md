@@ -1,7 +1,8 @@
 _Java 12 fue lanzado el 19 de marzo de 2019._
 
-### **1. Switch Expressions (Preview)**:
-   Introduce una nueva sintaxis de expresión de switch que permite asignar valores a variables en lugar de solo ejecutar código.
+### 1. **Switch Expressions (JEP 325)**:
+ Mejora del uso del switch, permitiendo su uso como expresión y eliminando la necesidad de break en cada caso.
+
 ```Java
 public class SwitchExpressionExample {
 
@@ -19,8 +20,9 @@ public class SwitchExpressionExample {
 }
 ```
 
-### **2. Compact Number Formatting**:
-   Agrega métodos para formatear números de manera compacta, lo que es útil para mostrar números grandes de manera legible.
+### 2. **Compact Number Formatting (JEP 354)**:
+ Introduce una forma compacta de formatear números grandes para hacerlos más legibles, como "1M" para 1,000,000.
+
 ```Java
 import java.text.NumberFormat;
 import java.util.Locale;
@@ -39,8 +41,9 @@ public class CompactNumberFormattingExample {
 
 ```
 
-### **3. Teeing Collector**:
-   Introduce un nuevo colector que combina dos colectores en uno, permitiendo realizar dos operaciones en paralelo en los datos.
+### 3. **New `teeing()` Collector (JEP 361)**:
+ Introduce un colector `teeing()` que combina dos colectores en uno y calcula dos resultados diferentes.
+
 ```Java
 import java.util.List;
 import java.util.stream.Collectors;
@@ -88,8 +91,8 @@ En este ejemplo, el colector teeing() combina dos colectores en uno. El primer c
         System.out.println("Description: " + description); // Output: Description: java.lang.StringLatin1[Hello, world!]
 ```
 
-### 5. **JVM Constants API**:
-   Proporciona una API para acceder a constantes definidas por la JVM, como el pool de constantes de tiempo de ejecución.
+### 5. **New `Files.mismatch()` Method (JEP 333)**:
+ Agrega un nuevo método para comparar dos archivos en busca de diferencias.
 
 ### 6. **New `ClassLoader` Methods (JEP 341)**:
  Introduce nuevos métodos para cargar clases de manera dinámica y crear instancias sin necesidad de reflection.
@@ -97,14 +100,42 @@ En este ejemplo, el colector teeing() combina dos colectores en uno. El primer c
 ### 7. **Pattern Matching for instanceof (Preview)**:
    Introduce el concepto de "pattern matching" en la comparación de instancias y permite vincular variables en el proceso.
 
-### 8.**Abortable Mixed Collections for G1**:
-   Permite abortar las operaciones de recolección de basura en la JVM G1, lo que puede mejorar la latencia de las aplicaciones.
+ Teniendo el metodo
+```Java
+public class MathUtils {
+    public static int add(int a, int b) {
+        return a + b;
+    }
+}
 
-### 9. **Promptly Return Unused Committed Memory from G1**:
+```
+
+### 8. **Microbenchmark Suite (JEP 230)**:
+ Agrega una suite de microbenchmarking para medir el rendimiento de pequeñas porciones de código.
+
+```Java
+public class MathUtilsBenchmark {
+
+    @Benchmark
+    @BenchmarkMode(Mode.AverageTime)
+    public void measureAddPerformance() {
+        MathUtils.add(2, 3);
+    }
+
+    public static void main(String[] args) throws RunnerException {
+        Options options = new OptionsBuilder()
+            .include(MathUtilsBenchmark.class.getSimpleName())
+            .build();
+
+        new Runner(options).run();
+    }
+}
+```
+
+### 9. **New GC (JEP 333)**: Introduce un nuevo recolector de basura experimental llamado Epsilon, diseñado para rendimiento máximo en escenarios que requieren poco o ningún GC.
+
+### 10. **Promptly Return Unused Committed Memory from G1**:
    Hace que la JVM G1 devuelva más rápidamente la memoria comprometida pero no utilizada al sistema operativo.
-
-### 10. **Microbenchmark Suite**:
-    Introduce una suite de pruebas de referencia para microbenchmarks, que facilita la evaluación de rendimiento.
 
 ### 11. **Remove the Applet API**:
     Elimina el API de applets, que se considera obsoleto y ya no es compatible.
