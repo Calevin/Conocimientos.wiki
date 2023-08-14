@@ -1,3 +1,6 @@
+<details>
+<summary>Java</summary>
+
 ## Resumenes
 * **[Java 7 Novedades](https://github.com/Calevin/Conocimientos/wiki/Java-7-Novedades)**
 
@@ -67,7 +70,5 @@
 
 * **[UnaryOperator (especialización de Function)](https://github.com/Calevin/Conocimientos/wiki/Java:-Function:-UnaryOperator)**
 
-
-
-
+</details>
 
