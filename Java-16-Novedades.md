@@ -44,3 +44,8 @@ _Java 16 fue lanzado el 16 de marzo de 2021._
 ### **8. Cambios en hilos (JEP 394, JEP 395)**:
 - Se introducen mejoras en la gestión y sincronización de hilos para mejorar la eficiencia y la seguridad.
 
+### **9. Polimorfismo de Patrones (JEP 394)**:
+- Se mejora la funcionalidad de patrones de patrón, permitiendo más flexibilidad en las coincidencias de patrones.
+
+### 10. Otros cambios menores y mejoras de rendimiento...
+
