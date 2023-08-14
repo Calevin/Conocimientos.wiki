@@ -109,7 +109,27 @@ Map<String, String> countryCodes = Map.ofEntries(
 
 ### 6. **API de Proceso**:
  Clase `ProcessHandle` para información y control de procesos en ejecución.
+```Java
+import java.util.List;
 
+public class ProcessInfoExample {
+    public static void main(String[] args) {
+        // Obtener información sobre los procesos en ejecución
+        List<ProcessHandle> processes = ProcessHandle.allProcesses().toList();
+        
+        System.out.println("Lista de procesos en ejecución:");
+        for (ProcessHandle process : processes) {
+            ProcessHandle.Info info = process.info();
+            System.out.println("PID: " + process.pid());
+            System.out.println("Comando: " + info.command().orElse("Desconocido"));
+            System.out.println("Usuario: " + info.user().orElse("Desconocido"));
+            System.out.println("CPU: " + info.totalCpuDuration().orElse("Desconocido"));
+            System.out.println("------------------------------------------------");
+        }
+    }
+}
+
+```
 ### 7. **Métodos Privados en Interfaces**:
  Definición de métodos privados en interfaces para compartir código común.
 
