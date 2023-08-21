@@ -1,3 +1,12 @@
+## En el server instalar no-ip
+...
+## Abrir puerto del server
+En el server abrir el puerto correspondiente
+1) Habilitar ufw
+```sudo ufw enable```
+2) Abrir puerto
+```sudo ufw allow 8080/tcp```
+
 ## En el router crear una regla de Port Forwarding
 * ir a Advanced
 * ir a Forwarding
