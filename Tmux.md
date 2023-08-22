@@ -11,6 +11,14 @@ Todos los comandos de tmux se inician presionando ```Ctrl + b```, seguido de otr
 * ```x```: Cerrar el panel actual.
 * ```d```: Desconectar la sesión de tmux (se puede volver a unir con tmux attach-session -t <nombre_sesion>).
 
+### Multiplexing:
+
+* ```"```: Dividir la ventana horizontalmente.
+* ```%```: Dividir la ventana verticalmente.
+* ```o```: Cambiar el enfoque al siguiente panel.
+* ```{``` / ```}```: Mover el panel actual a la izquierda / derecha.
+* ```Spacebar```: Cambiar el diseño de los paneles.
+
 ### Sesiones y Ventanas:
 
 * ```c```: Crear una nueva ventana.
