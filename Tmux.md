@@ -19,6 +19,13 @@ Todos los comandos de tmux se inician presionando ```Ctrl + b```, seguido de otr
 * ```{``` / ```}```: Mover el panel actual a la izquierda / derecha.
 * ```Spacebar```: Cambiar el diseño de los paneles.
 
+### Copiar y Pegar:
+
+* Presionar ```Ctrl + b```, seguido de ```[``` para entrar en el modo de selección.
+* Usar las teclas de dirección para moverte y seleccionar el texto.
+* Presionar ```Enter``` para copiar el texto seleccionado.
+* Presionar ```Ctrl + b```, seguido de ```]``` para pegar el texto copiado.
+
 ### Sesiones y Ventanas:
 
 * ```c```: Crear una nueva ventana.
