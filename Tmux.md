@@ -1,0 +1,21 @@
+### Prefijo de Comando
+Todos los comandos de tmux se inician presionando ```Ctrl + b```, seguido de otra tecla. Por ejemplo, para dividir la ventana horizontalmente, presionarías ```Ctrl + b```, seguido de ```%```.
+
+```Ctrl + b```: Prefijo de Comando
+
+### Comandos Básicos:
+
+* ```%```: Dividir la ventana en paneles verticales.
+* ```"```: Dividir la ventana en paneles horizontales.
+* ```←``` / ```→``` / ```↑``` / ```↓```: Moverse entre los paneles.
+* ```x```: Cerrar el panel actual.
+* ```d```: Desconectar la sesión de tmux (se puede volver a unir con tmux attach-session -t <nombre_sesion>).
+
+### Sesiones y Ventanas:
+
+* ```c```: Crear una nueva ventana.
+* ```n```: Ir a la siguiente ventana.
+* ```p```: Ir a la ventana anterior.
+* ```0 - 9```: Ir a una ventana específica por número.
+* ```s```: Mostrar una lista de sesiones.
+* ```$```: Renombrar la sesión actual.
