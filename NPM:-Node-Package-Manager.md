@@ -1,7 +1,11 @@
+En 2009, se crea [Nodejs](https://nodejs.org/es/), un entorno de ejecución de JavaScript en el lado del servidor. En este año también se crea NPM, el gestor de dependencias que nace junto a Nodejs.
 
+La [página oficial de NPM](https://www.npmjs.com/) permite conocer toda la información de un paquete
+
+### Verbose
 ```npm run <comando> --dd```: Correr comando en modo verbose
 
-## Inicializacion
+### Inicializacion
 
 ```npm init```:  Crea el package.json
 
