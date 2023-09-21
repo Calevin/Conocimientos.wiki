@@ -5,6 +5,9 @@ La [página oficial de NPM](https://www.npmjs.com/) permite conocer toda la info
 ### Verbose
 ```npm run <comando> --dd```: Correr comando en modo verbose
 
+### Dry Run
+```npm install --dry-run <paquete>```: Simular la instalación de una dependencia, este comando mostrará el resultado de instalación sin instalarlo en el proyecto
+
 ### Inicializacion
 
 ```npm init```:  Crea el package.json
