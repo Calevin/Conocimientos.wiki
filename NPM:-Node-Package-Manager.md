@@ -19,6 +19,10 @@ La [página oficial de NPM](https://www.npmjs.com/) permite conocer toda la info
 
 ```–save-dev```: Este documento que vamos a instalar solo es necesario en nuestro entorno local o en el de desarrollo. Es importante no mandar dependencias a producción ni omitir algunas que deban de estar en producción.
 
+```npm list```: Ver qué dependencias locales están instaladas
+
+```npm list -g```: Ver qué dependencias globales están instaladas
+
 ### Actualizar paquetes
 
 ```npm outdate```: Revisar que paquetes disponen de nuevas versiones
