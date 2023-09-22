@@ -26,6 +26,10 @@ La [página oficial de NPM](https://www.npmjs.com/) permite conocer toda la info
 
 ```npm list -g```: Ver qué dependencias globales están instaladas
 
+### NPX
+ NPX (Node Package Execute) permite ejecutar un comando de NPM remotamente.
+```npx create next app```
+
 ### Actualizar paquetes
 
 ```npm outdate```: Revisar que paquetes disponen de nuevas versiones
