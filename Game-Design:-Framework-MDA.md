@@ -17,8 +17,9 @@ Se refiere a las emociones, sentimientos y experiencias deseadas que el juego bu
 
 Ejemplo: En un juego como "Journey", la estética se centra en evocar un sentido de asombro, soledad y descubrimiento a través de su arte visual, música y la manera en que la historia se desarrolla sin palabras.
 
-
-Un aspecto importante del framework MDA es cómo estas tres componentes interactúan entre sí. Las mecánicas son implementadas por los diseñadores de juegos, las dinámicas surgen de la interacción de los jugadores con estas mecánicas, y las estéticas son las experiencias subjetivas resultantes que tienen los jugadores.
+### Interacción de las partes 
+Un aspecto importante del framework MDA es cómo estas tres componentes interactúan entre sí. 
+Las **mecánicas** son implementadas por los diseñadores de juegos, las **dinámicas** surgen de la interacción de los jugadores con estas **mecánicas**, y las **estéticas** son las experiencias subjetivas _resultantes_ que tienen los jugadores.
 
 ### Ejemplo
 Por ejemplo, en un juego de estrategia como "StarCraft":
