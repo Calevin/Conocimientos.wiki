@@ -17,3 +17,5 @@ Ejemplo 4: Bejeweled o Tetris es un juego de relación Espacial
 
 ## Links:
 https://indiangamedesign.wordpress.com/2016/04/28/core-dynamic-of-a-game/
+
+https://www.youtube.com/watch?v=s8cRM3YOxMI&list=PLGx6Pqv5Lin7semflzVZnQmk77YUsSw1C&t=1726
