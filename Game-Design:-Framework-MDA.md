@@ -28,3 +28,6 @@ Por ejemplo, en un juego de estrategia como "StarCraft":
 * La estética podría ser la sensación de tensión y emoción en un combate equilibrado, o el orgullo y la satisfacción de una victoria bien planificada.
 
 Este modelo ayuda a los diseñadores de juegos a entender cómo los diferentes elementos de un juego interactúan y afectan la experiencia del jugador, permitiéndoles ajustar y mejorar sus juegos de manera más efectiva.
+
+## Links
+https://www.youtube.com/watch?v=1Y5YFz_TEf8&t=1241
