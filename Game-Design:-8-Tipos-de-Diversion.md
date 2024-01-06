@@ -34,8 +34,9 @@ Mark le Blanc es un diseñador de juegos que desarrolló un modelo en el que se 
 ## Diversión como reto:
  La diversión de superar obstáculos y retos dentro del juego, la motivación de avanzar y lograr progresos. 
 
-
+ Dark Souls, Celeste, X-Com
 
 ## Diversión como pasatiempo:
  La diversión de pasar el tiempo sin exigencias cognitivas, simplemente disfrutando del juego como una distracción relajante.
 
+ Kleptocats, Cookie Clicker, Farmville
