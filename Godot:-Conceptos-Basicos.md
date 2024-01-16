@@ -16,3 +16,6 @@ Ejemplos: cuerpos cinemáticos, stream de audios, sprites
 ## Señales
 * Mecanismo que permite la comunicación entre nodos
 * Emitidos en determinados eventos
+
+### Links:
+[Documentación de Godot (español)](https://docs.godotengine.org/es/4.x/getting_started/introduction/index.html)
