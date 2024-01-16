@@ -3,13 +3,14 @@
 * Son los bloques de construcción base
 * Pueden extender de otros nodos
 
+Ejemplos: cuerpos cinemáticos, stream de audios, sprites
+
 ## Escenas
 * Grupo de nodos
-* Tiene un sentido lógico de estar juntos, le dan vida a algo más
+* Tiene un sentido lógico para estar juntos
 
 ## Árbol
-* Conjunto de nodos
-* Existe el árbol de escenas es el conjunto que conforma el juego
+* El árbol de escenas es el árbol principal
 * Cada escena es un árbol de nodos
 
 ## Señales
