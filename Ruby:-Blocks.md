@@ -1,7 +1,7 @@
 Los bloques son objetos que almacenan código ruby.
 
 Podemos enviar un bloque a un método usando la combinación ```do/end``` o ```{/}```.
-Dentro de un método, ejecutamos el bloque recibido con la instrucción ```yield```. Prueba a ejecutar este ejemplo:
+Dentro de un método, ejecutamos el bloque recibido con la instrucción ```yield```. Ejemplo:
 ```ruby
 def block_test
   puts 'the method'
