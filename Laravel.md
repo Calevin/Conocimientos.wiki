@@ -8,7 +8,7 @@
 ## Crear proyecto
 ```composer create-project laravel/laravel <nombre_ejemplo>```
 
-## Carpetas
+## Carpetas y archivos
 * app: Contiene la lógica principal de la aplicación, como
 controladores y modelos
 * bootstrap: Archivos de inicialización y configuración
