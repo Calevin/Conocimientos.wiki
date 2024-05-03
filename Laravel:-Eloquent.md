@@ -7,3 +7,18 @@ Eloquent es el ORM (Object-Relational Mapping) incorporado en el framework de de
 * Validación Integrada
 * Relaciones Eloquent
 * Migraciones y Seeder
+
+## Migraciones
+* Las migraciones en Laravel son archivos que permiten definir y
+gestionar la estructura de la base de datos de manera
+programática, utilizando código en lugar de realizar cambios
+directos en la base de datos
+* Estos archivos describen los cambios en las tablas, índices y
+restricciones de la base de datos de manera controlada y
+versionada
+* Las migraciones facilitan la colaboración en equipo, la
+reversión de cambios y el despliegue de la base de datos en
+diferentes entornos
+
+## Comando crear migracion
+```php artisan make:migration create_books_table```
