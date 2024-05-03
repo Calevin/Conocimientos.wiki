@@ -16,6 +16,9 @@ Eloquent es el ORM (Object-Relational Mapping) incorporado en el framework de de
 ## Comando crear migracion
 ```php artisan make:migration create_books_table```
 
+## Comando ejecutar migracion
+```php artisan migrate```
+
 ## Seeders
 * Los seeders en Laravel son archivos que se utilizan para poblar la base de datos con datos de prueba o predeterminados
 * Permiten crear registros de forma automática en las tablas de la base de datos, lo que es útil para llenar la base de datos con datos iniciales necesarios para el desarrollo y las pruebas de la aplicación
