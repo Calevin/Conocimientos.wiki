@@ -25,4 +25,9 @@ Eloquent es el ORM (Object-Relational Mapping) incorporado en el framework de de
 * Los seeders se utilizan en conjunto con las migraciones para asegurarse de que la base de datos esté en un estado coherente antes de iniciar las pruebas o el desarrollo de la aplicación
 
 ## Comando crear Seeders
+```php artisan make:seed BooksTableSeeder```
+
+## Comando ejecutar Seeders
 ```php artisan db:seed --class=BooksTableSeeder```
+
+
