@@ -35,3 +35,6 @@ inicial
 
 ## Primer migración
 ```php artisan migrate```
+
+## Crear modelo
+```php artisan make:model Books```
