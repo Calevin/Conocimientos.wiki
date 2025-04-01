@@ -38,3 +38,21 @@ type error interface {
 ```
 
 Cualquier tipo que implemente ese método, es un error válido.
+
+### Ejemplo con un error personalizado
+
+```go
+type ErrorDivZero struct{}
+
+func (e ErrorDivZero) Error() string {
+    return "División por cero personalizada"
+}
+
+func dividir(a, b float64) (float64, error) {
+    if b == 0 {
+        return 0, ErrorDivZero{}
+    }
+    return a / b, nil
+}
+````
+
