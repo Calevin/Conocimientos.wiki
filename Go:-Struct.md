@@ -9,9 +9,10 @@ type Persona struct {
     Nombre string    
     Edad   int
 
-    func (p *Persona) Saludar() {
-       fmt.Printf("Hola, soy %s y tengo %d años\n", p.Nombre, p.Edad)
-    }
+}
+
+func (p *Persona) Saludar() {
+    fmt.Printf("Hola, soy %s y tengo %d años\n", p.Nombre, p.Edad)
 }
 
 func main() {
