@@ -18,3 +18,15 @@ func main() {
 }
 
 ```
+
+### Contructor
+```go
+func NewPersona(nombre string, edad int) Persona {
+    return Persona{Nombre: nombre, Edad: edad}
+}
+
+```
+
+```go
+p := NewPersona("Ana", 25)
+```
