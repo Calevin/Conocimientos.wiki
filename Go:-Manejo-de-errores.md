@@ -27,3 +27,14 @@ func main() {
 }
 
 ```
+
+### El tipo "error"
+Es una interfaz integrada:
+
+```go
+type error interface {
+    Error() string
+}
+```
+
+Cualquier tipo que implemente ese método, es un error válido.
