@@ -47,3 +47,13 @@ func main() {
 }
 
 ```
+
+### ¿Qué pasa si no se usa goroutines?
+```go
+func main() {
+    ch := make(chan int)
+    ch <- 1 // ⚠️ se bloquea para siempre, porque nadie lo recibe
+}
+```
+
+Siempre se usa _go_ cuando se va a enviar/recibir asincrónicamente.
