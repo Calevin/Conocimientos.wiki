@@ -23,3 +23,18 @@ Ambos hacen lo mismo, pero &T{} te permite inicializar campos:
 ```go
 e := &Employee{Nombre: "Ana", Edad: 30}
 ```
+
+### Crear metodo "New"-Struct
+```go
+func NewEmployee(id int, name string, vacation bool) *Employee {
+  return &Employee {
+    id: id,
+    name: name,
+    vacation: vacation,
+  }
+}
+```
+uso:
+```go
+e := NewEmployee(1, "Seba", true)
+```
