@@ -52,3 +52,14 @@ type Persona struct {
     Dir    Direccion
 }
 ```
+
+``` Instanciación anidada
+p := Persona{
+    Nombre: "Eva",
+    Edad:   28,
+    Dir: Direccion{
+        Ciudad: "Buenos Aires",
+        Pais:   "Argentina",
+    },
+}
+```
