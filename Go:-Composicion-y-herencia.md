@@ -59,3 +59,22 @@ func main() {
 }
 
 ```
+
+### Bonus: Interfaces + Composición
+Go combina muy bien interfaces con composición:
+```go
+type Lector interface {
+    Leer() string
+}
+
+type Libro struct{}
+
+func (l Libro) Leer() string {
+    return "Leyendo libro"
+}
+
+type Kindle struct {
+    Libro // Composición
+}
+
+```
