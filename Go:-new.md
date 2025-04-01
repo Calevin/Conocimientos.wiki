@@ -53,8 +53,8 @@ e.vacation = false
 Lo siguiente, por ejemplo, es una manera de **copiar** un struct, ```:=``` crea una variable y le asigna una copia al struct que esta apuntando ```e```
 
 ```go
-emp := *e  // Copia el valor de Employee, no el puntero
-emp.name = "Otra persona"
+eCopia := *e  // Copia el valor de Employee, no el puntero
+eCopia.name = "Otra persona"
 fmt.Println(e.name) // Sigue siendo "Seba"
 
 ```
