@@ -1,0 +1,25 @@
+La función integrada new() en Go reserva memoria para un valor del tipo especificado y retorna un puntero a ese valor.
+
+```go
+e := new(Employee)
+```
+
+Crea un puntero a una nueva instancia de Employee, con todos los campos inicializados con valores cero.
+
+Es equivalente a:
+```go
+var e *Employee = &Employee{}
+```
+
+### ¿Cuándo usar new()?
+* Es útil si querés crear punteros a structs o tipos básicos sin inicialización.
+
+    
+Pero en Go moderno, es más común usar:
+```go
+e := &Employee{} // más idiomático
+```
+Ambos hacen lo mismo, pero &T{} te permite inicializar campos:
+```go
+e := &Employee{Nombre: "Ana", Edad: 30}
+```
