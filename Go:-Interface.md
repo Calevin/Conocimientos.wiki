@@ -58,3 +58,13 @@ func main() {
 }
 
 ```
+
+### ¿Que pasa si uso una instancia que no implemente la interface correcta?
+**Go no compila**
+
+Ejemplo de error
+```
+cannot use p (type Producto) as type Goleador in argument to definirJugada:
+    Producto does not implement Goleador (missing patearAlArco method)
+
+```
