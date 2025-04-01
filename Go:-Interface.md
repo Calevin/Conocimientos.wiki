@@ -35,3 +35,26 @@ func main() {
 }
 
 ```
+
+## Ejemplo: fmt.Stringer
+
+```go
+type Stringer interface {
+    String() string
+}
+
+type Producto struct {
+    Nombre string
+    Precio float64
+}
+
+func (p Producto) String() string {
+    return fmt.Sprintf("%s: $%.2f", p.Nombre, p.Precio)
+}
+
+func main() {
+    prod := Producto{"Café", 250.0}
+    fmt.Println(prod) // Llama automáticamente a .String()
+}
+
+```
