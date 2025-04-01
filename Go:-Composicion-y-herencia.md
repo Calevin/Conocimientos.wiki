@@ -10,7 +10,7 @@ En Go, NO existe herencia clásica como en Java, C++, PHP, etc.
 ### ¿Cómo se hace Composición en Go?
 En cambio, Go favorece la composición como mecanismo para reutilizar y extender comportamiento
 
-Mediante incrustación de structs (struct embedding). Es decir: un struct incluye otro struct como campo, sin nombre de campo.
+Mediante incrustación de structs (struct embedding). Es decir: un struct incluye otro struct como campo, sin nombre de campo (campo anónimo).
 
 ```go
 type Direccion struct {
