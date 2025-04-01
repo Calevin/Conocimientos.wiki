@@ -37,3 +37,18 @@ func NewPersona(nombre string, edad int) Persona {
 ```go
 p := NewPersona("Ana", 25)
 ```
+
+### Structs anidados
+
+```go
+type Direccion struct {
+    Ciudad  string
+    Pais    string
+}
+
+type Persona struct {
+    Nombre string
+    Edad   int
+    Dir    Direccion
+}
+```
