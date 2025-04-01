@@ -36,3 +36,23 @@ func main() {
 }
 
 ```
+
+## Punteros y structs
+
+```go
+type Persona struct {
+    Nombre string
+    Edad   int
+}
+
+func cumplirAnios(p *Persona) {
+    p.Edad++
+}
+
+func main() {
+    p := Persona{Nombre: "Ana", Edad: 25}
+    cumplirAnios(&p)
+    fmt.Println(p.Edad)  // 26
+}
+
+```
