@@ -17,3 +17,10 @@ func main() {
 }
 
 ```
+
+## Canales son bloqueantes
+* Si una goroutine envía, se bloquea hasta que otra reciba.
+* Si una goroutine recibe, se bloquea hasta que otra envíe.
+
+Esto permite sincronización natural sin locks
+
