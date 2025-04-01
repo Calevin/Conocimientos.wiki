@@ -24,3 +24,26 @@ func main() {
 
 Esto permite sincronización natural sin locks
 
+```go
+package main
+
+import "fmt"
+
+func enviarNumeros(ch chan int) {
+    for i := 1; i <= 3; i++ {
+        ch <- i
+    }
+    close(ch) // cerramos el canal cuando ya no se va a enviar más
+}
+
+func main() {
+    ch := make(chan int)
+
+    go enviarNumeros(ch)
+
+    for num := range ch { // recibe hasta que el canal se cierre
+        fmt.Println(num)
+    }
+}
+
+```
