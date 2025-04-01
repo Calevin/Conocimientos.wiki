@@ -18,3 +18,21 @@ func main() {
 }
 
 ```
+
+## Punteros en funciones
+```go
+package main
+
+import "fmt"
+
+func duplicar(n *int) {
+    *n = *n * 2
+}
+
+func main() {
+    x := 5
+    duplicar(&x)     // Pasamos la dirección de x
+    fmt.Println(x)   // 10
+}
+
+```
