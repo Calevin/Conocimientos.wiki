@@ -1,0 +1,37 @@
+Una interface en Go es un conjunto de métodos que un tipo debe tener para ser considerado compatible.
+```
+Pero a diferencia de otros lenguajes como Java, no necesitás declarar explícitamente que un tipo implementa una interfaz.
+Si un tipo tiene los métodos requeridos, automáticamente implementa la interfaz.
+```
+Esto se llama implementación implícita y es una de las joyas de Go
+
+### ¿Para qué se usan las interfaces?
+* Para definir contratos de comportamiento (sin acoplar tipos concretos)
+* Para trabajar con polimorfismo sin herencia
+* Para facilitar el testeo con mocks
+* Para escribir código más flexible, desacoplado y reutilizable
+
+### Ejemplo
+```go
+type Saludador interface {
+    Saludar() string
+}
+
+type Persona struct {
+    Nombre string
+}
+
+func (p Persona) Saludar() string {
+    return "Hola, soy " + p.Nombre
+}
+
+func decirHola(s Saludador) {
+    fmt.Println(s.Saludar())
+}
+
+func main() {
+    p := Persona{Nombre: "Seba"}
+    decirHola(p) // ✅ Persona implementa Saludador
+}
+
+```
