@@ -1,0 +1,20 @@
+Un struct (estructura) es un tipo definido por el usuario que agrupa campos con distintos tipos. Es como un "molde" para crear objetos personalizados.
+
+```go
+package main
+
+import "fmt"
+
+type Persona struct {
+    Nombre string
+    Edad   int
+}
+
+func main() {
+    // Instanciamos una Persona
+    p := Persona{Nombre: "Laura", Edad: 30}
+    fmt.Println(p.Nombre) // Laura
+    fmt.Println(p.Edad)   // 30
+}
+
+```
