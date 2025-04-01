@@ -42,4 +42,10 @@ func NewEmployee(id int, name string, vacation bool) *Employee {
 uso:
 ```go
 e := NewEmployee(1, "Seba", true)
+
+// Go hace la desreferencia automáticamente (pero e es un puntero)
+fmt.Println(e.name) // "Seba"
+e.vacation = false
+
 ```
+*e* es un puntero para acceder a struct tengo que hacer ```*e```
