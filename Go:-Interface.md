@@ -62,6 +62,8 @@ func main() {
 ### ¿Que pasa si uso una instancia que no implemente la interface correcta?
 **Go no compila**
 
+En Go, la verificación de interfaces es estática (en tiempo de compilación, no en tiempo de ejecución).
+
 Ejemplo de error
 ```
 cannot use p (type Producto) as type Goleador in argument to definirJugada:
