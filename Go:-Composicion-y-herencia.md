@@ -78,3 +78,7 @@ type Kindle struct {
 }
 
 ```
+
+```
+Kindle hereda el método Leer() de Libro, y como coincide con la interfaz Lector, Kindle también es un Lector. Todo sin declarar nada explícito.
+```
