@@ -6,8 +6,12 @@ package main
 import "fmt"
 
 type Persona struct {
-    Nombre string
+    Nombre string    
     Edad   int
+
+    func (p *Persona) Saludar() {
+       fmt.Printf("Hola, soy %s y tengo %d años\n", p.Nombre, p.Edad)
+    }
 }
 
 func main() {
@@ -15,6 +19,8 @@ func main() {
     p := Persona{Nombre: "Laura", Edad: 30}
     fmt.Println(p.Nombre) // Laura
     fmt.Println(p.Edad)   // 30
+
+    p.Saludar()
 }
 
 ```
