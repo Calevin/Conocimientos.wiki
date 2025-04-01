@@ -26,7 +26,9 @@ e := &Employee{Nombre: "Ana", Edad: 30}
 
 ### Crear metodo "New"-Struct
 ```go
+// *Employee = tipo puntero
 func NewEmployee(id int, name string, vacation bool) *Employee {
+// &Employee{...} tipo *Employee
   return &Employee {
     id: id,
     name: name,
