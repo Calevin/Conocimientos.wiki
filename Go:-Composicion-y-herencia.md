@@ -24,3 +24,18 @@ type Persona struct {
 }
 
 ```
+
+Uso:
+
+```go
+p := Persona{
+    Nombre: "Laura",
+    Direccion: Direccion{
+        Ciudad: "Buenos Aires",
+        Pais:   "Argentina",
+    },
+}
+
+fmt.Println(p.Ciudad) // ¡Acceso directo!
+
+```
