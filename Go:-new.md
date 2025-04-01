@@ -49,3 +49,12 @@ e.vacation = false
 
 ```
 *e* es un puntero para acceder a struct tengo que hacer ```*e```
+
+Lo siguiente, por ejemplo, es una manera de **copiar** un struct, ```:=``` crea una variable y le asigna una copia al struct que esta apuntando ```e```
+
+```go
+emp := *e  // Copia el valor de Employee, no el puntero
+emp.name = "Otra persona"
+fmt.Println(e.name) // Sigue siendo "Seba"
+
+```
