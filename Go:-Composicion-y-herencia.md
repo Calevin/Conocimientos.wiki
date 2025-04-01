@@ -39,3 +39,23 @@ p := Persona{
 fmt.Println(p.Ciudad) // ¡Acceso directo!
 
 ```
+
+### También se puede componer métodos
+
+```go
+type Logger struct{}
+
+func (l Logger) Log(msg string) {
+    fmt.Println("LOG:", msg)
+}
+
+type Servicio struct {
+    Logger
+}
+
+func main() {
+    s := Servicio{}
+    s.Log("Hola desde el servicio") // Llama al método de Logger
+}
+
+```
