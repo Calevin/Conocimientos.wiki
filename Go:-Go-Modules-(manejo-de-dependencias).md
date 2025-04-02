@@ -40,3 +40,18 @@ require (
 
 ```Recomendado ejecutarlo después de cambios en imports o al limpiar el proyecto.```
 
+3. ```go mod download```: Descarga explícitamente las dependencias (útil para CI/CD)
+
+4. ```go list -m all```: Lista todas las dependencias actuales (incluyendo transitivas)
+
+### ¿Qué es go.sum?
+
+Un archivo que registra hashes verificados de todas las dependencias directas e indirectas.
+
+Es una medida de seguridad: asegura que las dependencias no cambien silenciosamente.
+
+### ¿Dónde se guardan las dependencias?
+En el cache global de Go:
+```~/go/pkg/mod```
+
+No se descargan dentro del proyecto como en node_modules de Node.js.
