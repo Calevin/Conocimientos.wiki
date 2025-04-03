@@ -25,4 +25,4 @@ const (
 
 ```
 
-De esta forma, iota es una herramienta muy útil para generar automáticamente secuencias de números o realizar cálculos en constantes sin tener que escribir manualmente cada valor. ¿Te gustaría profundizar en algún ejemplo o tienes otra pregunta sobre su uso?
+De esta forma, iota es una herramienta muy útil para generar automáticamente secuencias de números o realizar cálculos en constantes sin tener que escribir manualmente cada valor.
