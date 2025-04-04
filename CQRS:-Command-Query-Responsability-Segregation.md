@@ -60,3 +60,12 @@ CQRS no es para todo, pero es extremadamente valioso en ciertos contextos:
 * MVPs o prototipos donde el tiempo de desarrollo y simplicidad son prioritarios.
 * Equipos sin experiencia previa con arquitecturas distribuidas o patrones asincrónicos.
 
+## Ejemplo ilustrativo
+
+En un sistema de banca digital:
+
+* Los commands pueden ser: TransferirDinero, AbrirCuenta, CerrarCuenta.
+
+* Los queries pueden ser: ObtenerSaldo, VerHistorialDeTransferencias.
+
+Cada uno con su modelo y estructura de datos optimizada.
