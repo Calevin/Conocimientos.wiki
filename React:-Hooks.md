@@ -73,3 +73,41 @@ function SaludoPersonalizado({ nombre }: { nombre: string }) {
   return <h1>Bienvenido, {nombre}</h1>;
 }
 ```
+
+3. ```useContext```
+* **Propósito:** Permite acceder al contexto de React desde un componente de función. El Contexto es una forma de compartir datos entre componentes sin tener que pasarlos manualmente a través de props en cada nivel del árbol de componentes.
+* **Equivalente en clase:** ```static contextType o <MyContext.Consumer>```.
+* **Ejemplo:**
+```typescript
+// Imaginemos un Contexto para el tema de la app
+import React, { useContext } from 'react';
+const ThemeContext = React.createContext('light');
+
+function BotonTematico() {
+  const theme = useContext(ThemeContext); // Accedemos al valor del contexto
+
+  return <button style={{ background: theme === 'dark' ? 'black' : 'white' }}>
+           Mi Botón {theme}
+         </button>;
+}
+```
+4. ```useRef```
+* **Propósito:** Crea una referencia mutable que persiste entre renders. Útil para acceder a elementos del DOM directamente o para almacenar cualquier valor que no necesite disparar un re-render cuando cambia (a diferencia de ```useState```).
+* **Equivalente en clase:** ```React.createRef() o this.ref```.
+
+5. ```useCallback``` y ```useMemo:```
+* **Propósito:** Hooks de optimización de rendimiento. Ayudan a "memoizar" (recordar) funciones (```useCallback```) o valores (```useMemo```) para evitar que se recalculen innecesariamente en cada render si sus dependencias no han cambiado. Muy útiles para evitar re-renders de componentes hijos cuando se pasan props que son funciones o objetos.
+
+## Hooks Personalizados (Custom Hooks):
+Una de las características más potentes de los Hooks es la capacidad de crear tus propios Hooks. Un "Custom Hook" es simplemente una función de JavaScript cuyo nombre comienza con ```use``` (por convención, como ```useMiLogicaPersonalizada```) y que llama a otros Hooks (como ```useState, useEffect, etc```.) para encapsular lógica con estado.
+
+* **Ejemplo de ```useMutation``` de ```react-relay```: Un ```useMutation``` es un Hook personalizado creado por el equipo de Relay. Internamente, utiliza los Hooks básicos de React (```useState, useEffect, useCallback```) para manejar toda la lógica compleja de enviar mutaciones **GraphQL**, manejar estados de carga y errores, y devolver la función para ejecutar la mutación.
+
+## Las Reglas de los Hooks (¡Importante!):
+Para que React pueda gestionar el estado de los Hooks correctamente, hay dos reglas estrictas que debes seguir:
+1. **Solo llama Hooks en el nivel superior de un componente de función o de otro Hook personalizado.** No los llames dentro de bucles, condicionales, o funciones anidadas. React se basa en el orden en que se llaman los Hooks para saber a qué estado pertenecen.
+2. **Solo llama Hooks desde componentes de función de React o desde otros Hooks personalizados.** No los llames desde funciones JavaScript regulares.
+
+---
+
+En resumen, los Hooks han simplificado enormemente el desarrollo de React, permitiendo escribir componentes más limpios, reutilizables y fáciles de entender, haciendo que la mayoría de tus componentes sean simplemente funciones. Esto ha sido un cambio de paradigma muy positivo en el ecosistema de React.
