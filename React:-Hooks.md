@@ -45,3 +45,31 @@ function Contador() {
 }
 ```
 
+2. ```useEffect```
+* **Propósito**: Permite realizar "efectos secundarios" (side effects) en componentes de función. Un efecto secundario es cualquier interacción con el "mundo exterior" de React, como:
+> * Carga de datos de una API.
+> * Suscripciones a eventos externos.
+> * Manipulación directa del DOM.
+> * Timers (```setTimeout```, ```setInterval```).
+
+* **Cómo funciona**: Se ejecuta después de cada renderizado del componente (por defecto). Puedes controlar cuándo se ejecuta pasándole un array de dependencias. También puede retornar una función de limpieza.
+* **Equivalente en clase**: ```componentDidMount, componentDidUpdate, componentWillUnmount```.
+* **Ejemplo:**
+```typescript
+import React, { useState, useEffect } from 'react';
+
+function SaludoPersonalizado({ nombre }: { nombre: string }) {
+  useEffect(() => {
+    // Este efecto se ejecuta después de cada renderizado
+    console.log(`¡Hola, ${nombre}!`);
+
+    // Opcional: función de limpieza que se ejecuta al desmontar el componente
+    // o antes de que el efecto se re-ejecute por un cambio en las dependencias
+    return () => {
+      console.log(`¡Adiós, ${nombre}!`);
+    };
+  }, [nombre]); // El efecto se re-ejecuta solo si 'nombre' cambia
+
+  return <h1>Bienvenido, {nombre}</h1>;
+}
+```
