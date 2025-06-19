@@ -39,8 +39,20 @@ Caracteres de palabras especificas:
 
 # Contadores
 * ```*```: cero o muchos (greedy)
-* ```+```: uno o muchos
-* ```?```: cero o uno
+* ```+```: uno o muchos (debe haber)
+* ```?```: cero o uno (puede haber)
 
-Sintaxis ```[CLASE]{x,y} Entre x e y repeticiones de la clase
-Sintaxis ```[CLASE]{x,} Al menos x ocurrencias de la clase
+* Sintaxis ```[CLASE]{x,y} Entre x e y repeticiones de la clase
+* Sintaxis ```[CLASE]{x,} Al menos x ocurrencias de la clase
+
+# Contadores 
+Tienen una cota inferior y una superior, indicando el mínimo y máximo de resultados que se quieren encontrar
+
+Ejemplo:
+```
+"\d{2,10}" significa mínimo 2 y máximos 10 dígitos
+```
+```
+"\d{3,}" significa mínimo 3 dígitos, sin limite máximo 
+```
+
