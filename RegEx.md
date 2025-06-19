@@ -38,7 +38,7 @@ Caracteres de palabras especificas:
 ```(XYZ)```: Agrupa las clases X, Y y Z
 
 # Contadores
-* ```*```: cero o muchos
+* ```*```: cero o muchos (greedy)
 * ```+```: uno o muchos
 * ```?```: cero o uno
 
