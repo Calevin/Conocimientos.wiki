@@ -56,3 +56,13 @@ Ejemplo:
 "\d{3,}" significa mínimo 3 dígitos, sin limite máximo 
 ```
 
+# Negar (^ = Acento circunflejo)
+* ```^```: al inicio de una clase, la niega, ejemplo: ```[^0-5a-c]```
+* ```\D```: Encuentra todo lo que NO sea un dígito
+* ```\S```: Encuentra todo lo que NO sea un espacio
+* ```\W```: Encuentra todo lo que NO sea una palabra
+
+# Caracteres especiales:
+* ```\t```: tabulador
+* ```\r```: "retorno de carro"
+* ```\n```: salto de linea
