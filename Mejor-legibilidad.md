@@ -95,6 +95,7 @@ public Response post(UserRequest userRequest) {
 ## Cuidado con los parámetros booleanos
 A veces son señalan de un "embudo"
 ```java
+// NO
 public function post(bool isAdmin,...) {
   if(isAdmin) {
     // Flujo A
@@ -102,3 +103,9 @@ public function post(bool isAdmin,...) {
     // Flujo B
   }
 ```
+```java
+// SI
+public function postAdmin(
+public function postUser(
+```
+
