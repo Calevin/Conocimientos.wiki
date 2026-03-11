@@ -23,8 +23,63 @@ var listActiveUsersInSystems = searchUsers().filter(_.isActive);
 var activeUsers = searchUsers().filter(_.isActive);
 ```
 
+## Evitar magic numbers
+```java
+//NO
+if(userAge > 18) {
+//SI
+if(userAge > LEGAL_AGE) {
+```
+
+## Evitar "And" en nombre de métodos
+El método debería hacer una sola cosas y entenderse o debería estar separado. 
+```java
+//NO
+createUserAndSendEmail();
+//SI
+createUser()
+AndSendEmail();
+```
+
+## Usar prefijos en los booleanos
+Usar is, has, can, etc...
+```java
+//NO
+if(list.empty){
+//SI
+if(list.isEmpty){
+```
+
+## Evitar nombres negativos
+```java
+//NO
+if(!list.isNotempty){
+//SI
+if(list.isEmpty){
+```
+
+## Aprovechar el contexto
+```java
+//NO
+class UserCreator {
+  contructor(UserRepository userRepository) {
+    this.userRepository = userRepository
+//SI
+class UserCreator {
+  contructor(UserRepository repository) {
+    this.repository = repository
+```
+
+## Evitar pre/su fijos innecesarios
+```java
+//NO
+interface IUserRepository
+//SI
+interface UserRepository
+```
+
 ## Métodos de guarda 
-Al inicio del metodo agregar los metodos de guarda que lancen una excepcion con namig ensureXcase.
+Al inicio del metodo agregar los metodos de guarda que lancen una excepción con namig ensureXcase.
 Por ejemplo
 ```java
 public Response post(UserRequest userRequest) {
