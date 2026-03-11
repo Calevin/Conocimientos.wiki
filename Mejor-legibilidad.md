@@ -91,6 +91,7 @@ public Response post(UserRequest userRequest) {
     // en este caso si se niega en el nombre del mismo
     // a diferencia de los métodos booleanos donde no se recomienda 
     ensureUserDoestNotExist(userRequest):
+```
 
 ## Cuidado con los parámetros booleanos
 A veces son señalan de un "embudo"
@@ -98,10 +99,9 @@ A veces son señalan de un "embudo"
 // NO
 public function post(bool isAdmin,...) {
   if(isAdmin) {
-    // Flujo A
-  } else {
-    // Flujo B
+    // Flujo opcional
   }
+  // Flujo principal
 ```
 ```java
 // SI
