@@ -101,7 +101,7 @@ public function post(bool isAdmin,...) {
   if(isAdmin) {
     // Flujo opcional
   }
-  // Flujo principal
+  // Flujo principal tiene ifs para cosas relacionadas a si es un admin
 ```
 ```java
 // SI
