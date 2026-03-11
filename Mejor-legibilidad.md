@@ -1,5 +1,5 @@
 # Reglas
-## Evitar nombres incosistentes
+## Usar nombres incosistentes
 ```java
 // NO
 var listing = getProducts();
@@ -7,7 +7,7 @@ var listing = getProducts();
 var products = getProducts();
 ```
 
-## Evitar nombre no descriptivos
+## Usar nombre descriptivos
 ```java
 // NO
 var max = 7;
