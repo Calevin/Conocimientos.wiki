@@ -36,6 +36,20 @@ use CodelyTv\Shared\Domain\Bus\Event\DomainEventPublisher;
 
 final class Video
 {
+    private $id;
+    private $title;
+    private $url;
+    private $courseId;
+
+    // ℹ️ Constructor por defecto. Útil por ejemplo para recuperar instancias de videos en un determinado estado a través de la base de datos.
+    public function __construct(VideoId $id, VideoTitle $title, VideoUrl $url, CourseId $courseId)
+    {
+        $this->id       = $id;
+        $this->title    = $title;
+        $this->url      = $url;
+        $this->courseId = $courseId;
+    }
+
     // Named Constructor o Constructor Semántico
     public static function create(
         DomainEventPublisher $publisher, // ℹ️ Inyectamos el publicador
