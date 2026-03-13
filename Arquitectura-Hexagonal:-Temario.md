@@ -9,3 +9,5 @@
 ](https://github.com/Calevin/Conocimientos/wiki/Arquitectura-Hexagonal:-Servicios-de-dominio)
 * [Arquitectura Hexagonal: Servicios de Aplicación vs. Servicios de Dominio
 ](https://github.com/Calevin/Conocimientos/wiki/Arquitectura-Hexagonal:-Servicios-de-Aplicacio%CC%81n-vs.-Servicios-de-Dominio)
+* [Arquitectura Hexagonal: Value Objects
+](https://github.com/Calevin/Conocimientos/wiki/Arquitectura-Hexagonal:-Value-Objects)
