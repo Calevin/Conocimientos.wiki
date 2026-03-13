@@ -40,6 +40,9 @@ Ejemplo:
 * **Test de integración:** Capa de Infraestructura (Por Caso de uso, pero la DB no se mockea)
 * **Test de Aceptación:** Todas las capas
 
+Sigue en:
+[Patrón Repository](https://github.com/Calevin/Conocimientos/wiki/Arquitectura-Hexagonal:-Patro%CC%81n-Repository)
+
 Links:
 
 [Introducción a DDD y arquitectura hexagonal con un ejemplo de aplicación en Java](https://picodotdev.github.io/blog-bitix/2021/02/introduccion-a-ddd-y-arquitectura-hexagonal-con-un-ejemplo-de-aplicacion-en-java/)
