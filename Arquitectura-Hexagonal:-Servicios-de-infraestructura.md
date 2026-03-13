@@ -1,5 +1,7 @@
 NOTA: Los repositorios también son servicios de infraestructura.
-Ejemplos, servicios de notificación del sistema, puede tener una interface e implementaciones para slack, mail, etc
+
+Un servicio de infraestructura es una acción, ejemplo servicio de notificación del sistema, puede tener una interface e implementaciones para slack, mail, etc
+
 ```php
 // Estamos en el dominio (no tenemos dependencias externas)
 namespace Video\Module\Notification\Domain;
@@ -24,6 +26,23 @@ final class SlackNotifier implements Notifier {
 }
 ```
 
+## Otro ejemplo:
+```
+Controller (Infraestructura)
+app/api/controller/video/VideoGetController.scala
+
+Application Service (Application)
+mooc/video/application/search/VideosSearcher.scala
+
+Model (Dominio)
+mooc/video/domain/Video.scala
+
+Repository contract - Interface -  (Dominio)
+mooc/video/domain/VideoRepository.scala
+
+Repository implementation (Infraestructura)
+mooc/video/infrastructure/repository/DoobieMySqlVideoRepository.scala
+```
 ## Aspectos a tener en cuenta:
 
 1. Las particularidades de cada adaptador/implementación de nuestras interfaces las especificaremos a través de inyección vía constructor. Ejemplos:
