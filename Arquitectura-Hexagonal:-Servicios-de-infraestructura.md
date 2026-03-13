@@ -1,6 +1,6 @@
 NOTA: Los repositorios también son servicios de infraestructura.
 
-Un servicio de infraestructura es una acción, ejemplo servicio de notificación del sistema, puede tener una interface e implementaciones para slack, mail, etc
+Un servicio de infraestructura es una acción **del sistema**, ejemplo servicio de notificación del sistema, puede tener una interface e implementaciones para slack, mail, etc
 
 ```php
 // Estamos en el dominio (no tenemos dependencias externas)
