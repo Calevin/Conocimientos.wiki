@@ -1,4 +1,6 @@
 ### Patrón Repository
+Ejemplo de puerto y adaptador en el escenario de la integración con la base de datos.
+
 ```java
 package com.calevin.repository;
 
@@ -19,5 +21,4 @@ public interface AccountRepository {
 
 ### Alternativas
 * Active Record: Los modelos (entidades) tienen los métodos para persistirse (Ej: ```User.create(name: "David")```).
-* DataMapper: Se mapea la entidad a la clase persistible.
-* DAO: Ejemplo ```UserDAO.create(user), UserDAO.getUserByStatus()```
+* DAO: Capa de abstracción ligada a la base de datos. Ejemplo ```UserDAO.create(user), UserDAO.getUserByStatus()```
