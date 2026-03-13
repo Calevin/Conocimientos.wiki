@@ -25,3 +25,62 @@ Otros componentes (subscritores) reaccionan a ese evento de forma independiente.
 
 3. El patrón "Outbox" y la consistencia
 Una crítica común en implementaciones mediocres es disparar eventos directamente desde la entidad de dominio, lo que puede causar errores si la transacción de la base de datos falla pero el evento ya se envió. En una arquitectura hexagonal robusta, se suele usar un Puerto de Salida para asegurar que el evento se persista o se envíe solo si la operación principal fue exitosa.
+
+## Ejemplo
+```php
+// EN EL DOMINIO
+namespace CodelyTv\Context\Video\Module\Video\Domain;
+
+// Interface
+use CodelyTv\Shared\Domain\Bus\Event\DomainEventPublisher;
+
+final class Video
+{
+    public static function create(
+        DomainEventPublisher $publisher, // ℹ️ Inyectamos el publicador
+        VideoId $id,
+        VideoTitle $title,
+        VideoUrl $url,
+        CourseId $courseId
+    ): Video
+    {
+        $video = new self($id, $title, $url, $courseId);
+
+        $publisher->publish(
+            new VideoCreatedDomainEvent(
+                $id->value(),
+                [
+                    'title'    => $title->value(),
+                    'url'      => $url->value(),
+                    'courseId' => $courseId->value(),
+                ]
+            )
+        );
+
+        return $video;
+    }
+}
+```
+
+```php
+final class VideoCreator // ℹ️ Servicio de Aplicación / Caso de uso de crear nuevo vídeo!
+{
+    private $repository;
+    private $publisher;
+
+    public function __construct(VideoRepository $repository, DomainEventPublisher $publisher)
+    {
+        $this->repository = $repository;
+        $this->publisher  = $publisher;
+    }
+
+    public function create(VideoId $id, VideoTitle $title, VideoUrl $url, CourseId $courseId)
+    {
+        $video = Video::create($id, $title, $url, $courseId); // ℹ️ Creamos el vídeo (¡Sólo registrando el evento, no publicándolo!)
+
+        $this->repository->save($video); // ℹ️ Guardamos el vídeo en nuestro sistema de persistencia
+
+        $this->publisher->publish(...$video->pullDomainEvents()); // ℹ️ Obtenemos los distintos eventos que se han podido registrar en la entidad, y los publicamos
+    }
+}
+```
