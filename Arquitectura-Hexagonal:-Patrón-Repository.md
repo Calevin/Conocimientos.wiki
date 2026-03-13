@@ -9,7 +9,7 @@ public interface AccountRepository {
   void removeAccount(Account account);
   void updateAccount(Account account);
 
-  List query(AccountSpecification spec);
+  List query(AccountCriteria criteria);
 }
 ```
 
