@@ -5,3 +5,23 @@ Características principales:
 * **Nombre en pasado**: Se nombran usando verbos que indican finalización, por ejemplo: PedidoCapturado, FacturaGenerada o EnvíoDespachado.
 * **Inmutabilidad**: Como representan algo que ya pasó, no pueden ser alterados.
 * **Contenido**: Transportan los datos necesarios (payload) para que otros interesados puedan reaccionar a ese cambio de estado sin necesidad de consultar la base de datos inmediatamente.
+
+## Relación con la Arquitectura Hexagonal
+La Arquitectura Hexagonal busca aislar la lógica de negocio de las tecnologías externas. Los Eventos de Dominio actúan como el mecanismo de comunicación predilecto para mantener ese aislamiento, especialmente cuando se busca bajo acoplamiento.
+
+1. Comunicación hacia el exterior
+En la Arquitectura Hexagonal, el núcleo no debe conocer detalles de la infraestructura (bases de datos, colas de mensajería, servicios de terceros).
+
+Cuando ocurre un cambio importante en el Dominio, este publica un evento.
+
+Un Adaptador de Salida captura ese evento y lo traduce a una tecnología específica, como enviar un mensaje a RabbitMQ o un correo a través de SendGrid.
+
+2. Desacoplamiento de Casos de Uso
+Si un proceso de negocio debe disparar acciones secundarias (ej: al comprar un producto, actualizar stock y enviar email), el Caso de Uso principal no debería llamar directamente a todos esos servicios.
+
+El Caso de Uso simplemente emite el evento VentaRealizada.
+
+Otros componentes (subscritores) reaccionan a ese evento de forma independiente. Esto evita que el código de la lógica central se "ensucie" con dependencias que no le corresponden.
+
+3. El patrón "Outbox" y la consistencia
+Una crítica común en implementaciones mediocres es disparar eventos directamente desde la entidad de dominio, lo que puede causar errores si la transacción de la base de datos falla pero el evento ya se envió. En una arquitectura hexagonal robusta, se suele usar un Puerto de Salida para asegurar que el evento se persista o se envíe solo si la operación principal fue exitosa.
