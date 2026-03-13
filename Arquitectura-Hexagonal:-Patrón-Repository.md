@@ -2,16 +2,35 @@
 Ejemplo de puerto y adaptador en el escenario de la integración con la base de datos.
 
 ```java
-package com.calevin.repository;
+package com.calevin.domain.repository;
 
 import com.calevin.domain.Account;
 
 public interface AccountRepository {
-  void addAccount(Account account);
+  void saveAccount(Account account);
   void removeAccount(Account account);
   void updateAccount(Account account);
 
   List query(AccountCriteria criteria);
+}
+```
+
+Los repositorios son usados en la capa de aplicación (casos de uso), por ejemplo:
+```java
+package com.calevin.application;
+
+// Solo imports del dominio
+import com.calevin.domain.Account;
+import com.calevin.domain.repository.AccountRepository;
+
+public class AccountCreator {
+  @Inyect
+  private Repository repository;
+
+  public void create(Account account) {
+    $this->repository.saveAccount(account)
+    ...
+  }
 }
 ```
 
