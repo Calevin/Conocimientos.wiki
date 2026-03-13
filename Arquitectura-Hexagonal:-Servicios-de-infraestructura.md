@@ -52,3 +52,6 @@ mooc/video/infrastructure/repository/DoobieMySqlVideoRepository.scala
 * ...
 2. Evitaremos el acoplamiento estructural en nuestras interfaces no acoplando los contratos, lógica, o flujo de llamadas a conceptos relacionados con alguna de nuestras implementaciones.
 3. Permite usar implementaciones fake de servicios como el de envío de email para ejecutar los tests.
+
+## Importante evitar el acoplamiento estructural
+El acoplamiento estructural es Cuando nos hemos desacoplado a nivel de código de una implementación gracias a una interface, pero esta interface sigue exponiendo semántica de la implementación, nos obliga a usar los métodos en un determinado orden, o en resumen la interface y su uso se ve influenciado por alguna implementación
