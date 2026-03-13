@@ -4,7 +4,7 @@ Un servicio de infraestructura es una acción, ejemplo servicio de notificación
 
 ```php
 // Estamos en el dominio (no tenemos dependencias externas)
-namespace Video\Module\Notification\Domain;
+namespace MOOC\Module\Notification\Domain;
 
 interface Notifier {
   public function notify(NotificationText $text, NotificationType $action)
@@ -13,12 +13,12 @@ interface Notifier {
 
 ```php
 // Dependencias traídas desde el dominio
-use Video\Module\Notification\Domain\NotificationText
-use Video\Module\Notification\Domain\NotificationType
-use Video\Module\Notification\Domain\Notifier
+use MOOC\Module\Notification\Domain\NotificationText
+use MOOC\Module\Notification\Domain\NotificationType
+use MOOC\Module\Notification\Domain\Notifier
 
 // Estamos en la infraestructura de este modulo
-namespace Video\Module\Notification\Infraestructure\Notifier;
+namespace MOOC\Module\Notification\Infraestructure\Notifier;
 
 final class SlackNotifier implements Notifier {
   public function __contruct(string $hookUrl, array $settings) {//...} //ESPECIFICO PARA SLACK
