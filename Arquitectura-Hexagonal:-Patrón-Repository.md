@@ -1,6 +1,7 @@
 ### Patrón Repository
 Ejemplo de puerto y adaptador en el escenario de la integración con la base de datos.
 
+Esta interface es un **puerto**
 ```java
 package com.calevin.domain.repository;
 
@@ -14,6 +15,7 @@ public interface AccountRepository {
   List query(AccountCriteria criteria);
 }
 ```
+Su implementación seria el **adapter** (AccountRepositoryMySQL)
 
 Los repositorios son usados en la capa de aplicación (casos de uso), por ejemplo:
 ```java
