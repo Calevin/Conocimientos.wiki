@@ -36,6 +36,7 @@ use CodelyTv\Shared\Domain\Bus\Event\DomainEventPublisher;
 
 final class Video
 {
+    // Named Constructor o Constructor Semántico
     public static function create(
         DomainEventPublisher $publisher, // ℹ️ Inyectamos el publicador
         VideoId $id,
@@ -84,3 +85,5 @@ final class VideoCreator // ℹ️ Servicio de Aplicación / Caso de uso de crea
     }
 }
 ```
+
+Nota ver: [Named Constructor o “Constructor Semántico”](https://codely.com/blog/screencasts/constructores-semanticos/)
