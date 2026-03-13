@@ -1,4 +1,5 @@
-## Caracteristicas
+## Características
+0. También llamados casos de uso, son acciones que puede realizar el usuario.
 1. Son los puntos de entrada a nuestra aplicación. Es decir, los controladores de línea de comandos o de nuestra API HTTP invocarán a los servicios de aplicación.
 2. Representan de forma atómica un caso de uso de nuestro sistema. En caso de modificaciones del estado de nuestra aplicación:
 * Podrán hacer las de barrera transaccional con el sistema de persistencia.
