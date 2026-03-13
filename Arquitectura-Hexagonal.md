@@ -1,16 +1,16 @@
 # Arquitectura Hexagonal
 
 ### Dominio
- Conceptos que están en nuestro contexto (Usuario, Producto, Carrito, etc), y **reglas de negocio que vienen determinadas en exclusiva por nosotros** (servicios de dominio).
- Ejemplo: User, UserServices, UserRepository
+ Conceptos que están en nuestro contexto (Usuario, Producto, Carrito, etc), y **reglas de negocio que vienen determinadas en exclusiva por nosotros** (servicios de dominio). Este código cambia en función de decisiones propias (internas), cambia el negocio cambia esta capa.
+ Ejemplo: User, UserServices, UserRepository (interface)
 
 ### Aplicación
- La capa de aplicación es **donde viven los casos de uso** de nuestra aplicación (registrar usuario, publicar producto, añadir producto al carrito, etc).
+ La capa de aplicación es **donde viven los casos de uso** (features) de nuestra aplicación (registrar usuario, publicar producto, añadir producto al carrito, etc). NOTA: Son acciones, que puede _hacer_ nuestra aplicación.
  Señal a mirar: todos los imports deberían ser del dominio (ejemplo interface repository de una entidad).
- Ejemplo: CreateUserService
+ Ejemplo: RegisterUserService
 
 ### Infraestructura 
- Código que cambia en función de decisiones externas. En esta capa vivirán las implementaciones de las interfaces que definiremos a nivel de dominio. Es decir, nos apoyaremos en el DIP de SOLID para poder desacoplarnos de las dependencias externas.
+ En esta capa vivirán las implementaciones de las interfaces que definiremos a nivel de dominio. Es decir, nos apoyaremos en el DIP de SOLID para poder desacoplarnos de las dependencias externas. Este código que cambia en función de decisiones externas, por ejemplo cambia el motor de base de datos, el protocolo web, etc.
 Ejemplo: Controllers web, Implementaciones especificas (MySql, Postgres) de repositorio de base de datos.
 
 ### Regla de dependencia
