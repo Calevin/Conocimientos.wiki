@@ -2,16 +2,22 @@
 
 ### Dominio
  Conceptos que están en nuestro contexto (Usuario, Producto, Carrito, etc), y **reglas de negocio que vienen determinadas en exclusiva por nosotros** (servicios de dominio). Este código cambia en función de decisiones propias (internas), cambia el negocio cambia esta capa.
- Ejemplo: User, UserServices, UserRepository (interface)
+Ejemplo: 
+* User
+* UserServices
+* UserRepository (interface)
 
 ### Aplicación
  La capa de aplicación es **donde viven los casos de uso** (features) de nuestra aplicación (registrar usuario, publicar producto, añadir producto al carrito, etc). NOTA: Son acciones, que puede _hacer_ nuestra aplicación.
  Señal a mirar: todos los imports deberían ser del dominio (ejemplo interface repository de una entidad).
- Ejemplo: RegisterUserService
+Ejemplo: 
+* RegisterUserService
 
 ### Infraestructura 
  En esta capa vivirán las implementaciones de las interfaces que definiremos a nivel de dominio. Es decir, nos apoyaremos en el DIP de SOLID para poder desacoplarnos de las dependencias externas. Este código que cambia en función de decisiones externas, por ejemplo cambia el motor de base de datos, el protocolo web, etc.
-Ejemplo: Controllers web, Implementaciones especificas (MySql, Postgres) de repositorio de base de datos.
+Ejemplo: 
+* Controllers web
+* Implementaciones especificas (MySql, Postgres) de repositorio de base de datos.
 
 ### Regla de dependencia
  El código que viva en cada una de nuestras capas sólo deberá conocer las clases que se ubican en la capa inmediatamente siguiente. Entendemos el orden de las capas desde fuera hacia dentro del círculo: Infraestructura -> Aplicación -> Dominio.
@@ -30,8 +36,8 @@ Ejemplo: Controllers web, Implementaciones especificas (MySql, Postgres) de repo
 * **Los adaptadores** son las implementaciones posibles de esos puertos. Estas implementaciones traducirán esos contratos definidos en la interfaz a la lógica necesaria a ejecutar en base a un determinado proveedor. Ejemplo: MySqlUserRepository
 
 ### Testing
-* **Test unitarios:** Capa de Aplicación y Dominio
-* **Test de integración:** Capa de Infraestructura
+* **Test unitarios:** Capa de Aplicación y Dominio (Por Application Service, la DB se mockea)
+* **Test de integración:** Capa de Infraestructura (Por Caso de uso, pero la DB no se mockea)
 * **Test de Aceptación:** Todas las capas
 
 Links:
