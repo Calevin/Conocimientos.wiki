@@ -26,26 +26,38 @@ Esta Query nos llegaría a nuestro QueryHandler, el cuál crearía el Value Obje
 Luego el QueryHandler enviaría estos datos al caso de uso (VideoFinder), el cuál ya se encargaría de ir al Repositorio para recuperar el vídeo, devolverlo y transformarlo en un VideoResponse.
 
 ```php
+namespace CodelyTv\Mooc\Videos\Domain;
 
-namespace Mooc\Videos\Application\Find;
-
-use Shared\Domain\Bus\Query\Query;
-
-final class FindVideoQuery implements Query
+final class VideoFinder
 {
-    private $id;
+    private $repository;
 
-    public function __construct(string $id)
+    public function __construct(VideoRepository $repository)
     {
-        $this->id = $id;
+        $this->repository = $repository;
     }
 
-    public function id(): string
+    public function __invoke(VideoId $id): Video
     {
-        return $this->id;
+        $video = $this->repository->search($id);
+
+        $this->ensureVideoExists($id, $video);
+
+        return $video;
+    }
+
+    private function ensureVideoExists(VideoId $id, Video $video = null): void
+    {
+        if (null === $video) {
+            throw new VideoNotFound($id);
+        }
     }
 }
 ```
+
+El trabajar con Queries nos ayuda a separar mejor nuestro dominio, también nos permite cachear muy fácilmente (al no tener side-effects).
+
+NOTA: ver **proyecciones** las cuales nos ayudarán a que nuestras Queries sean más simples, veloces y eficaces.
 
 
 
