@@ -21,7 +21,7 @@ final class RenameUserCommand extends Command
 }
 ```
 
-Esto seria lo que llegue al ```CommandHandler```, el cuál crearía dos Value Objects: UserId y UserName (de esta forma estaríamos validando que los valores del Command cumplen con los requisitos de nuestro dominio).
+Esto seria lo que llegue al ```CommandHandler``` (**via Command Bus**), el cuál crearía dos Value Objects: UserId y UserName (de esta forma estaríamos validando que los valores del Command cumplen con los requisitos de nuestro dominio).
 
 Luego el CommandHandler enviaría estos datos al caso de uso, el cuál ya se encargaría de ir al Repositorio para recuperar el usuario, cambiarle el nombre, volverlo a persistir y luego lanzar el evento de nombre modificado.
 
