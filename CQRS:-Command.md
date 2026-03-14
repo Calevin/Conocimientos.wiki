@@ -21,8 +21,8 @@ final class RenameUserCommand extends Command
 }
 ```
 
-Esto seria lo que llegue al ```CommandHandler``` (**via Command Bus**), el cuál crearía dos Value Objects: UserId y UserName (de esta forma estaríamos validando que los valores del Command cumplen con los requisitos de nuestro dominio).
+El ```Command``` es lanzado desde un **Caso de uso** y **vía Command Bus** le llegaría a un ```CommandHandler```, el cuál crearía dos Value Objects: UserId y UserName (de esta forma estaríamos validando que los valores del Command cumplen con los requisitos de nuestro dominio).
 
-Luego el CommandHandler enviaría estos datos al caso de uso, el cuál ya se encargaría de ir al Repositorio para recuperar el usuario, cambiarle el nombre, volverlo a persistir y luego lanzar el evento de nombre modificado.
+Luego el CommandHandler enviaría estos datos a su correspondiente caso de uso, el cuál ya se encargaría de ir al Repositorio para recuperar el usuario, cambiarle el nombre, volverlo a persistir y luego lanzar el evento de nombre modificado.
 
 Utilizar Commands nos ayuda a reutilizar el código de una manera muy sencilla. También hemos visto que se adapta muy bien cuando tenemos aplicaciones que exigen un alto rendimiento y cuando tenemos equipos grandes.
