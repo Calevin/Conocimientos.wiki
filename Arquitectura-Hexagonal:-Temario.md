@@ -20,7 +20,7 @@ La arquitectura hexagonal, también conocida como “Puertos y Adaptadores”, s
 
 ## Ejemplo (SIN vertical Slicing)
 ```
- .
+📁
 ├── 📁 application
 │  ├── 📄 AuthCommand
 │  ├── 📄 AuthCommandHandler
@@ -47,7 +47,7 @@ La arquitectura hexagonal, también conocida como “Puertos y Adaptadores”, s
 ```
 ## Ejemplo (CON Vertical Slicing)
 ```
-.
+📁
 ├── 📁 auth
 │  ├── 📁 application
 │  │  ├── 📄 AuthCommand
