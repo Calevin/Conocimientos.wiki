@@ -1,3 +1,9 @@
+* Son DTOS
+* Inmutables
+* Expresa una acción
+* Tiene side effects
+* No devuelve nada
+
 En CQRS, un Command representa la intención de realizar una operación en nuestro sistema que acabe modificando el estado de tal.
 En sí no es más que un DTO (objeto de transferencia de datos) el cuál representa la acción que queremos hacer. Por ejemplo, si quisiéramos cambiar el nombre de un usuario podríamos tener un Command tal que:
 ```php
