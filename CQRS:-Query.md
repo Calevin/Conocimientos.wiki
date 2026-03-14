@@ -59,5 +59,15 @@ El trabajar con Queries nos ayuda a separar mejor nuestro dominio, también nos 
 
 NOTA: ver **proyecciones** las cuales nos ayudarán a que nuestras Queries sean más simples, veloces y eficaces.
 
+## Ejemplo:
 
-
+* [VideoGetController](https://github.com/CodelyTV/cqrs-ddd-php-example/blob/12bda8290dda1b42294ea63d1c631ead1bdb376f/applications/mooc_backend/src/Controller/Video/VideoGetController.php): Controlador que recibe la petición por HTTP para obtener un determinado vídeo
+* [FindVideoQuery](https://github.com/CodelyTV/cqrs-ddd-php-example/blob/12bda8290dda1b42294ea63d1c631ead1bdb376f/src/Mooc/Videos/Application/Find/FindVideoQuery.php): DTO que representa la query que lanzaremos al QueryBus. Esta query contiene el identificador del vídeo que queremos encontrar. En el caso de la búsqueda de cursos no hará falta especificar este el identificador.
+* [FindVideoQueryHandler](https://github.com/CodelyTV/cqrs-ddd-php-example/blob/12bda8290dda1b42294ea63d1c631ead1bdb376f/src/Mooc/Videos/Application/Find/FindVideoQueryHandler.php): Clase que recibirá el DTO anterior por parte del QueryBus y deberá ejecutar el caso de uso. Siempre seguirá estos pasos:
+1. Convierte propiedades del DTO en ValueObjects del dominio
+2. Ejecuta el caso de uso
+3. Convierte la respuesta del caso de uso en un DTO a devolver al QueryBus
+* [VideoFinder](https://github.com/CodelyTV/cqrs-ddd-php-example/blob/12bda8290dda1b42294ea63d1c631ead1bdb376f/src/Mooc/Videos/Domain/VideoFinder.php): Caso de uso / Application Service
+* [VideoResponse](https://github.com/CodelyTV/cqrs-ddd-php-example/blob/12bda8290dda1b42294ea63d1c631ead1bdb376f/src/Mooc/Videos/Application/Find/VideoResponse.php): DTO a devolver al QueryBus con la respuesta obtenida
+* [video_get.feature](https://github.com/CodelyTV/cqrs-ddd-php-example/blob/12bda8290dda1b42294ea63d1c631ead1bdb376f/tests/applications/mooc_backend/features/video/video_get.feature): Test de aceptación del endpoint para obtener un vídeo a través de HTTP 
+* [FindVideoTest](https://github.com/CodelyTV/cqrs-ddd-php-example/blob/12bda8290dda1b42294ea63d1c631ead1bdb376f/tests/src/Mooc/Videos/Application/Find/FindVideoTest.php): Test unitario del caso de uso
