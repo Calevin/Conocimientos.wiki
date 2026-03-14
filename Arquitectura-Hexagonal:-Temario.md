@@ -17,3 +17,31 @@ La arquitectura hexagonal, también conocida como “Puertos y Adaptadores”, s
 * [Arquitectura Hexagonal: Value Objects
 ](https://github.com/Calevin/Conocimientos/wiki/Arquitectura-Hexagonal:-Value-Objects)
 * [Arquitectura Hexagonal: Vertical slicing](https://github.com/Calevin/Conocimientos/wiki/Arquitectura-Hexagonal:-Vertical-slicing)
+
+## Ejemplo (SIN vertical Slicing)
+```
+ .
+├── 📁 application
+│  ├── 📄 AuthCommand
+│  ├── 📄 AuthCommandHandler
+│  ├── 📄 Authenticator
+│  ├── 📄 CourseCreator
+│  └── 📄 CourseRenamer
+├── 📁 domain
+│  ├── 📄 Auth
+│  ├── 📄 AuthRepository
+│  ├── 📄 AuthToken
+│  ├── 📄 Course
+│  ├── 📄 CourseRepository
+│  ├── 📄 Product
+│  ├── 📄 ProductRepository
+│  ├── 📄 Student
+│  ├── 📄 StudentRepository
+│  ├── 📄 Teacher
+│  ├── 📄 TeacherId
+│  ├── 📄 TeacherName
+│  └── 📄 TeacherRepository
+└── 📁 infrastructure
+   ├── 📄 MySqlCourseRepository
+   └── 📄 RedisAuthRepository
+```
