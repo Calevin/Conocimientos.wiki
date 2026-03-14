@@ -45,3 +45,47 @@ La arquitectura hexagonal, también conocida como “Puertos y Adaptadores”, s
    ├── 📄 MySqlCourseRepository
    └── 📄 RedisAuthRepository
 ```
+## Ejemplo (CON Vertical Slicing)
+```
+.
+├── 📁 auth
+│  ├── 📁 application
+│  │  ├── 📄 AuthCommand
+│  │  ├── 📄 AuthCommandHandler
+│  │  └── 📄 Authenticator
+│  ├── 📁 domain
+│  │  ├── 📄 Auth
+│  │  ├── 📄 AuthRepository
+│  │  └── 📄 AuthToken
+│  └── 📁 infrastructure
+│     └── 📄 RedisAuthRepository
+├── 📁 courses
+│  ├── 📁 application
+│  │  ├── 📄 CourseCreator
+│  │  └── 📄 CourseRenamer
+│  ├── 📁 domain
+│  │  ├── 📄 Course
+│  │  └── 📄 CourseRepository
+│  └── 📁 infrastructure
+│     └── 📄 MySqlCourseRepository
+├── 📁 products
+│  ├── 📁 application
+│  ├── 📁 domain
+│  │  ├── 📄 Product
+│  │  └── 📄 ProductRepository
+│  └── 📁 infrastructure
+├── 📁 students
+│  ├── 📁 application
+│  ├── 📁 domain
+│  │  ├── 📄 Student
+│  │  └── 📄 StudentRepository
+│  └── 📁 infrastructure
+└── 📁 teachers
+   ├── 📁 application
+   ├── 📁 domain
+   │  ├── 📄 Teacher
+   │  ├── 📄 TeacherId
+   │  ├── 📄 TeacherName
+   │  └── 📄 TeacherRepository
+   └── 📁 infrastructure
+```
