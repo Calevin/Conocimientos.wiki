@@ -1,4 +1,4 @@
-# Arquitectura Hexagonal
+La arquitectura hexagonal, también conocida como “Puertos y Adaptadores”, se compone de tres capas principales:
 
 ### Dominio
  Conceptos que están en nuestro contexto (Usuario, Producto, Carrito, etc), y **reglas de negocio que vienen determinadas en exclusiva por nosotros** (servicios de dominio). Este código cambia en función de decisiones propias (internas), cambia el negocio cambia esta capa.
