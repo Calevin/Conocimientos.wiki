@@ -1,3 +1,8 @@
+La arquitectura hexagonal, también conocida como “Puertos y Adaptadores”, se compone de tres capas principales:
+1. Capa de Dominio: Esta capa contiene la lógica de negocio central de la aplicación y define las reglas de negocio. No depende de ninguna otra capa y puede contener cosas como tipos, interfaces o funciones de validación.
+2. Capa de Aplicación: Esta capa se encarga de la comunicación entre la capa de dominio y el mundo exterior, lo que denominamos casos de uso.
+3. Capa de Infraestructura: Esta capa contiene los detalles de implementación concretos, como las llamadas a una API, bases de datos, etc.
+
 * [Articulo Principal](https://github.com/Calevin/Conocimientos/wiki/Arquitectura-Hexagonal)
 * [Arquitectura Hexagonal: Servicios de infraestructura
 ](https://github.com/Calevin/Conocimientos/wiki/Arquitectura-Hexagonal:-Servicios-de-infraestructura)
