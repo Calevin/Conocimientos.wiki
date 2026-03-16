@@ -1,0 +1,1 @@
+Se encarga de recibir [Command](https://github.com/Calevin/Conocimientos/wiki/CQRS:-Command), modelar objetos de dominio ([VO])(https://github.com/Calevin/Conocimientos/wiki/DDD:-Value-Object) (VideoId, VideoTitle, etc) e invocar al caso de uso (VideoCreator)
