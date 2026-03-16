@@ -3,5 +3,6 @@ Un bus (QueryBus o CommandBus) será el encargado de trasladar el DTO (Command o
 ## Beneficios
 * Los controladores están desacoplados de la lógica
 * Quién mapea los valores de entrada a objetos del dominio ([VO](https://github.com/Calevin/Conocimientos/wiki/Arquitectura-Hexagonal:-Value-Objects)) para que el caso de uso los reciba es el Handler, de esta forma los controladores no conocen nada del dominio (mas desacoplamiento)
-* Facilita la estrategia de procesamiento asincronico
-* Facilita el envolvimiento de los casos de uso o handlers con middlewares que ejecuten lógicas transversales como logging, transaccionabilidad, etc. 
+* Permite ejecuciones de lógica de negocio asíncronas
+* Añade un punto de indirección único donde poder añadir middlewares con lógicas transversales a todos los casos de uso
+* Unifica el punto de decisión de qué caso de uso ejecutar
