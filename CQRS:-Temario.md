@@ -8,3 +8,5 @@
 [CQRS: Command y Query bus](https://github.com/Calevin/Conocimientos/wiki/CQRS:-Command-y-Query-bus)
 
 [DDD: CQRS](https://github.com/Calevin/Conocimientos/wiki/DDD:-CQRS)
+
+[CQRS: Java](https://github.com/Calevin/Conocimientos/wiki/CQRS:-Java)
