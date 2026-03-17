@@ -2,10 +2,10 @@
 * Inmutables
 * Expresa una petición
 * No tiene side effects (nos viene muy bien para poder cachearlas)
-* Devuelve algo
+* Devuelve algo, NO una entidad de negocio, si no un DTO, que va al QueryBus
 
-En CQRS, una Query representa la intención de pedir unos datos a nuestro sistema sin que ello acabe alterando el estado de tal. 
-n sí no es más que un DTO (objeto de transferencia de datos) el cuál representa la petición que queremos consultar. Por ejemplo, si quisiéramos ver el detalle de un vídeo:
+En CQRS, una Query representa la intención de pedir unos datos a nuestro sistema sin que ello acabe alterando el estado del mismo.
+No es más que un DTO (objeto de transferencia de datos) el cuál representa la petición que queremos consultar. Por ejemplo, si quisiéramos ver el detalle de un vídeo:
 ```php
 final class FindVideoQuery implements Query
 {
