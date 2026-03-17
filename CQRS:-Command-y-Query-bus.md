@@ -6,3 +6,11 @@ Un bus (QueryBus o CommandBus) será el encargado de trasladar el DTO (Command o
 * Permite ejecuciones de lógica de negocio asíncronas
 * Añade un punto de indirección único donde poder añadir middlewares con lógicas transversales a todos los casos de uso
 * Unifica el punto de decisión de qué caso de uso ejecutar
+
+## Responsabilidades del bus
+* Mantener un listado de handlers.
+* Saber a qué handler corresponde cada uno de los commands o queries.
+* Hacer llegar el command o query al handler adecuado capaz de gestionarlo.
+* Conectar diversas partes de la arquitectura del sistema:
+> * Command bus: Adaptadores ↔️ Dominio
+> * Query bus:Adaptadores ↔️ Dominio & Dominio ↔️ Dominio
