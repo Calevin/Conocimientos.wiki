@@ -1,6 +1,6 @@
 # DDD: Evento de dominio
 ## Concepto
- Es "algo que paso", una mutación de estado en el sistema.
+ Es "algo que paso", una mutación de estado en el sistema. Por otro lado una intención/acción es un command
 
 ## Detalle
 En DDD (del inglés Domain-Driven Design), los eventos de dominio se usan para describir hechos de negocio que ocurren dentro del dominio. Estos eventos son relevantes dentro del bounded context pero también para otros bounded context, permitiendo integración entre diferentes dominios.
