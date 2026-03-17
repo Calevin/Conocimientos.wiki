@@ -1,0 +1,1 @@
+Se encarga de recibir una query, modelar value objects de dominio, invocar al caso de uso, y traducir su respuesta en un objeto DTO para devolverla al bus
