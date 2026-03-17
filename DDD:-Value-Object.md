@@ -4,6 +4,8 @@
 
 * Cuando se quiere comparar dos value objects entre sí, se debe comparar uno a uno los valores de sus propiedades. 
 
+* Ayudan a tener un código mucho más expresivo.
+
 # Ejemplos Data class en Kotlin
 ```kotlin
 data class UserId(val id: UUID)
