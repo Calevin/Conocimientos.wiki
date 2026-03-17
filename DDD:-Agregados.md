@@ -1,3 +1,4 @@
+**_Son conceptos, operaciones y flujos de negocio representados en forma de entidades._**
 
 Los agregados son la raíz de toda funcionalidad que vayamos a desarrollar.
 
