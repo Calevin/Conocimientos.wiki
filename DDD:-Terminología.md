@@ -1,15 +1,33 @@
 ### DDD terminology
 
+* Aggregate: EN: A root entity representing the hierarchy of objects. Generally, it represents a transaction boundary.
+ES: Un agregado DDD es un conjunto de objetos de dominio que se pueden tratar como una sola unidad. Un ejemplo puede ser un pedido y sus artículos, estos serán objetos separados, pero es útil tratar el pedido (junto con sus artículos) como un agregado único
+
+* Bounded Context: EN: Aa logical boundary of the business context in a domain. 
+
 * Domain: a company’s overall business domain.
-* Subdomain: a fine-grained area of the business domain. All the subdomains together add up to the company’s business domain.
-* Ubiquitous language: a language shared by the team, developers, domain experts, and other participants.
-* Bounded Context: a logical boundary of the business context in a domain.
+
 * Entity: a domain object that has an identity. For example, a product can be identified using a product id.
-* Value Object: an object (for example, money) that’s identified by its value.
-* Aggregate: a root entity representing the hierarchy of objects. Generally, it represents a transaction boundary.
-* Service: an object that implements some logic that doesn’t fit into a single entity. Services are stateless.
-* Repository: objects that retrieve or persist domain objects to or from the data store.
+
+* event sourcing: Persistir el estado de un agregado en forma de secuencia ordenada de eventos que se habían aplicado al agregado.
+
+* evento: Mensaje que representa que algo ha pasado en el sistema.
+
 * Factory: a factory is an object with methods for directly creating domain objects.
+
+* módulo: Se trata de la organización del código en una unidad funcional desde un punto de vista de negocio
+
+* proyección: Vista de un conjunto de datos. Por ejemplo, una proyección de las facturas de nuestros usuarios podría ser una tabla en la bbdd con todos los datos de las facturas
+
+* Repository: objects that retrieve or persist domain objects to or from the data store.
+
+* Service: an object that implements some logic that doesn’t fit into a single entity. Services are stateless.
+
+* Subdomain: a fine-grained area of the business domain. All the subdomains together add up to the company’s business domain.
+
+* Ubiquitous language: EN: A language shared by the team, developers, domain experts, and other participants. ES:  Lenguaje marco con suficiente semántica y rigurosidad para que sea entendido transversalmente entre todas las personas de la organización.
+
+* Value Object: EN: an object (for example, money) that’s identified by its value. ES: Objetos que representan conceptos. Cada concepto concreto es representado por la suma de todas las propiedades del objeto.
 
 ### Fuente 
 https://pankaj02.medium.com/restful-microservices-with-spring-boot-and-kubernetes-2608cf35520b
