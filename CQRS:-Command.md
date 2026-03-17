@@ -1,6 +1,6 @@
 * Son DTOS
 * Inmutables
-* Expresa una acción
+* Expresa una intención/acción (algo que ya ocurrió por otro lado es un evento)
 * Tiene side effects
 * No devuelve nada
 
