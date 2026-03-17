@@ -66,7 +66,7 @@ NOTA: ver **proyecciones** las cuales nos ayudarán a que nuestras Queries sean 
 * [FindVideoQueryHandler](https://github.com/CodelyTV/cqrs-ddd-php-example/blob/12bda8290dda1b42294ea63d1c631ead1bdb376f/src/Mooc/Videos/Application/Find/FindVideoQueryHandler.php): Clase que recibirá el DTO anterior por parte del QueryBus y deberá ejecutar el caso de uso. Siempre seguirá estos pasos:
 1. Convierte propiedades del DTO en ValueObjects del dominio
 2. Ejecuta el caso de uso
-3. Convierte la respuesta del caso de uso en un DTO a devolver al QueryBus
+3. Convierte la respuesta del caso de uso en un DTO a devolver al QueryBus ([VideoResponseConverter](https://github.com/CodelyTV/cqrs-ddd-php-example/blob/f0a53f6d7a1e8475cf161fa109c584aaef347aa1/src/Context/Video/Module/Video/Domain/VideoResponseConverter.php))
 * [VideoFinder](https://github.com/CodelyTV/cqrs-ddd-php-example/blob/12bda8290dda1b42294ea63d1c631ead1bdb376f/src/Mooc/Videos/Domain/VideoFinder.php): Caso de uso / Application Service
 * [VideoResponse](https://github.com/CodelyTV/cqrs-ddd-php-example/blob/12bda8290dda1b42294ea63d1c631ead1bdb376f/src/Mooc/Videos/Application/Find/VideoResponse.php): DTO a devolver al QueryBus con la respuesta obtenida
 * [video_get.feature](https://github.com/CodelyTV/cqrs-ddd-php-example/blob/12bda8290dda1b42294ea63d1c631ead1bdb376f/tests/applications/mooc_backend/features/video/video_get.feature): Test de aceptación del endpoint para obtener un vídeo a través de HTTP 
