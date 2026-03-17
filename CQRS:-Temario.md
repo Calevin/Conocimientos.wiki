@@ -9,6 +9,7 @@
 
 [CQRS: CommandHandler](https://github.com/Calevin/Conocimientos/wiki/CQRS:-CommandHandler)
 
+[CQRS: QueryHandler](https://github.com/Calevin/Conocimientos/wiki/CQRS:-QueryHandler)
 ---
 
 [DDD: CQRS](https://github.com/Calevin/Conocimientos/wiki/DDD:-CQRS)
