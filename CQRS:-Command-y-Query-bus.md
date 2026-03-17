@@ -12,7 +12,15 @@ Un bus (QueryBus o CommandBus) será el encargado de trasladar el DTO (Command o
 * Saber a qué handler corresponde cada uno de los commands o queries.
 * Hacer llegar el command o query al handler adecuado capaz de gestionarlo.
 * Conectar diversas partes de la arquitectura del sistema:
-> * Command bus: Adaptadores* ↔️ Dominio
-> * Query bus:Adaptadores* ↔️ Dominio & Dominio ↔️ Dominio
 
-* Los adaptadores son los puentes entre la aplicación y el servicio que requiere la aplicación. 
+-> Command bus: 
+* Adaptadores ↔️ Dominio
+
+-> Query bus: 
+* Adaptadores ↔️ Dominio
+* Dominio ↔️ Dominio
+
+NOTA 1: En el Command bus no hay conexión dominio a dominio, la idea es que un comando tenga una *única* responsabilidad, si dicho caso de uso necesita otras acciones debe publicarse un evento y dichas acciones ejecutarse por los event handlers correspondientes.
+
+NOTA 2: Los adaptadores son los puentes entre la aplicación y el servicio que requiere la aplicación, Ej. Los endpoints HTTP.
+
