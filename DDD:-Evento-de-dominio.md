@@ -22,7 +22,30 @@ Una importante característica de estos eventos es que deben contener un alto va
 }
 ```
 
-## Relacion
+Otro Ejemplo:
+```json
+{
+  "data": {
+    "id": "event id",
+    "type": "domain_event_name", /* codelytv.video.1.event.video.published */
+    "occurred_on": "date event has occurred on", 
+    "attributes": {
+      "id": "aggregate id",
+      "some_parameter": "some value"
+    },
+    "meta": {
+      "some_key": "some value",
+      "host": "machine hostname"
+    }
+  }
+}
+```
+En este caso vemos tres campos que siempre estarán presentes y que pertenecen a la capa de infraestructura (transporte):
+* ```id```: identificador UUID del evento
+* ```type```: recoge el nombre del evento de dominio (que describe una acción que ya ha pasado y se construye siguiendo un estándar que veremos más adelante)
+* ```occurred_on```: registrará la fecha en la que se ha producido el evento, una vez más es importante que sigamos un formato consistente para todos los eventos
+
+## Relación
  Un evento puede publicarse en n subscribers
 
 ## Subscribers
