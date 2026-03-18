@@ -41,9 +41,10 @@ Otro Ejemplo:
 }
 ```
 En este caso vemos tres campos que siempre estarán presentes y que pertenecen a la capa de infraestructura (transporte):
-* ```id```: identificador UUID del evento
-* ```type```: recoge el nombre del evento de dominio (que describe una acción que ya ha pasado y se construye siguiendo un estándar que veremos más adelante)
-* ```occurred_on```: registrará la fecha en la que se ha producido el evento, una vez más es importante que sigamos un formato consistente para todos los eventos
+* ```id```: Identificador UUID del evento.
+* ```type```: Recoge el nombre del evento de dominio (que describe una acción que ya ha pasado).
+* ```occurred_on```: Registrará la fecha en la que se ha producido el evento.
+* ```attributes```: Donde se recoge toda la información del recurso sobre el cual se está actuando (datos del dominio).
 
 ## Relación
  Un evento puede publicarse en n subscribers
