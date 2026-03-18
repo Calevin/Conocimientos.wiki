@@ -1,13 +1,13 @@
 ### DDD terminology
 
 * Aggregate: EN: A root entity representing the hierarchy of objects. Generally, it represents a transaction boundary.
-ES: Un agregado DDD es un conjunto de objetos de dominio que se pueden tratar como una sola unidad. Un ejemplo puede ser un pedido y sus artículos, estos serán objetos separados, pero es útil tratar el pedido (junto con sus artículos) como un agregado único
+ES: Un agregado DDD es un conjunto de objetos de dominio que se pueden tratar como una sola unidad. Un ejemplo puede ser un pedido y sus artículos, estos serán objetos separados, pero es útil tratar el pedido (junto con sus artículos) como un agregado único. Es un elemento **conceptual** (no hay fichero físico que lo represente).
 
 * Bounded Context: EN: Aa logical boundary of the business context in a domain. 
 
 * Domain: a company’s overall business domain.
 
-* Entity: a domain object that has an identity. For example, a product can be identified using a product id.
+* Entity: EN: A domain object that has an identity. For example, a product can be identified using a product id. ES: Tiene entidad (un identificador)
 
 * event sourcing: Persistir el estado de un agregado en forma de secuencia ordenada de eventos que se habían aplicado al agregado.
 
@@ -19,7 +19,7 @@ ES: Un agregado DDD es un conjunto de objetos de dominio que se pueden tratar co
 
 * proyección: Vista de un conjunto de datos. Por ejemplo, una proyección de las facturas de nuestros usuarios podría ser una tabla en la bbdd con todos los datos de las facturas
 
-* Repository: objects that retrieve or persist domain objects to or from the data store.
+* Repository: _EN: Objects that retrieve or persist domain objects to or from the data store._ ES: Capa de persistencia (MySql, Redis, archivo, etc).
 
 * Service: an object that implements some logic that doesn’t fit into a single entity. Services are stateless.
 
@@ -27,7 +27,7 @@ ES: Un agregado DDD es un conjunto de objetos de dominio que se pueden tratar co
 
 * Ubiquitous language: EN: A language shared by the team, developers, domain experts, and other participants. ES:  Lenguaje marco con suficiente semántica y rigurosidad para que sea entendido transversalmente entre todas las personas de la organización.
 
-* Value Object: EN: an object (for example, money) that’s identified by its value. ES: Objetos que representan conceptos. Cada concepto concreto es representado por la suma de todas las propiedades del objeto.
+* Value Object: EN: An object (for example, money) that’s identified by its value. ES: Objetos que representan conceptos. Cada concepto concreto es representado por la suma de todas las propiedades del objeto. No tienen identificador, viene identificado por el valor que contiene, por ejemplo un color, si es azul y cambia a rojo ya no es el mismo elemento, si un usuario (entidad) cambia de email sigue siendo el mismo usuario igual.
 
 ### Fuente 
 https://pankaj02.medium.com/restful-microservices-with-spring-boot-and-kubernetes-2608cf35520b
