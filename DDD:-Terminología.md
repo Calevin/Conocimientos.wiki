@@ -11,7 +11,7 @@ ES: Un agregado DDD es un conjunto de objetos de dominio que se pueden tratar co
 
 * event sourcing: Persistir el estado de un agregado en forma de secuencia ordenada de eventos que se habían aplicado al agregado.
 
-* evento: Mensaje que representa que algo ha pasado en el sistema.
+* Evento de dominio: Mensaje que representa algo que ha pasado en el sistema.
 
 * Factory: a factory is an object with methods for directly creating domain objects.
 
