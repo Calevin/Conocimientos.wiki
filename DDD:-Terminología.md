@@ -1,11 +1,11 @@
 ### DDD terminology
 
-* Aggregate: EN: A root entity representing the hierarchy of objects. Generally, it represents a transaction boundary.
+* Aggregate: _EN: A root entity representing the hierarchy of objects. Generally, it represents a transaction boundary._
 ES: Un agregado DDD es un conjunto de objetos de dominio que se pueden tratar como una sola unidad. Un ejemplo puede ser un pedido y sus artículos, estos serán objetos separados, pero es útil tratar el pedido (junto con sus artículos) como un agregado único. Es un elemento **conceptual** (no hay fichero físico que lo represente).
 
-* Bounded Context: EN: Aa logical boundary of the business context in a domain. 
+* Bounded Context: EN: A logical boundary of the business context in a domain. 
 
-* Domain: a company’s overall business domain.
+* Domain: EN: A company’s overall business domain.
 
 * Entity: EN: A domain object that has an identity. For example, a product can be identified using a product id. ES: Tiene entidad (un identificador)
 
@@ -13,7 +13,7 @@ ES: Un agregado DDD es un conjunto de objetos de dominio que se pueden tratar co
 
 * Evento de dominio: Mensaje que representa algo que ha pasado en el sistema.
 
-* Factory: a factory is an object with methods for directly creating domain objects.
+* Factory: _EN: A factory is an object with methods for directly creating domain objects._ ES: Las entidades se encapsulan en esta factorias las cuales los construyen.
 
 * módulo: Se trata de la organización del código en una unidad funcional desde un punto de vista de negocio
 
