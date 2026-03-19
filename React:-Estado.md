@@ -16,3 +16,11 @@ const [searchValue, setSearchValue] = useState('');
   onChange={(event) => setSearchValue(event.target.value)} 
 />
 ```
+
+Cada vez que un estado cambia, React.js automáticamente vuelve a renderizar el componente que lo contiene. De esta forma, garantizamos que la interfaz de usuario esté siempre actualizada con la información más reciente. Esto es posible gracias a que cada tiempo que se actualiza el estado, React dispara un re-render, actualizando solamente las partes del DOM que lo requieren.
+
+### Ventajas
+React.js mejora su eficiencia mediante el uso de un virtual DOM que actúa como una representación en memoria del DOM real:
+* Optimización de cambios: Los cambios se aplican primero al virtual DOM. Solo cuando se detectan diferencias relevantes en este, se actualizan las partes específicas del DOM real.
+* Renderizado eficiente: Evita el re-renderizado completo de la aplicación, mejorando el desempeño y la velocidad de respuesta de la interfaz.
+
