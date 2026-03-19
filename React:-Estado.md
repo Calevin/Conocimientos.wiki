@@ -8,6 +8,8 @@ Ejemplo
 import React, { useState } from 'react';
 
 // Creación de un estado para un input de búsqueda
+// El hook useState retorna una array con dos posiciones
+// El primero valor del estado y el segundo su actualizador (por convención empieza por set).
 const [searchValue, setSearchValue] = useState('');
 
 // Conexión del estado con el valor de un input
