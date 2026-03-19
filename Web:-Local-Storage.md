@@ -42,3 +42,6 @@ function saveTodos(newTodos) {
   localStorage.setItem('todos-version1', JSON.stringify(newTodos));
 }
 ```
+
+### React
+Hay que evitar acceder a los valores del ```localStorage``` dentro de un componente, ya que es muy pesado cuanto rendimiento, se ejecuta sincronicamente en cada re-render. VER  "Custom Hooks"
