@@ -1,6 +1,7 @@
 Los componentes son la pieza angular de una aplicación React.
 
-Un componente en React es equivalente a una función en JavaScript que puede retornar elementos JSX. Estos elementos JSX se parecen a HTML, pero son más potentes, ya que permiten incluir lógica JavaScript.
+Un componente en React es una unidad independiente y reutilizable que controla una porción del interfaz de usuario (UI) de una aplicación. 
+Es equivalente a una función en JavaScript que puede retornar elementos JSX. Estos elementos JSX se parecen a HTML, pero son más potentes, ya que permiten incluir lógica JavaScript.
 
 ## Crear un componente
 Crear un componente en React es tan sencillo como definir una función. Ejemplo:
