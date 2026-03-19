@@ -16,3 +16,29 @@ localStorage.setItem('todos-version1', JSON.stringify(todos));
 const storedTodos = JSON.parse(localStorage.getItem('todos-version1'));
 console.log(storedTodos);
 ```
+Inicialización
+```js
+// Inicializamos los datos al cargar la aplicación
+function loadInitialData() {
+  let parsedTodos;
+  const localStorageTodos = localStorage.getItem('todos-version1');
+  
+  if (!localStorageTodos) {
+    parsedTodos = []; // Array vacío como estado inicial
+    localStorage.setItem('todos-version1', JSON.stringify(parsedTodos));
+  } else {
+    parsedTodos = JSON.parse(localStorageTodos);
+  }
+
+  return parsedTodos;
+}
+```
+Sincronización
+```js
+function saveTodos(newTodos) {
+  // Actualizar el estado
+  setTodos(newTodos);
+  // Persistir en local storage
+  localStorage.setItem('todos-version1', JSON.stringify(newTodos));
+}
+```
