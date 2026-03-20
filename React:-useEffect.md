@@ -25,3 +25,8 @@ function ComponenteEjemplo() {
   return <div>{data ? data.message : "Error al cargar información"}</div>;
 }
 ```
+
+## ¿Cómo influye el array de dependencias?
+El array de dependencias dentro de useEffect decide si el efecto debe ejecutarse después de cada render o sólo bajo ciertas condiciones. Si se proporciona un array vacío, el efecto se ejecuta únicamente una vez, al montar el componente:
+
+Si incluimos dependencias, el efecto se ejecutará cada vez que las dependencias cambien:
