@@ -10,3 +10,6 @@ React Context permite manejar estados globales y facilita la comunicación entre
 * Mantenibilidad: El código es más fácil de mantener y actualizar.
 * Componentes reutilizables: Los componentes se vuelven más reutilizables al no depender de una estructura específica de componentes.
 * Separación de responsabilidades: La lógica del estado se maneja en un solo lugar, separado de la interfaz de usuario.
+
+### IMPORTANTE
+Aunque React Context es una herramienta útil para manejar estados globales, no siempre es la solución más adecuada. Una buena composición y la correcta ubicación del estado pueden hacer que sea innecesario utilizar Context. Se puede alcanzar una mayor eficiencia y simplicidad en la aplicación estructurando mejor los componentes y sus relaciones, lo cual optimiza la comunicación entre ellos sin recurrir al uso excesivo de Context.
