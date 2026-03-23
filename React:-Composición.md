@@ -11,3 +11,4 @@ function App() {
   );
 }
 ```
+Aunque React Context es una herramienta útil para manejar estados globales, no siempre es la solución más adecuada. Una buena composición y la correcta ubicación del estado pueden hacer que sea innecesario utilizar Context. Se puede alcanzar una mayor eficiencia y simplicidad en la aplicación estructurando mejor los componentes y sus relaciones, lo cual optimiza la comunicación entre ellos sin recurrir al uso excesivo de Context.
