@@ -1,4 +1,4 @@
-El enfoque principal de React es construir interfaces interactivas de manera declarativa.
+El enfoque principal de React es construir interfaces interactivas de manera **declarativa**.
 
 ## Principios de diseño de React
 * **Composición**: La característica clave de React es la composición de componentes. 
