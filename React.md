@@ -1,7 +1,7 @@
 El enfoque principal de React es construir interfaces interactivas de manera declarativa.
 
 ## Principios de diseño de React
-
+* **Composición**: La característica clave de React es la composición de componentes. 
 * **Abstracciones comunes**: React se centra en no añadir código superfluo o demasiado específico. Solo cuando detecta que una mala práctica es ampliamente usada, interviene con soluciones dentro de su core.
 * **Interoperabilidad**: React permite que sus aplicaciones se integren paulatinamente con otras herramientas existentes. Esto elimina la necesidad de reescribir la totalidad del frontend al adoptar React.
 * **Estabilidad**: Las actualizaciones de React no invalidan repentinamente el conocimiento actual. Aunque evoluciona, se asegura que el cambio no genere grandes interrupciones, dándole tiempo a los desarrolladores para adaptarse.
@@ -13,3 +13,6 @@ El enfoque principal de React es construir interfaces interactivas de manera dec
 * **Planificación**: Reconocer lo que debe manejar React, como el estado, los eventos y los efectos; tal comprensión garantiza que solo escribamos descripciones precisas de cómo deseamos que funcione nuestra aplicación.
 * **No configuración**: React no permite configuraciones en tiempo de ejecución que alteren su core, asegurándose así compatibilidad universal en aplicaciones y librerías.
 * **Depuración**: React proporciona rastros para solucionar errores, haciendo que enfrentarse a estos sea parte del proceso de aprendizaje. El consejo esencial es leer atentamente los errores y mantenerse investigando.
+
+### Links
+[Principios de diseño](https://es.legacy.reactjs.org/docs/design-principles.html)
