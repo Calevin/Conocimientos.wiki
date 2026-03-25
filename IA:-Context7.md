@@ -17,3 +17,5 @@ Para configurarlo en Antigravity:
 }
 ```
 Fuente: https://context7.com/docs/resources/all-clients#google-antigravity
+
+Ver dashboard: https://context7.com/dashboard
